@@ -32,12 +32,16 @@ type HomeHeroMetricsProps = {
 export function HomeHeroMetrics({ componentCount, effectCount }: HomeHeroMetricsProps) {
   return (
     <div className="mt-10 flex flex-wrap items-center gap-3 sm:gap-4 text-xs sm:text-sm text-muted-foreground">
-      <span className="inline-flex items-center gap-1.5">
-        <LayoutGrid className="size-4 text-muted-foreground" />
-        <strong className="font-semibold tabular-nums text-foreground">{componentCount}</strong>{" "}
-        个基础组件
-      </span>
-      <span className="text-border">|</span>
+      {componentCount > 0 ? (
+        <>
+          <span className="inline-flex items-center gap-1.5">
+            <LayoutGrid className="size-4 text-muted-foreground" />
+            <strong className="font-semibold tabular-nums text-foreground">{componentCount}</strong>{" "}
+            个基础组件
+          </span>
+          <span className="text-border">|</span>
+        </>
+      ) : null}
       <span className="inline-flex items-center gap-1.5">
         <Sparkles className="size-4 text-muted-foreground" />
         <strong className="font-semibold tabular-nums text-foreground">{effectCount}</strong> 个特效

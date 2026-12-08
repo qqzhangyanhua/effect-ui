@@ -4,8 +4,6 @@ import * as React from "react"
 
 import { GhostTrailText } from "../effects/ghost-trail-text"
 import { GravityImageTrail } from "../effects/gravity-image-trail"
-import { HeatmapCalendar } from "../effects/heatmap-calendar"
-import { JsonViewer } from "../effects/json-viewer"
 import { MacbookScroll } from "../effects/macbook-scroll"
 import { ResourceSearchHero } from "../effects/resource-search-hero"
 
@@ -92,14 +90,6 @@ export function MacbookScrollDemo({
   speed?: number
 } = {}) {
   return <MacbookScroll className="w-full" intensity={intensity} scale={scale} speed={speed} />
-}
-
-export function JsonViewerDemo() {
-  return <JsonViewer className="w-full" />
-}
-
-export function HeatmapCalendarDemo() {
-  return <HeatmapCalendar className="w-full" />
 }
 
 export function TextGenerateDemo({

@@ -11,9 +11,6 @@ import { InfiniteCanvasGallery } from "./infinite-canvas-gallery"
 import { LoomThreadsMarquee } from "./loom-threads-marquee"
 
 
-import { SortableList } from "./sortable-list"
-
-
 let reduceMotion = false
 
 function media(query: string) {
@@ -80,16 +77,6 @@ test("无限画布在减弱动效下仍显示第一块", () => {
   reduceMotion = true
   render(<InfiniteCanvasGallery />)
   expect(screen.getAllByText("01").length).toBeGreaterThan(0)
-})
-test("可排序列表显示第一项", () => {
-  render(<SortableList />)
-  expect(screen.getByText("起草说明")).toBeInTheDocument()
-})
-
-test("可排序列表在减弱动效下仍显示第一项", () => {
-  reduceMotion = true
-  render(<SortableList />)
-  expect(screen.getByText("起草说明")).toBeInTheDocument()
 })
 test("织机按钮可以拆成丝线", () => {
   render(<LoomThreadsMarquee />)

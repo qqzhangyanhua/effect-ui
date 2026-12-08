@@ -121,23 +121,6 @@
       ]
     },
     {
-      "name": "neon-button",
-      "type": "registry:ui",
-      "title": "Neon Button",
-      "description": "霓虹描边发光按钮。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/neon-button.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/neon-button.tsx"
-        }
-      ]
-    },
-    {
       "name": "spinner",
       "type": "registry:ui",
       "title": "Spinner",
@@ -247,23 +230,6 @@
       ]
     },
     {
-      "name": "gooey-button",
-      "type": "registry:ui",
-      "title": "Gooey Button",
-      "description": "液态粘连按钮。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/gooey-button.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/gooey-button.tsx"
-        }
-      ]
-    },
-    {
       "name": "floating-navbar",
       "type": "registry:ui",
       "title": "Floating Navbar",
@@ -280,152 +246,6 @@
           "path": "registry/effects/floating-navbar.tsx",
           "type": "registry:ui",
           "target": "components/ui/floating-navbar.tsx"
-        }
-      ]
-    },
-    {
-      "name": "select-plus",
-      "type": "registry:ui",
-      "title": "Select Plus",
-      "description": "复合选择器，支持单选、多选和标签。",
-      "dependencies": [
-        "lucide-react"
-      ],
-      "registryDependencies": [
-        "cn"
-      ],
-      "files": [
-        {
-          "path": "registry/ui/select-plus.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/select-plus.tsx"
-        }
-      ]
-    },
-    {
-      "name": "button-plus",
-      "type": "registry:ui",
-      "title": "Button Plus",
-      "description": "带加载、图标、危险色和整行宽度的按钮。",
-      "dependencies": [
-        "lucide-react"
-      ],
-      "registryDependencies": [
-        "cn"
-      ],
-      "files": [
-        {
-          "path": "registry/ui/button-plus.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/button-plus.tsx"
-        }
-      ]
-    },
-    {
-      "name": "input-plus",
-      "type": "registry:ui",
-      "title": "Input Plus",
-      "description": "带清除、前后缀、字数、密码、搜索和自适应多行的输入。",
-      "dependencies": [
-        "lucide-react"
-      ],
-      "registryDependencies": [
-        "cn"
-      ],
-      "files": [
-        {
-          "path": "registry/ui/input-plus.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/input-plus.tsx"
-        }
-      ]
-    },
-    {
-      "name": "checkbox-plus",
-      "type": "registry:ui",
-      "title": "Checkbox Plus",
-      "description": "带文字的复选框，以及用 options 渲染的复选组。",
-      "dependencies": [
-        "lucide-react"
-      ],
-      "registryDependencies": [
-        "cn"
-      ],
-      "files": [
-        {
-          "path": "registry/ui/checkbox-plus.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/checkbox-plus.tsx"
-        }
-      ]
-    },
-    {
-      "name": "radio-plus",
-      "type": "registry:ui",
-      "title": "Radio Plus",
-      "description": "用 options 渲染的单选组，可排成按钮。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn"
-      ],
-      "files": [
-        {
-          "path": "registry/ui/radio-plus.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/radio-plus.tsx"
-        }
-      ]
-    },
-    {
-      "name": "tree-view",
-      "type": "registry:ui",
-      "title": "Tree View",
-      "description": "可展开的文件夹 / 文件树。",
-      "dependencies": [
-        "lucide-react"
-      ],
-      "registryDependencies": [
-        "cn"
-      ],
-      "files": [
-        {
-          "path": "registry/ui/tree-view.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/tree-view.tsx"
-        }
-      ]
-    },
-    {
-      "name": "infinite-scroll",
-      "type": "registry:ui",
-      "title": "Infinite Scroll",
-      "description": "触底哨兵触发加载更多。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn"
-      ],
-      "files": [
-        {
-          "path": "registry/ui/infinite-scroll.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/infinite-scroll.tsx"
-        }
-      ]
-    },
-    {
-      "name": "currency-input",
-      "type": "registry:ui",
-      "title": "Currency Input",
-      "description": "数字输入并预览货币格式。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn"
-      ],
-      "files": [
-        {
-          "path": "registry/ui/currency-input.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/currency-input.tsx"
         }
       ]
     },
@@ -570,7 +390,8 @@
       "dependencies": [],
       "registryDependencies": [
         "cn",
-        "use-animation-active"
+        "use-animation-active",
+        "use-prefers-reduced-motion"
       ],
       "files": [
         {
@@ -1206,102 +1027,6 @@
       ]
     },
     {
-      "name": "jelly-radio",
-      "type": "registry:ui",
-      "title": "Jelly Radio",
-      "description": "选项间移动的指示器带弹簧回弹。灵感来自 React Bits，原创实现，未打开源码。",
-      "dependencies": [
-        "@radix-ui/react-radio-group",
-        "motion"
-      ],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/ui/jelly-radio.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/jelly-radio.tsx"
-        }
-      ]
-    },
-    {
-      "name": "spring-check",
-      "type": "registry:ui",
-      "title": "Spring Check",
-      "description": "勾选用弹簧画出，并支持半选。灵感来自 React Bits，原创实现，未打开源码。",
-      "dependencies": [
-        "@radix-ui/react-checkbox",
-        "motion"
-      ],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/ui/spring-check.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/spring-check.tsx"
-        }
-      ]
-    },
-    {
-      "name": "peek-rating",
-      "type": "registry:ui",
-      "title": "Peek Rating",
-      "description": "悬停时预览分数，可半星，也可只读。灵感来自 React Bits，原创实现，未打开源码。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/ui/peek-rating.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/peek-rating.tsx"
-        }
-      ]
-    },
-    {
-      "name": "swipe-row",
-      "type": "registry:ui",
-      "title": "Swipe Row",
-      "description": "横向滑动露出操作，点击操作后关闭。灵感来自 React Bits，原创实现，未打开源码。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/ui/swipe-row.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/swipe-row.tsx"
-        }
-      ]
-    },
-    {
-      "name": "fuse-button",
-      "type": "registry:ui",
-      "title": "Fuse Button",
-      "description": "按住直到引信环烧完才触发。圆环和 holdMs / onComplete。灵感来自 React Bits，原创实现，未打开源码。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/ui/fuse-button.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/fuse-button.tsx"
-        }
-      ]
-    },
-    {
       "name": "pulse-heart",
       "type": "registry:ui",
       "title": "Pulse Heart",
@@ -1639,66 +1364,6 @@
       ]
     },
     {
-      "name": "placeholder-vanish-input",
-      "type": "registry:ui",
-      "title": "Placeholder Vanish Input",
-      "description": "灵感来自 Aceternity，原创实现。占位文案轮换；提交时已输入的文字散成粒子。",
-      "dependencies": [
-        "motion"
-      ],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/placeholder-vanish-input.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/placeholder-vanish-input.tsx"
-        }
-      ]
-    },
-    {
-      "name": "link-preview",
-      "type": "registry:ui",
-      "title": "Link Preview",
-      "description": "灵感来自 Hover.dev，原创实现。悬停或聚焦链接时，弹簧卡片展示标题和页面图。图片用 image 属性，不调用截图服务。",
-      "dependencies": [
-        "motion"
-      ],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/link-preview.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/link-preview.tsx"
-        }
-      ]
-    },
-    {
-      "name": "avatar-group-tooltip",
-      "type": "registry:ui",
-      "title": "Avatar Group Tooltip",
-      "description": "灵感来自 Hover.dev，原创实现。重叠头像在悬停时抬起，名字提示跟随指针，超出数量显示 +N。",
-      "dependencies": [
-        "motion"
-      ],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/avatar-group-tooltip.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/avatar-group-tooltip.tsx"
-        }
-      ]
-    },
-    {
       "name": "shuffle-grid-hero",
       "type": "registry:ui",
       "title": "Shuffle Grid Hero",
@@ -1715,66 +1380,6 @@
           "path": "registry/effects/shuffle-grid-hero.tsx",
           "type": "registry:ui",
           "target": "components/ui/shuffle-grid-hero.tsx"
-        }
-      ]
-    },
-    {
-      "name": "sortable-list",
-      "type": "registry:ui",
-      "title": "Sortable List",
-      "description": "灵感来自 Linear，原创实现。用 Motion Reorder 拖动手柄排序，聚焦后可用上下方向键移动。",
-      "dependencies": [
-        "motion"
-      ],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/sortable-list.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/sortable-list.tsx"
-        }
-      ]
-    },
-    {
-      "name": "countdown-timer",
-      "type": "registry:ui",
-      "title": "Countdown Timer",
-      "description": "灵感来自 Apple，原创实现。天、时、分、秒用滚动数字显示，到点调用 onComplete。confetti 开启时播放与 confetti-burst 同色的纸屑，不嵌套那个按钮。",
-      "dependencies": [
-        "motion"
-      ],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/countdown-timer.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/countdown-timer.tsx"
-        }
-      ]
-    },
-    {
-      "name": "diff-viewer",
-      "type": "registry:ui",
-      "title": "Diff Viewer",
-      "description": "灵感来自 GitHub，原创实现。并排或合并查看差异，改动词内联高亮，未改动的长段可以折叠。diff 包按需加载。",
-      "dependencies": [
-        "diff"
-      ],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/diff-viewer.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/diff-viewer.tsx"
         }
       ]
     },
@@ -1871,46 +1476,6 @@
           "path": "registry/effects/macbook-scroll.tsx",
           "type": "registry:ui",
           "target": "components/ui/macbook-scroll.tsx"
-        }
-      ]
-    },
-    {
-      "name": "json-viewer",
-      "type": "registry:ui",
-      "title": "JSON Viewer",
-      "description": "灵感来自 Retool，原创实现。可折叠的类型着色树，支持复制路径和值、搜索高亮，长列表虚拟滚动。",
-      "dependencies": [
-        "@tanstack/react-virtual"
-      ],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/json-viewer.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/json-viewer.tsx"
-        }
-      ]
-    },
-    {
-      "name": "heatmap-calendar",
-      "type": "registry:ui",
-      "title": "Heatmap Calendar",
-      "description": "灵感来自 GitHub，原创实现。一年的密度格，悬停或聚焦显示提示，按列错开进入。",
-      "dependencies": [
-        "motion"
-      ],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/heatmap-calendar.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/heatmap-calendar.tsx"
         }
       ]
     },
@@ -2172,43 +1737,6 @@
       ]
     },
     {
-      "name": "signature-pad",
-      "type": "registry:ui",
-      "title": "Signature Pad",
-      "description": "灵感来自 DocuSign，原创实现。指针速度决定线宽，二次曲线平滑，可撤销、清除、改颜色和粗细，导出 PNG 或 SVG，也可以输入姓名生成签名。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/signature-pad.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/signature-pad.tsx"
-        }
-      ]
-    },
-    {
-      "name": "reaction-bar",
-      "type": "registry:ui",
-      "title": "Reaction Bar",
-      "description": "表情反应条。计数用数字滚动，选中时轻轻弹一下。",
-      "dependencies": [
-        "motion"
-      ],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/reaction-bar.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/reaction-bar.tsx"
-        }
-      ]
-    },
-    {
       "name": "image-tube-scroll",
       "type": "registry:ui",
       "title": "Image Tube Scroll",
@@ -2309,23 +1837,6 @@
       ]
     },
     {
-      "name": "curved-scrollbar",
-      "type": "registry:ui",
-      "title": "Curved Scrollbar",
-      "description": "灵感来自 Codrops Custom curved corner scrollbars，原创实现。轨道沿圆角弯曲，滑块跟着滚动走。原生滚动保留，只隐藏原生条。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/curved-scrollbar.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/curved-scrollbar.tsx"
-        }
-      ]
-    },
-    {
       "name": "particle-hourglass",
       "type": "registry:ui",
       "title": "Particle Hourglass",
@@ -2345,40 +1856,6 @@
       ]
     },
     {
-      "name": "invoice-preview",
-      "type": "registry:ui",
-      "title": "Invoice Preview",
-      "description": "发票预览：抬头、明细、税费、合计和二维码占位。金额用 Intl.NumberFormat，并带打印样式。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/invoice-preview.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/invoice-preview.tsx"
-        }
-      ]
-    },
-    {
-      "name": "shortcuts-dialog",
-      "type": "registry:ui",
-      "title": "Shortcuts Dialog",
-      "description": "按 ? 打开快捷键面板，可以搜索，按键用 Kbd 显示。附带 useHotkey，会区分 macOS 与 Windows 的修饰键。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/shortcuts-dialog.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/shortcuts-dialog.tsx"
-        }
-      ]
-    },
-    {
       "name": "plan-compare-table",
       "type": "registry:ui",
       "title": "Plan Compare Table",
@@ -2392,26 +1869,6 @@
           "path": "registry/sections/plan-compare-table.tsx",
           "type": "registry:ui",
           "target": "components/ui/plan-compare-table.tsx"
-        }
-      ]
-    },
-    {
-      "name": "timezone-clock",
-      "type": "registry:ui",
-      "title": "Timezone Clock",
-      "description": "多城市时钟，可切换表盘和数字，标出昼夜和相对时差。秒针有弹性，减弱动效时改为跳动。",
-      "dependencies": [
-        "motion"
-      ],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/timezone-clock.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/timezone-clock.tsx"
         }
       ]
     },
@@ -2491,46 +1948,6 @@
           "path": "registry/effects/audio-spectrum.tsx",
           "type": "registry:ui",
           "target": "components/ui/audio-spectrum.tsx"
-        }
-      ]
-    },
-    {
-      "name": "credit-card-form",
-      "type": "registry:ui",
-      "title": "Credit Card Form",
-      "description": "卡号、有效期和安全码自动分段，按 BIN 识别卡组织，并用 Luhn 校验。聚焦安全码时卡面翻到背面。",
-      "dependencies": [
-        "motion"
-      ],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/credit-card-form.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/credit-card-form.tsx"
-        }
-      ]
-    },
-    {
-      "name": "coupon-input",
-      "type": "registry:ui",
-      "title": "Coupon Input",
-      "description": "应用优惠码。加载、成功芯片和失败抖动由外部 validate 决定。",
-      "dependencies": [
-        "motion"
-      ],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/coupon-input.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/coupon-input.tsx"
         }
       ]
     },
@@ -2685,24 +2102,6 @@
       ]
     },
     {
-      "name": "uptime-bars",
-      "type": "registry:ui",
-      "title": "Uptime Bars",
-      "description": "灵感来自 Linear 状态页与 Better Stack，原创实现。90 天每天一根细条，悬停看当天，可按服务折叠。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/uptime-bars.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/uptime-bars.tsx"
-        }
-      ]
-    },
-    {
       "name": "status-page",
       "type": "registry:ui",
       "title": "Status Page",
@@ -2711,7 +2110,6 @@
       "registryDependencies": [
         "cn",
         "scroll-svg-graph",
-        "uptime-bars",
         "use-prefers-reduced-motion"
       ],
       "files": [
@@ -2743,24 +2141,6 @@
       ]
     },
     {
-      "name": "api-key-manager",
-      "type": "registry:ui",
-      "title": "API Key Manager",
-      "description": "灵感来自 Mintlify、fal 与 v0，原创实现。掩码密钥可复制，新密钥只显示一次，吊销需要确认。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/api-key-manager.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/api-key-manager.tsx"
-        }
-      ]
-    },
-    {
       "name": "help-center-index",
       "type": "registry:ui",
       "title": "Help Center Index",
@@ -2775,26 +2155,6 @@
           "path": "registry/sections/help-center-index.tsx",
           "type": "registry:ui",
           "target": "components/ui/help-center-index.tsx"
-        }
-      ]
-    },
-    {
-      "name": "active-sessions-list",
-      "type": "registry:ui",
-      "title": "Active Sessions List",
-      "description": "灵感来自 Railway 会话列表与 Replit 登出确认（经由 Mobbin），原创实现。设备用内联 SVG，显示浏览器、系统、城市和相对时间，当前设备有标记。可登出一台或其余全部，都要确认。被移除的行会收起。",
-      "dependencies": [
-        "motion"
-      ],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/active-sessions-list.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/active-sessions-list.tsx"
         }
       ]
     },
@@ -2825,27 +2185,6 @@
           "path": "registry/hooks/use-measure.ts",
           "type": "registry:hook",
           "target": "hooks/use-measure.ts"
-        }
-      ]
-    },
-    {
-      "name": "feedback-widget",
-      "type": "registry:ui",
-      "title": "Feedback Widget",
-      "description": "右下角 Feedback 按钮打开面板。四个表情选中时弹一下，可填写文字并切换是否附上截图。提交后显示 Thanks ✓ 并自动关闭，调用 onSubmit({ rating, message })。点外面或按 Esc 关闭。灵感来自常见 SaaS 反馈组件，原创实现。减弱动效时不弹跳。",
-      "dependencies": [
-        "motion"
-      ],
-      "registryDependencies": [
-        "cn",
-        "use-click-outside",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/feedback-widget.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/feedback-widget.tsx"
         }
       ]
     },
@@ -2899,24 +2238,6 @@
           "path": "registry/effects/card-toss-stack.tsx",
           "type": "registry:ui",
           "target": "components/ui/card-toss-stack.tsx"
-        }
-      ]
-    },
-    {
-      "name": "sticky-note-board",
-      "type": "registry:ui",
-      "title": "Sticky Note Board",
-      "description": "原创实现。便利贴可以拖动，松手后按出手速度继续滑一段，并随横向速度倾斜。方向键每次挪 24 像素。减弱动效时停在落点，不再滑、不再倾斜。没有新增依赖。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/sticky-note-board.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/sticky-note-board.tsx"
         }
       ]
     },
@@ -2999,24 +2320,6 @@
       ]
     },
     {
-      "name": "jelly-button",
-      "type": "registry:ui",
-      "title": "Jelly Button",
-      "description": "原创实现。按下时按钮被弹簧压扁，松手后弹回，点击仍然触发。回车和空格同样会按下。减弱动效时不压扁。没有新增依赖，也不使用 matter-js。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/jelly-button.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/jelly-button.tsx"
-        }
-      ]
-    },
-    {
       "name": "spring-drawer",
       "type": "registry:ui",
       "title": "Spring Drawer",
@@ -3035,24 +2338,6 @@
       ]
     },
     {
-      "name": "magnet-chips",
-      "type": "registry:ui",
-      "title": "Magnet Chips",
-      "description": "原创实现。筛选芯片拖进对齐区后，沿动画帧吸到同一行。方向键或回车也能放进去。减弱动效时立刻对齐，不申请动画帧。只用组件自己的指针和动画帧，不使用 matter-js，没有新增依赖。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/magnet-chips.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/magnet-chips.tsx"
-        }
-      ]
-    },
-    {
       "name": "folder-stack",
       "type": "registry:ui",
       "title": "Folder Stack",
@@ -3067,26 +2352,6 @@
           "path": "registry/effects/folder-stack.tsx",
           "type": "registry:ui",
           "target": "components/ui/folder-stack.tsx"
-        }
-      ]
-    },
-    {
-      "name": "physics-dropzone",
-      "type": "registry:ui",
-      "title": "Physics Dropzone",
-      "description": "原创实现。文件图标拖进落点后，由已安装的 matter-js 落到一堆，并显示进度。方向键或回车也能放进去。减弱动效时不创建物理引擎、不申请动画帧，文件直接出现在堆里并且进度已满。没有新增依赖。",
-      "dependencies": [
-        "matter-js"
-      ],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/physics-dropzone.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/physics-dropzone.tsx"
         }
       ]
     },

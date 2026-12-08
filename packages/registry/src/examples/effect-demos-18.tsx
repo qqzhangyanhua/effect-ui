@@ -2,14 +2,9 @@
 
 import { useState } from "react"
 
-import { CurvedScrollbar } from "../effects/curved-scrollbar"
 import { FireworksShow } from "../effects/fireworks-show"
 import { ImageTubeScroll } from "../effects/image-tube-scroll"
-import { InvoicePreview } from "../effects/invoice-preview"
-
 import { ParticleHourglass } from "../effects/particle-hourglass"
-import { ShortcutsDialog } from "../effects/shortcuts-dialog"
-import { TimezoneClock } from "../effects/timezone-clock"
 import { WobbleLineCursor } from "../effects/wobble-line-cursor"
 import { DepthFogGallery } from "../sections/depth-fog-gallery"
 import { PlanCompareTable } from "../sections/plan-compare-table"
@@ -52,18 +47,6 @@ export function TelescopeZoomScrollDemo() {
   return <TelescopeZoomScroll className="w-full" />
 }
 
-export function CurvedScrollbarDemo({ radius = 28 }: { radius?: number } = {}) {
-  return (
-    <CurvedScrollbar className="h-64 w-full" radius={radius}>
-      <div className="space-y-3 p-4 pr-8 text-sm">
-        {Array.from({ length: 12 }, (_, index) => (
-          <p key={index}>第 {index + 1} 段。轨道沿着圆角走，滑块跟着这段内容移动。</p>
-        ))}
-      </div>
-    </CurvedScrollbar>
-  )
-}
-
 export function ParticleHourglassDemo({
   count,
   colors,
@@ -89,18 +72,6 @@ export function ParticleHourglassDemo({
   )
 }
 
-export function InvoicePreviewDemo() {
-  return <InvoicePreview />
-}
-
-export function ShortcutsDialogDemo() {
-  return <ShortcutsDialog />
-}
-
 export function PlanCompareTableDemo() {
   return <PlanCompareTable className="w-full" />
-}
-
-export function TimezoneClockDemo() {
-  return <TimezoneClock className="w-full" />
 }

@@ -5,13 +5,11 @@ import { cleanup, fireEvent, render, screen, within } from "@testing-library/rea
 import "@testing-library/jest-dom/vitest"
 
 import { AppleCardsCarousel } from "./apple-cards-carousel"
-import { AvatarGroupTooltip } from "./avatar-group-tooltip"
 import { CardSwap } from "./card-swap"
 import { EvervaultCard } from "./evervault-card"
 import { GlassCard } from "./glass-card"
 import { GlowingEdge } from "./glowing-edge"
 import { HologramCard } from "./hologram-card"
-import { LinkPreview } from "./link-preview"
 import { PerspectiveCard } from "./perspective-card"
 import { StickerPeel } from "./sticker-peel"
 import { Keycap3D } from "../ui/keycap-3d"
@@ -191,32 +189,6 @@ test("键帽在减弱动效时过渡为 none", () => {
   installMatchMedia(true)
   render(<Keycap3D keys={["Q"]} />)
   expect(styleOf(screen.getByRole("button", { name: "Q" }))).toContain("transition: none")
-})
-
-test("链接预览和头像", () => {
-  const link = render(<LinkPreview href="#a" title="预览">查看</LinkPreview>)
-  fireEvent.mouseEnter(q(link).getByRole("link"))
-  const pop = link.container.querySelector(".absolute")
-  expect(pop).toHaveClass("w-64")
-  link.unmount()
-  const linkWide = render(
-    <LinkPreview href="#a" title="预览" size={180} intensity={1} scale={1} speed={1}>
-      查看
-    </LinkPreview>,
-  )
-  fireEvent.mouseEnter(q(linkWide).getByRole("link"))
-  const popWide = linkWide.container.querySelector(".absolute")
-  expect(popWide).not.toHaveClass("w-64")
-  expect(styleOf(popWide)).toContain("180px")
-
-  const avatars = render(<AvatarGroupTooltip />)
-  const avatarsSame = render(<AvatarGroupTooltip max={4} scale={1} intensity={1} size={48} speed={1} />)
-  expect(q(avatars).getAllByRole("button")).toHaveLength(q(avatarsSame).getAllByRole("button").length)
-  expect(q(avatars).getByRole("button", { name: "林夏" })).toHaveClass("size-12")
-  const avatarsFew = render(<AvatarGroupTooltip max={2} size={32} />)
-  expect(q(avatarsFew).getAllByRole("button")).toHaveLength(3)
-  expect(q(avatarsFew).getByRole("button", { name: "林夏" })).not.toHaveClass("size-12")
-  expect(styleOf(q(avatarsFew).getByRole("button", { name: "林夏" }))).toContain("32px")
 })
 
 test("全息卡起始值沿用原动画，换色和强度改写样式", () => {

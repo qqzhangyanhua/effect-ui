@@ -15,7 +15,6 @@ import { InfiniteCanvasGallery } from "./infinite-canvas-gallery"
 import { LiquidMorphSlideshow } from "./liquid-morph-slideshow"
 import { LoomThreadsMarquee } from "./loom-threads-marquee"
 import { ProximityScaleGrid } from "./proximity-scale-grid"
-import { SortableList } from "./sortable-list"
 import { ThumbnailFlowPath } from "./thumbnail-flow-path"
 
 
@@ -76,10 +75,6 @@ test("起始值与不传的标记相同", () => {
   const canvasSame = render(<InfiniteCanvasGallery gap={168} size={160} />)
   expect(markup(canvasSame.container)).toBe(markup(canvas.container))
 
-  const sortable = render(<SortableList />)
-  const sortableSame = render(<SortableList gap={8} />)
-  expect(markup(sortableSame.container)).toBe(markup(sortable.container))
-
   const thumbs = render(<ThumbnailFlowPath />)
   const thumbsSame = render(<ThumbnailFlowPath duration={1350} delay={120} size={64} gap={12} />)
   expect(markup(thumbsSame.container)).toBe(markup(thumbs.container))
@@ -100,9 +95,6 @@ test("新 prop 会改变能画出来的标记", () => {
 
   const gallery = render(<InfiniteCanvasGallery size={100} />)
   expect(gallery.container.querySelector("[style*='width: 100px']")).toBeTruthy()
-
-  const sortable = render(<SortableList gap={16} />)
-  expect(sortable.container.querySelector("ul")?.getAttribute("style")).toContain("gap: 16px")
 
   installMatchMedia(true)
     })

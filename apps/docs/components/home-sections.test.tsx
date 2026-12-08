@@ -63,7 +63,7 @@ afterEach(() => {
 test("首页三段把标题和主按钮留在可点的前景里", () => {
   render(<HomePage />)
 
-  const title = screen.getByRole("heading", { level: 1, name: /特效和基础组件/ })
+  const title = screen.getByRole("heading", { level: 1, name: /特效组件/ })
   expect(title.closest("[aria-hidden='true']")).toBeNull()
 
   const start = screen.getByRole("link", { name: "开始使用" })
@@ -94,9 +94,8 @@ test("展示区分类可切换，离开视口时不挂上循环文字", async ()
   expect(document.querySelector("[data-slot='iridescent-edge-card']")).not.toBeNull()
   expect(document.querySelector("[data-slot='glowing-edge']")).toBeNull()
 
-  await user.click(screen.getByRole("tab", { name: "动态按钮" }))
-  expect(screen.getByRole("button", { name: "探索全部组件" })).toBeTruthy()
-  expect(screen.getByRole("button", { name: "按一下回弹" })).toBeTruthy()
+  await user.click(screen.getByRole("tab", { name: "交互卡片" }))
+  expect(screen.getByText("抬起一点，光留在边缘")).toBeTruthy()
 })
 
 test("减弱动效时正文仍在，氛围停在静态", () => {

@@ -1,10 +1,9 @@
 # effect-ui
 
-把 **shadcn/ui** 基础组件和多个 MIT 开源 React 特效库整合到同一套工具箱：组件多、特效多，用 shadcn registry / CLI **复制进项目**，而不是再装一个黑盒依赖。
+把多个 MIT 开源 React 特效整合到同一套工具箱，用 shadcn registry / CLI **复制进项目**，而不是再装一个黑盒依赖。
 
 ## 它是什么
 
-- **基础层**：基于 shadcn/ui（MIT）的 Button、Input、Dialog、Dropdown、Tabs、Card、Toast、Tooltip 等。
 - **特效层**：从 Magic UI、Animata、Motion Primitives、Cult UI 移植并统一 API；同类效果如需补充则原创实现。
 - **分发方式**：兼容 shadcn 的 `registry.json`，可用 `npx shadcn add <url>` 安装。
 - **文档站**：Next.js App Router + Tailwind CSS v4 + Motion，每个组件都有实时预览、源码和 props 文档。
@@ -63,12 +62,6 @@ registry.json shadcn 兼容总表
 ```
 
 ## 组件列表
-
-### 基础组件（shadcn/ui）
-
-复选、单选、选择各自收成一个文档入口，已有的增强和动效跟基础组件在同一页里向下滚动查看。路径是 `/docs/checkboxes`、`/docs/radios`、`/docs/selects`。
-
-button · input · textarea · label · card · badge · separator · dialog · sheet · dropdown-menu · tabs · tooltip · sonner · checkbox · select · accordion · popover · avatar · alert · alert-dialog · aspect-ratio · breadcrumb · carousel · chart · command · context-menu · drawer · input-otp · menubar · navigation-menu · pagination · progress · radio-group · resizable · scroll-area · sidebar · skeleton · table · toggle-group · data-table · input-group · button-group · kbd · item · native-select · combobox · date-picker
 
 ### Hooks
 
@@ -183,72 +176,13 @@ text-style
 | folder-reveal | Smooth UI |
 | apple-cards-carousel | 灵感来自 Aceternity，原创实现 |
 
-### 按钮
-
-文档侧栏只有一个「按钮」入口，全部按钮在 `/docs/buttons` 同一页里向下滚动查看。
-
-| 组件 | 来源 |
-| --- | --- |
-| button | shadcn/ui |
-| button-group | shadcn/ui |
-| button-plus | 原创 |
-| fuse-button | 灵感来自 React Bits，原创实现，未打开源码 |
-| ripple-button | Animata |
-| shimmer-button | Magic UI |
-| pulse-button | Magic UI |
-| neon-button | 原创 |
-| rainbow-button | Magic UI |
-| interactive-hover-button | Magic UI |
-| gooey-button | 原创 |
-| animated-subscribe-button | Magic UI |
-| copy-button | Cult UI |
-| loading-button | shadcn-ui-expansions |
-| star-wars-button | SyntaxUI |
-| hover-attention-button | SyntaxUI |
-| eco-mode-button | SyntaxUI |
-| rotating-complete-button | SyntaxUI |
-| stitches-button | SyntaxUI（原作者 Saud） |
-| heartbeat-button | SyntaxUI |
-| neubrutalism-button | SyntaxUI |
-| 3d-button | SyntaxUI |
-| heart-like-button | Uiverse galaxy（作者 LilaRest） |
-| download-size-button | Uiverse galaxy（作者 satyamchaudharydev） |
-| lift-gradient-border-button | Uiverse galaxy（作者 SelfMadeSystem） |
-| jelly-button | 原创 |
-
-### 输入
-
-文档侧栏只有一个「输入」入口，全部输入在 `/docs/inputs` 同一页里向下滚动查看。
-
-| 组件 | 来源 |
-| --- | --- |
-| input | shadcn/ui |
-| input-group | shadcn/ui |
-| input-otp | shadcn/ui |
-| input-plus | 原创 |
-| floating-label-input | Smooth UI |
-| tag-input | Kibo UI |
-| phone-input | react-phone-number-input |
-| currency-input | 原创 |
-| coupon-input | 原创 |
-| prompt-input | prompt-kit |
-| mic-search-input | Uiverse galaxy（作者 vinodjangid07） |
-| newsletter-input | Uiverse galaxy（作者 deepak16375） |
-| pin-display-input | Uiverse galaxy（作者 barisdogansutcu） |
-| placeholder-vanish-input | 灵感来自 Aceternity，原创实现 |
-
 ### 微交互
 
 | 组件 | 来源 |
 | --- | --- |
-| jelly-radio | 灵感来自 React Bits，原创实现，未打开源码 |
-| spring-check | 灵感来自 React Bits，原创实现，未打开源码 |
-| peek-rating | 灵感来自 React Bits，原创实现，未打开源码 |
-| swipe-row | 灵感来自 React Bits，原创实现，未打开源码 |
 | pulse-heart | 灵感来自 React Bits，原创实现，未打开源码 |
 | lattice-loader | 灵感来自 React Bits，原创实现，未打开源码 |
 | warm-tooltip | 灵感来自 React Bits，原创实现，未打开源码 |
-| reaction-bar | 原创 |
 | reaction-tray | 原创 |
 
 ### 加载
@@ -360,18 +294,13 @@ text-style
 
 ### 原创动效与实用组件
 
-登记在 `Batch 14`（`Batch 13` 已用于 React Bits 灵感动效）。未打开 Aceternity、Hover.dev、Linear、Apple、GitHub 的源码。`vortex-background` 是向心辉光漩涡。`simplex-noise` 与 `diff` 按需动态加载。
+登记在 `Batch 14`（`Batch 13` 已用于 React Bits 灵感动效）。未打开 Aceternity、Hover.dev、Linear、Apple、GitHub 的源码。`vortex-background` 是向心辉光漩涡。`simplex-noise` 按需动态加载。
 
 | 组件 | 来源 |
 | --- | --- |
 | vortex-background | 灵感来自 Aceternity，原创实现 |
 | beams-collision | 灵感来自 Aceternity，原创实现 |
-| link-preview | 灵感来自 Hover.dev，原创实现 |
-| avatar-group-tooltip | 灵感来自 Hover.dev，原创实现 |
 | shuffle-grid-hero | 灵感来自 Aceternity，原创实现 |
-| sortable-list | 灵感来自 Linear，原创实现 |
-| countdown-timer | 灵感来自 Apple，原创实现 |
-| diff-viewer | 灵感来自 GitHub，原创实现 |
 
 ### 滚动透镜与检索组件
 
@@ -384,8 +313,6 @@ text-style
 | sticky-grid-scroll | 灵感来自 Codrops，原创实现 |
 | svg-mask-scroll-transition | 灵感来自 Codrops，原创实现 |
 | macbook-scroll | 灵感来自 Aceternity，原创实现 |
-| json-viewer | 灵感来自 Retool，原创实现 |
-| heatmap-calendar | 灵感来自 GitHub，原创实现 |
 | text-generate | 灵感来自 Vercel，原创实现 |
 | resource-search-hero | 灵感来自 Maze，原创实现 |
 
@@ -403,7 +330,7 @@ text-style
 
 ### 星系、布料与协作表单
 
-登记在 `Batch 17`（`Batch 16` 已用于织物、海面与协作清单）。未打开这些来源的源码，未移植其组件。未使用 GSAP 或 tldraw，没有新增依赖。WebGL 一律懒加载已有的 OGL，失败或减弱动效时用 CSS 画面。`signature-pad` 只用画布，不引入签名库。
+登记在 `Batch 17`（`Batch 16` 已用于织物、海面与协作清单）。未打开这些来源的源码，未移植其组件。未使用 GSAP 或 tldraw，没有新增依赖。WebGL 一律懒加载已有的 OGL，失败或减弱动效时用 CSS 画面。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -413,8 +340,6 @@ text-style
 | scroll-svg-graph | 灵感来自 Codrops Scroll-Driven SVG Graph，原创实现 |
 | petal-dissolve-text | 灵感来自 Codrops Clair Obscur Gommage，原创实现 |
 | data-tunnel | 灵感来自 Codrops Data Tunnel，原创实现 |
-| signature-pad | 灵感来自 DocuSign，原创实现 |
-| reaction-bar | 原创 |
 
 ### 管道、沙漏与收件箱
 
@@ -427,16 +352,12 @@ text-style
 | fireworks-show | 灵感来自 Codrops Fireworks 2026，原创实现 |
 | wobble-line-cursor | 灵感来自 Codrops Cursor Line Wobble，原创实现 |
 | telescope-zoom-scroll | 灵感来自 Codrops Telescope Zoom，原创实现 |
-| curved-scrollbar | 灵感来自 Codrops Custom curved corner scrollbars，原创实现 |
 | particle-hourglass | 灵感来自 Codrops Sands of Time，原创实现 |
-| invoice-preview | 原创 |
-| shortcuts-dialog | 原创 |
 | plan-compare-table | 原创 |
-| timezone-clock | 原创 |
 
 ### 频谱
 
-登记在 `Batch 19`。未打开 Codrops 源码，未移植其组件。未使用 GSAP 或 tldraw，没有新增依赖。WebGL 懒加载已有的 OGL。离开视口时暂停动画帧。减弱动效时液体幻灯改为交叉淡入，波场停在静帧，3D 卡片改为横向滚动，翻页文字直接显示，滚动字母只变色，频谱改为静态条，卡面不翻转。
+登记在 `Batch 19`。未打开 Codrops 源码，未移植其组件。未使用 GSAP 或 tldraw，没有新增依赖。WebGL 懒加载已有的 OGL。离开视口时暂停动画帧。减弱动效时液体幻灯改为交叉淡入，波场停在静帧，3D 卡片改为横向滚动，翻页文字直接显示，滚动字母只变色，频谱改为静态条。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -444,7 +365,6 @@ text-style
 | wavefield-neon | 灵感来自 Codrops Wavefield Shader，原创实现 |
 | text-3d-scroll | 灵感来自 Codrops 3D Text Scroll Animations，原创实现 |
 | audio-spectrum | 灵感来自 Spotify visualiser，原创实现。实时频谱 |
-| credit-card-form | 原创 |
 | gantt-timeline | 原创 |
 
 ### 光栅、状态页与帮助中心
@@ -460,15 +380,13 @@ text-style
 | tiled-swirl-loader | 灵感来自 Codrops Tiled Swirl，原创实现 |
 | keyhole-scroll-reveal | 灵感来自 Codrops Scroll-Synced Slideshow with Keyhole Effect，原创实现 |
 | rubber-band-drag | 灵感来自 Liam Egan Rubber banding，原创实现 |
-| uptime-bars | 灵感来自 Linear 状态页与 Better Stack，原创实现 |
 | status-page | 灵感来自 Eventbrite 与 Linear 状态页，原创实现 |
 | integrations-directory | 灵感来自 Vercel 与 ClickUp，原创实现 |
-| api-key-manager | 灵感来自 Mintlify、fal 与 v0，原创实现 |
 | help-center-index | 灵感来自 Notion 帮助中心，原创实现 |
 
 ### 字符点阵、视频对话框与会话
 
-登记在 `Batch 21`。上一批光栅组件已占用 `Batch 20`。动效与两个交互组件移植自 Magic UI（MIT，Copyright (c) Magic UI），并改成 effect-ui 的 props 与 Tailwind v4 主题变量。其余一项为原创实现，版式参考 Mobbin 里的产品界面，没有复制文案或标志。未使用 GSAP 或 tldraw，没有新增依赖。离开视口时暂停动画帧。减弱动效时点阵、透视网格和粒子停在静帧，文字立刻显示，视频暂停并露出封面，光标恢复系统样式，斜纹不再漂移。
+登记在 `Batch 21`。上一批光栅组件已占用 `Batch 20`。这些组件移植自 Magic UI（MIT，Copyright (c) Magic UI），并改成 effect-ui 的 props 与 Tailwind v4 主题变量。未使用 GSAP 或 tldraw，没有新增依赖。离开视口时暂停动画帧。减弱动效时点阵、透视网格和粒子停在静帧，文字立刻显示，视频暂停并露出封面，光标恢复系统样式，斜纹不再漂移。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -482,7 +400,6 @@ text-style
 | line-shadow-text | Magic UI，MIT |
 | hero-video-dialog | Magic UI，MIT |
 | animated-subscribe-button | Magic UI，MIT |
-| active-sessions-list | 灵感来自 Railway 与 Replit（经由 Mobbin），原创实现 |
 
 ### 路由交叉、围裙面板与干净关闭
 
@@ -696,7 +613,7 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 
 ### 编号条、表媒与散落照片
 
-登记在 `Batch 69`。放大镜与墨线已占用 `Batch 68`。这是第 63 批调研里的六个交互，全部原创。运动参考 Mobbin 上的编号水平条、左表右媒、词块入槽、弧角拨杆、拼图滑块和散落照片拖动，没有复制代码或素材，也没有移植头。`strip-step-expand` 是水平编号条，折叠时标题竖排，展开时占宽，不是 `shared-layout-expand` 的共享布局放大卡。`tab-media-swap` 是左侧特性列表配右侧媒体交叉切换，不是前后擦除，也不是作品集横卡。`seed-slot-drop` 把词块拖进或点进固定空槽，填满后有一记脉冲，不是 `physics-dropzone` 的自由落区。`oscillation-arc-dial` 沿弧轨拖拇指，松手弹簧振荡后吸附刻度，不是 `particle-dial-reveal`，也不是 `barrel-value-wheel` 或 `ruler-tick-scrub`。`puzzle-slide-fit` 让拼图块跟着底滑块走，对齐缺口才成功，不是 `before-after-wipe`。`scatter-photo-drag` 是散落倾斜的占位照片，可以自由拖动并带一点惯性，不是 `peek-fan-stack` 或 `sticky-note-board`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：编号条瞬时切换，媒体不再交叉淡入并关掉自动播放，词块改为点选，弧拨不再振荡，拼图改成一键对齐，照片拖动不再惯性。离开视口时自动播放、弹簧和惯性帧都会停下。
+登记在 `Batch 69`。放大镜与墨线已占用 `Batch 68`。这是第 63 批调研里的六个交互，全部原创。运动参考 Mobbin 上的编号水平条、左表右媒、词块入槽、弧角拨杆、拼图滑块和散落照片拖动，没有复制代码或素材，也没有移植头。`strip-step-expand` 是水平编号条，折叠时标题竖排，展开时占宽，不是 `shared-layout-expand` 的共享布局放大卡。`tab-media-swap` 是左侧特性列表配右侧媒体交叉切换，不是前后擦除，也不是作品集横卡。`seed-slot-drop` 把词块拖进或点进固定空槽，填满后有一记脉冲，不是 `physics-dropzone` 的自由落区。`oscillation-arc-dial` 沿弧轨拖拇指，松手弹簧振荡后吸附刻度，不是 `particle-dial-reveal`，也不是 `barrel-value-wheel` 或 `ruler-tick-scrub`。`puzzle-slide-fit` 让拼图块跟着底滑块走，对齐缺口才成功，不是 `before-after-wipe`。`scatter-photo-drag` 是散落倾斜的占位照片，可以自由拖动并带一点惯性，不是 `peek-fan-stack`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：编号条瞬时切换，媒体不再交叉淡入并关掉自动播放，词块改为点选，弧拨不再振荡，拼图改成一键对齐，照片拖动不再惯性。离开视口时自动播放、弹簧和惯性帧都会停下。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -761,7 +678,7 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 
 ### 跳跃、裂开与评分
 
-登记在 `Batch 64`。柔光首页已占用 `Batch 63`。这是第 58 批调研里的六个交互，全部原创。运动参考 Mobbin 上的空格跳跃、滚动裂开、竖条错位、放射标签、聚光读字和拖动评分，没有复制代码或素材，也没有移植头。`space-jump-hero` 在聚焦后用空格或按钮让角色跳起，重力改变回落，不是滚动入场。`scroll-split-reveal` 把封面沿横缝分成上下两半再露出正文，不是 `scroll-parallax-layers` 的多层视差。`slice-shift-text` 把一句标题切成竖条再对齐，不是 `hero-text-stagger` 的按词出现。`radial-hotspot-labels` 用放射线连接可展开的标签，方向键能移动焦点。`spotlight-focus-blur` 让聚光区里的文字变清晰，不是 `mesh-glow-bg` 的背景色块。`drag-rate-tiles` 把卡片拖进左右落区并弹出，左右方向键也能评分，不是 `rubber-band-drag` 或 `sortable-list`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：跳跃不再位移，封面直接打开，标题不再错开，标签展开没有过渡，句子保持清晰，评分立刻生效。离开视口时连续动画和滚动监听暂停。
+登记在 `Batch 64`。柔光首页已占用 `Batch 63`。这是第 58 批调研里的六个交互，全部原创。运动参考 Mobbin 上的空格跳跃、滚动裂开、竖条错位、放射标签、聚光读字和拖动评分，没有复制代码或素材，也没有移植头。`space-jump-hero` 在聚焦后用空格或按钮让角色跳起，重力改变回落，不是滚动入场。`scroll-split-reveal` 把封面沿横缝分成上下两半再露出正文，不是 `scroll-parallax-layers` 的多层视差。`slice-shift-text` 把一句标题切成竖条再对齐，不是 `hero-text-stagger` 的按词出现。`radial-hotspot-labels` 用放射线连接可展开的标签，方向键能移动焦点。`spotlight-focus-blur` 让聚光区里的文字变清晰，不是 `mesh-glow-bg` 的背景色块。`drag-rate-tiles` 把卡片拖进左右落区并弹出，左右方向键也能评分，不是 `rubber-band-drag`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：跳跃不再位移，封面直接打开，标题不再错开，标签展开没有过渡，句子保持清晰，评分立刻生效。离开视口时连续动画和滚动监听暂停。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -1148,12 +1065,11 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 
 ### 抛掷
 
-登记在 `Batch 46`。origin 的新批次已占用 `Batch 36` 到 `Batch 45`。`card-toss-stack`、`sticky-note-board` 是原创实现，不是移植。每个组件自己算拖拽惯性，没有抽共享 hook，也没有新增依赖。减弱动效时卡片直接拿走、便利贴停在落点并且不再倾斜。
+登记在 `Batch 46`。origin 的新批次已占用 `Batch 36` 到 `Batch 45`。`card-toss-stack` 是原创实现，不是移植。每个组件自己算拖拽惯性，没有抽共享 hook，也没有新增依赖。减弱动效时卡片直接拿走。
 
 | 组件 | 来源 |
 | --- | --- |
 | card-toss-stack | 原创 |
-| sticky-note-board | 原创 |
 
 ### 罐子与球池
 
@@ -1167,27 +1083,24 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 
 ### 挂绳弹簧
 
-登记在 `Batch 48`。上一批罐子与球池已占用 `Batch 47`。`lanyard-badge`、`jelly-button`、`spring-drawer` 是原创实现，不是移植。各自用 Verlet 和弹簧积分，配合 `requestAnimationFrame`，没有新增依赖，也没有使用 matter-js。减弱动效时不跑积分循环：工牌竖直挂着，按钮不压扁，抽屉直接开合。
+登记在 `Batch 48`。上一批罐子与球池已占用 `Batch 47`。`lanyard-badge`、`spring-drawer` 是原创实现，不是移植。各自用 Verlet 和弹簧积分，配合 `requestAnimationFrame`，没有新增依赖，也没有使用 matter-js。减弱动效时不跑积分循环：工牌竖直挂着，抽屉直接开合。
 
 | 组件 | 来源 |
 | --- | --- |
 | lanyard-badge | 原创 |
-| jelly-button | 原创 |
 | spring-drawer | 原创 |
 
-### 吸附芯片、文件夹扇形与落点
+### 文件夹扇形
 
-登记在 `Batch 49`。上一批挂绳弹簧已占用 `Batch 48`。`magnet-chips`、`folder-stack`、`physics-dropzone` 是原创实现，不是移植。没有新增依赖。`physics-dropzone` 使用仓库里已经安装的 `matter-js`。`magnet-chips` 和 `folder-stack` 只用自己的指针和动画帧。减弱动效时芯片立刻对齐、文件夹不播放扇形动画、文件直接出现在堆里，并且不启动物理引擎、不申请动画帧。
+登记在 `Batch 49`。上一批挂绳弹簧已占用 `Batch 48`。`folder-stack` 是原创实现，不是移植。没有新增依赖，也不使用 `matter-js`，只用自己的指针和动画帧。减弱动效时文件夹不播放扇形动画，文件直接出现在堆里，并且不申请动画帧。
 
 | 组件 | 来源 |
 | --- | --- |
-| magnet-chips | 原创 |
 | folder-stack | 原创 |
-| physics-dropzone | 原创 |
 
 ### 上传与回应
 
-登记在 `Batch 50`。上一批吸附芯片已占用 `Batch 49`。`upload-orbit`、`empty-state-scene`、`reaction-tray` 是原创实现，不是移植。没有新增依赖。减弱动效时文件停在完成的一行、插画保持静止、表情计数立刻更新，不再绕圈、漂浮或弹出。
+登记在 `Batch 50`。上一批文件夹扇形已占用 `Batch 49`。`upload-orbit`、`empty-state-scene`、`reaction-tray` 是原创实现，不是移植。没有新增依赖。减弱动效时文件停在完成的一行、插画保持静止、表情计数立刻更新，不再绕圈、漂浮或弹出。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -1383,7 +1296,7 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 
 ### 漫画字、霓虹边框与反馈
 
-登记在 `Batch 22`。上一批字符点阵已占用 `Batch 21`。`comic-text`、`neon-gradient-card`、`cool-mode`、`pixel-image`、`geo-patterns` 移植自 Magic UI（MIT，Copyright (c) Magic UI）。`border-trail`、`glow-effect`、`text-shimmer-wave`、`toolbar-dynamic`、`toolbar-expandable`、`animated-background`、`disclosure` 移植自 Motion Primitives（MIT，Copyright (c) 2024 ibelick，Julien Thibeaut）。`use-click-outside` 与 `use-measure` 是原创钩子，后者用 ResizeObserver 测量尺寸。`feedback-widget` 灵感来自常见 SaaS 反馈组件，原创实现。未使用 GSAP 或 tldraw，没有新增依赖。离开视口时停止动画帧。减弱动效时漫画字不弹跳，霓虹和辉光静止，粒子不出现，像素图直接上色，边框圆点停住，文字只变色，工具栏宽度和高度立即切换，高亮直接跳转，折叠立即展开。
+登记在 `Batch 22`。上一批字符点阵已占用 `Batch 21`。`comic-text`、`neon-gradient-card`、`cool-mode`、`pixel-image`、`geo-patterns` 移植自 Magic UI（MIT，Copyright (c) Magic UI）。`border-trail`、`glow-effect`、`text-shimmer-wave`、`toolbar-dynamic`、`toolbar-expandable`、`animated-background`、`disclosure` 移植自 Motion Primitives（MIT，Copyright (c) 2024 ibelick，Julien Thibeaut）。`use-click-outside` 与 `use-measure` 是原创钩子，后者用 ResizeObserver 测量尺寸。 灵感来自常见 SaaS 反馈组件，原创实现。未使用 GSAP 或 tldraw，没有新增依赖。离开视口时停止动画帧。减弱动效时漫画字不弹跳，霓虹和辉光静止，粒子不出现，像素图直接上色，边框圆点停住，文字只变色，工具栏宽度和高度立即切换，高亮直接跳转，折叠立即展开。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -1401,7 +1314,6 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 | toolbar-expandable | Motion Primitives，MIT |
 | animated-background | Motion Primitives，MIT |
 | disclosure | Motion Primitives，MIT |
-| feedback-widget | 灵感来自常见 SaaS 反馈组件，原创实现 |
 
 ### 整页模板
 
@@ -1425,9 +1337,6 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 | 组件 | 来源 |
 | --- | --- |
 | dropzone | Kibo UI |
-| select-plus | 原创 |
-| checkbox-plus | 原创 |
-| radio-plus | 原创 |
 | multi-select | sersavan / Kibo UI |
 | date-range-picker | Origin UI（仅 `apps/origin/` MIT） |
 | timeline | Origin UI |
@@ -1436,9 +1345,7 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 | code-block | Kibo UI |
 | kanban | Kibo UI |
 | rich-text-editor | Kibo UI / Tiptap |
-| tree-view | 原创 |
 | virtual-list | TanStack Virtual |
-| infinite-scroll | 原创 |
 | masonry-gallery | react-photo-album |
 | lightbox | yet-another-react-lightbox |
 | emoji-picker | frimousse |
@@ -1467,14 +1374,14 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
  - 用到的 npm 包还要写进 `packages/registry/package.json` 的 `dependencies`；按惯例同时加到 `apps/docs/package.json`（审计不检查这一项）。
 3. **demo**：`registry:ui` 和 `registry:block` 在 `packages/registry/src/examples/` 增加 Demo，并登记到 `examples/index.ts` 的 `demoMap`。`registry:lib` 和 `registry:hook` 不需要 demo 和 Props。模板的文档预览走 `/preview/{name}`。
  - 要在文档页上让读者改 props，把 `control` 写在 catalog 该 prop 上（`range` / `select` / `color` / `boolean` / `text`）。`control.value` 是 demo 起始值，`defaultValue` 仍是组件自己的默认值。Demo 写成带解构默认值的函数，默认值等于 `control.value`，例如 `export function XDemo({ speed = 1.2 }: { speed?: number } = {})`。没有 `control` 的 demo 保持无参函数。全屏页不放控件，直接渲染这个函数的默认值。
-4. **README** 组件列表写上独立组件名。名字是 `button`、`button-*`、`*-button`、`input`、`input-*` 或 `*-input` 的，写进 README 的「按钮」或「输入」表，并加到 `packages/registry/src/catalog.ts` 里对应分组。漏了分组，测试会失败。
+4. **README** 组件列表写上独立组件名。漏了名字，测试会失败。
 5. 运行 `pnpm registry:build`，更新根目录 `registry.json` 和 `apps/docs/public/r/`。
 
 ---
 
 ## English
 
-**effect-ui** is an open-source React UI + effects library. It re-implements shadcn/ui primitives and ports MIT-licensed motion/effect components into one **shadcn-compatible registry**. Install with `npx shadcn add <url>` — files are copied into your app.
+**effect-ui** is an open-source React effects library. It ports MIT-licensed motion components into one **shadcn-compatible registry**. Install with `npx shadcn add <url>` — files are copied into your app.
 
 - Docs site: Next.js App Router, Tailwind CSS v4, Motion.
 - License: MIT. Attribution lives in `THIRD_PARTY_NOTICES.md`.
@@ -1483,5 +1390,5 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 ```bash
 pnpm install
 pnpm dev
-npx shadcn@latest add http://localhost:3000/r/button.json
+npx shadcn@latest add http://localhost:3000/r/shimmer-button.json
 ```

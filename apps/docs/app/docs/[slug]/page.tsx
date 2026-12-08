@@ -1,9 +1,8 @@
 import Link from "next/link"
-import { notFound, redirect } from "next/navigation"
+import { notFound } from "next/navigation"
 
 import { getDemo } from "@effect-ui/registry/examples/index"
 import {
-  componentCluster,
   getCatalogGroups,
   getComponent,
   layerBadges,
@@ -15,8 +14,8 @@ import {
 import { ComponentPreview } from "@/components/component-preview"
 import { ComponentTabs } from "@/components/component-tabs"
 import { PropsTable } from "@/components/props-table"
-import { familyPath } from "@/lib/family-path"
 import { highlightCode, languageForFile } from "@/lib/highlight"
+import { dependencyUsage } from "@/lib/source-usage"
 import { getRegistryBaseUrl, readRegistrySource } from "@/lib/source"
 import { readUsageExample } from "@/lib/usage"
 
@@ -74,13 +73,12 @@ export async function generateMetadata({ params }: DocsPageProps) {
 
 async function ComponentDocsPage({ params }: DocsPageProps) {
   const { slug } = await params
-  const cluster = componentCluster(slug)
-  if (cluster) redirect(`${familyPath(cluster)}#${slug}`)
   const item = getComponent(slug)
   if (!item || item.name === "utils") notFound()
 
   const Demo = getDemo(item.name)
-  if (!Demo) notFound()
+  const sourceOnly = resolveLayer(item) === "hook" || resolveLayer(item) === "lib"
+  if (!Demo && !sourceOnly) notFound()
 
   const files =
     item.files && item.files.length > 0
@@ -90,7 +88,14 @@ async function ComponentDocsPage({ params }: DocsPageProps) {
     ...file,
     code: readRegistrySource(file.file),
   }))
-  const usage = readUsageExample(item.name)
+  const primary = sources.find((file) => file.file === item.file) ?? sources[0]
+  const usage = Demo
+    ? readUsageExample(item.name)
+    : dependencyUsage(
+        primary ? componentExportName(primary.code, item.name) : "",
+        primary?.target ?? item.target,
+        primary?.code ?? "",
+      )
   const install = `npx shadcn@latest add ${getRegistryBaseUrl()}/r/${item.name}.json`
   const sourceUrl = sourceLibraryUrls[item.source]
   const ordered = getCatalogGroups()
@@ -107,7 +112,6 @@ async function ComponentDocsPage({ params }: DocsPageProps) {
   ])
 
   const targets = sources.map((file) => file.target)
-  const primary = sources.find((file) => file.file === item.file) ?? sources[0]
   const controls = item.props.flatMap((prop) =>
     prop.control ? [{ name: prop.name, defaultValue: prop.defaultValue, control: prop.control }] : [],
   )
@@ -144,9 +148,9 @@ async function ComponentDocsPage({ params }: DocsPageProps) {
       </header>
 
       <ComponentTabs
-        fullScreenHref={`/preview/${item.name}`}
+        fullScreenHref={Demo ? `/preview/${item.name}` : undefined}
         preview={
-          template ? (
+          !Demo ? undefined : template ? (
             <iframe
               title={`${item.title} 预览`}
               src={`/preview/${item.name}`}
@@ -175,7 +179,7 @@ async function ComponentDocsPage({ params }: DocsPageProps) {
 
       <section className="space-y-3">
         <h2 className="text-xl font-medium">Props</h2>
-        <PropsTable props={item.props} />
+        <PropsTable props={item.props} empty={sourceOnly ? "没有参数。" : undefined} />
       </section>
 
       {previous || next ? (

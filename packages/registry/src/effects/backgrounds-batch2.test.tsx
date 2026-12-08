@@ -2,7 +2,7 @@
 
 import type { ReactElement } from "react"
 import { afterEach, beforeEach, expect, test, vi } from "vitest"
-import { cleanup, fireEvent, render, screen } from "@testing-library/react"
+import { act, cleanup, fireEvent, render, screen } from "@testing-library/react"
 import "@testing-library/jest-dom/vitest"
 
 vi.mock("@paper-design/shaders-react", () => ({
@@ -103,6 +103,35 @@ test("故障字墙在减弱动效时不再改字", () => {
   const intervals = vi.spyOn(window, "setInterval")
   render(<LetterGlitchWall rows={2} cols={4} />)
   expect(intervals).not.toHaveBeenCalled()
+})
+
+test("故障字墙在偏好改成减弱动效后停下", () => {
+  const listeners = new Set<() => void>()
+  vi.stubGlobal("matchMedia", (query: string) => ({
+    matches: query.includes("prefers-reduced-motion") ? reduceMotion : false,
+    media: query,
+    addEventListener(_event: string, listener: () => void) {
+      listeners.add(listener)
+    },
+    removeEventListener(_event: string, listener: () => void) {
+      listeners.delete(listener)
+    },
+    addListener() {},
+    removeListener() {},
+    dispatchEvent() {
+      return false
+    },
+  }))
+  const started = vi.spyOn(window, "setInterval")
+  const stopped = vi.spyOn(window, "clearInterval")
+  render(<LetterGlitchWall rows={2} cols={4} />)
+  expect(started).toHaveBeenCalledTimes(1)
+  const id = started.mock.results[0]?.value
+  reduceMotion = true
+  act(() => {
+    for (const listener of listeners) listener()
+  })
+  expect(stopped).toHaveBeenCalledWith(id)
 })
 
 test("闪电在没有 WebGL 时铺出静帧光带", () => {

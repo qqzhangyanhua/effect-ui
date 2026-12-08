@@ -7,11 +7,7 @@ import "@testing-library/jest-dom/vitest"
 
 import { HeroScrollZoom } from "../sections/hero-scroll-zoom"
 import { SectionHorizontalScroll } from "../sections/section-horizontal-scroll"
-import { PlaceholderVanishInput } from "../effects/placeholder-vanish-input"
 import { ShuffleGridHero } from "../effects/shuffle-grid-hero"
-import { DiffViewer } from "../effects/diff-viewer"
-import { JsonViewer } from "../effects/json-viewer"
-import { HeatmapCalendar } from "../effects/heatmap-calendar"
 import { ResourceSearchHero } from "../effects/resource-search-hero"
 
 beforeEach(() => {
@@ -72,40 +68,11 @@ test("horizontal scroll shows the three chapters", () => {
   expect(screen.getByRole("heading", { name: "收束" })).toBeInTheDocument()
 })
 
-test("placeholder vanish input submits the typed text", async () => {
-  const user = userEvent.setup()
-  render(<PlaceholderVanishInput />)
-  await user.type(screen.getByRole("textbox", { name: "搜索" }), "lens")
-  await user.click(screen.getByRole("button", { name: "提交" }))
-  expect(screen.getByText("已提交「lens」")).toBeInTheDocument()
-})
-
 test("shuffle grid hero shows the title and first tile", () => {
   render(<ShuffleGridHero />)
   expect(screen.getByRole("heading", { name: "版面自己换位" })).toBeInTheDocument()
   expect(screen.getByText("01")).toBeInTheDocument()
   expect(screen.getByText("08")).toBeInTheDocument()
-})
-
-test("diff viewer switches to the unified view", async () => {
-  const user = userEvent.setup()
-  render(<DiffViewer />)
-  const unified = screen.getByRole("button", { name: "合并" })
-  await user.click(unified)
-  expect(unified).toHaveAttribute("aria-pressed", "true")
-  expect(screen.getByRole("button", { name: "并排" })).toHaveAttribute("aria-pressed", "false")
-})
-
-test("json viewer shows the sample row count", () => {
-  render(<JsonViewer />)
-  expect(screen.getByRole("textbox", { name: "搜索" })).toHaveAttribute("placeholder", "路径或值")
-  expect(screen.getByText(/\d+ 行/)).toBeInTheDocument()
-})
-
-test("heatmap calendar shows the default year", () => {
-  render(<HeatmapCalendar />)
-  expect(screen.getByText("2026")).toBeInTheDocument()
-  expect(screen.getByRole("button", { name: /2026-01-01/ })).toBeInTheDocument()
 })
 
 test("resource search hero filters cards by the query", async () => {

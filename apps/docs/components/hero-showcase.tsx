@@ -41,9 +41,9 @@ const navItems: NavItem[] = [
     id: "components",
     label: "Components",
     icon: LayoutGrid,
-    href: "/docs/button",
+    href: "/docs",
     lines: ["Build beautiful", "interfaces"],
-    caption: "基础 UI 组件即用即改",
+    caption: "特效可复制进项目",
   },
   {
     id: "effects",
@@ -320,7 +320,7 @@ export function HeroShowcase() {
           )}
         >
           <div className="flex items-center gap-1.5 rounded-2xl border border-border/80 bg-card/95 p-1.5 shadow-xl shadow-black/5 backdrop-blur-md dark:shadow-black/20">
-            <Link href="/docs/button" aria-label="组件" title="组件" className={cn("flex size-7 items-center justify-center rounded-lg text-muted-foreground transition-colors hover:bg-muted hover:text-foreground", focusRing)}>
+            <Link href="/docs" aria-label="组件" title="组件" className={cn("flex size-7 items-center justify-center rounded-lg text-muted-foreground transition-colors hover:bg-muted hover:text-foreground", focusRing)}>
               <Layers className="size-3.5" />
             </Link>
             <Link href="/docs" aria-label="工具箱" title="工具箱" className={cn("flex size-7 items-center justify-center rounded-lg text-muted-foreground transition-colors hover:bg-muted hover:text-foreground", focusRing)}>

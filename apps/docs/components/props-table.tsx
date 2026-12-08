@@ -1,8 +1,8 @@
 import type { PropDoc } from "@effect-ui/registry/catalog"
 
-function PropsTable({ props }: { props: PropDoc[] }) {
+function PropsTable({ props, empty = "此组件没有额外 props。" }: { props: PropDoc[]; empty?: string }) {
   if (props.length === 0) {
-    return <p className="text-sm text-muted-foreground">此组件没有额外 props。</p>
+    return <p className="text-sm text-muted-foreground">{empty}</p>
   }
 
   return (

@@ -4,7 +4,6 @@ import { afterEach, beforeEach, expect, test, vi } from "vitest"
 import { act, cleanup, render } from "@testing-library/react"
 import "@testing-library/jest-dom/vitest"
 
-import { CountdownTimer } from "./countdown-timer"
 import { IntroPreloader } from "./intro-preloader"
 import { ParticleHourglass } from "./particle-hourglass"
 import { Spinner } from "./spinner"
@@ -65,10 +64,6 @@ test("起始值与不传的标记相同", () => {
   const introSame = render(<IntroPreloader interval={32} duration={700} delay={70} count={5} />)
   expect(markup(introSame.container)).toBe(markup(intro.container))
 
-  const timer = render(<CountdownTimer />)
-  const timerSame = render(<CountdownTimer gap={16} speed={1} duration={900} fontSize={36} />)
-  expect(markup(timerSame.container)).toBe(markup(timer.container))
-
   const sand = render(<ParticleHourglass />)
   const sandSame = render(
     <ParticleHourglass count={80} colors={["#e7d7b1", "#f6d48a"]} speed={1} size={224} gap={8} />,
@@ -95,17 +90,6 @@ test("新 prop 写进 class 或 style", () => {
   expect(styleOf(panels[0] ?? null)).toContain("transform 400ms 0ms ease")
   expect(styleOf(panels[1] ?? null)).toContain("transform 400ms 20ms ease")
   expect(styleOf(panels[0] ?? null)).toContain("rgb(17, 34, 51)")
-
-  const timer = render(<CountdownTimer gap={24} fontSize={48} speed={1.6} />)
-  const rowNode = timer.container.querySelector("[aria-hidden='true']")
-  const digits = timer.container.querySelector(".font-display")
-  expect(rowNode).not.toHaveClass("gap-4")
-  expect(styleOf(rowNode)).toContain("24px")
-  expect(digits).not.toHaveClass("text-4xl")
-  expect(styleOf(digits)).toContain("48px")
-
-  const finished = render(<CountdownTimer durationSeconds={0} confetti duration={1200} />)
-  expect(finished.container.querySelectorAll(".rounded-sm")).toHaveLength(8)
 
   const sand = render(<ParticleHourglass size={180} count={24} speed={1.6} gap={4} colors={["#111111", "#222222"]} />)
   const frame = sand.container.querySelector("[data-slot='particle-hourglass']")
@@ -136,10 +120,6 @@ test("减弱动效时停掉连续和入场动画", () => {
   const intro = render(<IntroPreloader duration={400} count={3} />)
   expect(intro.getByRole("button", { name: "再播一次" })).toBeInTheDocument()
   expect(intro.container.querySelectorAll(".h-full.flex-1")).toHaveLength(0)
-
-  const timer = render(<CountdownTimer durationSeconds={0} confetti duration={1200} />)
-  expect(timer.container.querySelectorAll(".rounded-sm")).toHaveLength(0)
-  expect(timer.container.textContent).toContain("计时结束")
 
   const sand = render(<ParticleHourglass progress={0.5} size={180} />)
   const frame = sand.container.querySelector("[data-slot='particle-hourglass']")

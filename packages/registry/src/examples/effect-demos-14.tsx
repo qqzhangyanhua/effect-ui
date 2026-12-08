@@ -1,13 +1,7 @@
 "use client"
 
-import { AvatarGroupTooltip } from "../effects/avatar-group-tooltip"
 import { BeamsCollision } from "../effects/beams-collision"
-import { CountdownTimer } from "../effects/countdown-timer"
-import { DiffViewer } from "../effects/diff-viewer"
-import { LinkPreview } from "../effects/link-preview"
-import { PlaceholderVanishInput } from "../effects/placeholder-vanish-input"
 import { ShuffleGridHero } from "../effects/shuffle-grid-hero"
-import { SortableList } from "../effects/sortable-list"
 import { VortexBackground } from "../effects/vortex-background"
 
 export function VortexBackgroundDemo({
@@ -38,68 +32,6 @@ export function BeamsCollisionDemo({
   return <BeamsCollision className="w-full" count={count} speed={speed} color={color} intensity={intensity} />
 }
 
-export function PlaceholderVanishInputDemo() {
-  return <PlaceholderVanishInput className="w-full" />
-}
-
-export function LinkPreviewDemo({ intensity, scale, speed, size }: { intensity?: number; scale?: number; speed?: number; size?: number } = {}) {
-  return (
-    <div className="flex min-h-56 w-full items-start justify-center">
-      <LinkPreview
-        href="#link-preview"
-        title="效果预览"
-        description="悬停或聚焦时弹出卡片，图片是内置色块。"
-        intensity={intensity}
-        scale={scale}
-        speed={speed}
-        size={size}
-      >
-        查看组件
-      </LinkPreview>
-    </div>
-  )
-}
-
-export function AvatarGroupTooltipDemo({ max, scale, intensity, size, speed }: { max?: number; scale?: number; intensity?: number; size?: number; speed?: number } = {}) {
-  return <AvatarGroupTooltip className="w-full justify-center py-8" max={max} scale={scale} intensity={intensity} size={size} speed={speed} />
-}
-
 export function ShuffleGridHeroDemo({ interval = 1800 }: { interval?: number } = {}) {
   return <ShuffleGridHero className="w-full" interval={interval} />
-}
-
-export function SortableListDemo({ gap }: { gap?: number } = {}) {
-  return <SortableList className="w-full" gap={gap} />
-}
-
-export function CountdownTimerDemo({
-  durationSeconds = 36,
-  confetti = false,
-  gap,
-  speed,
-  duration,
-  fontSize,
-}: {
-  durationSeconds?: number
-  confetti?: boolean
-  gap?: number
-  speed?: number
-  duration?: number
-  fontSize?: number
-} = {}) {
-  return (
-    <CountdownTimer
-      className="w-full"
-      durationSeconds={durationSeconds}
-      confetti={confetti}
-      gap={gap}
-      speed={speed}
-      duration={duration}
-      fontSize={fontSize}
-    />
-  )
-}
-
-export function DiffViewerDemo() {
-  return <DiffViewer className="w-full" />
 }

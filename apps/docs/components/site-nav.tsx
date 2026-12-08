@@ -6,8 +6,6 @@ import { usePathname } from "next/navigation"
 import type { ComponentMeta } from "@effect-ui/registry/catalog"
 import { getCatalogGroups } from "@effect-ui/registry/catalog"
 
-import { familyPath, isFamilyCluster } from "@/lib/family-path"
-
 function NavLinks({
   items,
   pathname,
@@ -60,28 +58,6 @@ function SiteNav({ onSelectCurrent }: { onSelectCurrent?: () => void }) {
         开始
       </Link>
       {groups.map((group) => {
-        if (isFamilyCluster(group.key)) {
-          const href = familyPath(group.key)
-          const isActive = pathname === href
-          return (
-            <div key={group.key} className="mb-6">
-              <Link
-                href={href}
-                aria-current={isActive ? "page" : undefined}
-                onClick={() => {
-                  if (isActive) onSelectCurrent?.()
-                }}
-                className={
-                  isActive
-                    ? "block rounded-md bg-sidebar-accent px-2 py-1.5 text-sm text-sidebar-accent-foreground"
-                    : "block rounded-md px-2 py-1.5 text-sm text-sidebar-foreground/80 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground"
-                }
-              >
-                {group.label}
-              </Link>
-            </div>
-          )
-        }
         if (group.key === "topics") {
           return (
             <div key={group.key} className="mb-6">

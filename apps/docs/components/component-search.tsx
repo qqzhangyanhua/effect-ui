@@ -5,9 +5,8 @@ import { createPortal } from "react-dom"
 import { useRouter } from "next/navigation"
 import { SearchIcon } from "lucide-react"
 
-import { componentCluster, getCatalogGroups } from "@effect-ui/registry/catalog"
+import { getCatalogGroups } from "@effect-ui/registry/catalog"
 
-import { familyPath } from "@/lib/family-path"
 import { cn } from "@/lib/utils"
 
 const searchSections = getCatalogGroups().flatMap((group) => {
@@ -62,8 +61,7 @@ function ComponentSearch({ className }: ComponentSearchProps = {}) {
 
   function openComponent(name: string) {
     setOpen(false)
-    const cluster = componentCluster(name)
-    router.push(cluster ? `${familyPath(cluster)}#${name}` : `/docs/${name}`)
+    router.push(`/docs/${name}`)
   }
 
   const needle = query.trim().toLowerCase()

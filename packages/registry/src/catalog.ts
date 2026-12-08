@@ -338,7 +338,11 @@ export function getComponent(name: string): ComponentMeta | undefined {
 }
 
 export const visibleComponents = components.filter(
-  (item) => item.type === "registry:ui" || item.type === "registry:block",
+  (item) =>
+    item.type === "registry:ui" ||
+    item.type === "registry:block" ||
+    item.type === "registry:hook" ||
+    item.type === "registry:lib",
 )
 
 export interface CatalogSection {
@@ -354,144 +358,8 @@ export interface CatalogGroup {
   sections: readonly CatalogSection[]
 }
 
-interface FamilySectionSpec {
-  key: string
-  label: string
-  names: readonly string[]
-}
-
-const buttonFamilySections: readonly FamilySectionSpec[] = [
-  { key: "base", label: "基础", names: [
-      "button-plus",
-    ] },
-  {
-    key: "motion",
-    label: "动效",
-    names: [
-      "fuse-button",
-      "neon-button",
-      "gooey-button",
-      "jelly-button",
-    ],
-  },
-]
-
-const inputFamilySections: readonly FamilySectionSpec[] = [
-  {
-    key: "base",
-    label: "基础",
-    names: [
-      "input-plus",
-    ],
-  },
-  {
-    key: "specialized",
-    label: "专用",
-    names: [
-      "currency-input",
-      "coupon-input",
-    ],
-  },
-  { key: "motion", label: "动效", names: [
-      "placeholder-vanish-input",
-    ] },
-]
-
-const checkboxFamilySections: readonly FamilySectionSpec[] = [
-  { key: "base", label: "基础", names: [] },
-  { key: "plus", label: "增强", names: [
-      "checkbox-plus",
-    ] },
-  { key: "motion", label: "动效", names: [
-      "spring-check",
-    ] },
-]
-
-const radioFamilySections: readonly FamilySectionSpec[] = [
-  { key: "base", label: "基础", names: [] },
-  { key: "plus", label: "增强", names: [
-      "radio-plus",
-    ] },
-  { key: "motion", label: "动效", names: [
-      "jelly-radio",
-    ] },
-]
-
-const selectFamilySections: readonly FamilySectionSpec[] = [
-  { key: "base", label: "基础", names: [] },
-  { key: "plus", label: "增强", names: [
-      "select-plus",
-    ] },
-]
-
-/** 专题只做索引，不加入 componentCluster，成员页不因此重定向。 */
+/** 专题只做索引。 */
 const aiTopicNames = [] as const
-
-export type ComponentCluster =
-  | "button"
-  | "input"
-  | "checkbox"
-  | "radio"
-  | "select"
-
-const controlFamilyGroups: readonly {
-  key: ComponentCluster
-  label: string
-  sections: readonly FamilySectionSpec[]
-}[] = [
-  { key: "checkbox", label: "复选", sections: checkboxFamilySections },
-  { key: "radio", label: "单选", sections: radioFamilySections },
-  { key: "select", label: "选择", sections: selectFamilySections },
-]
-
-const controlClusterByName = new Map<string, ComponentCluster>(
-  controlFamilyGroups.flatMap((group) =>
-    group.sections.flatMap((section) => section.names.map((name) => [name, group.key] as const)),
-  ),
-)
-
-/** 文档导航按名字归组，不改 Layer。 */
-export function componentCluster(name: string): ComponentCluster | undefined {
-  // 下压和换字的名字不带 button，文档导航仍归到按钮组。
-  if (
-    name === "button" ||
-    name.startsWith("button-") ||
-    name.endsWith("-button") ||
-    name === "press-depth" ||
-    name === "action-swap" ||
-    name === "get-in-touch"
-  )
-    return "button"
-  if (name === "input" || name.startsWith("input-") || name.endsWith("-input")) return "input"
-  return controlClusterByName.get(name)
-}
-
-function buildFamilyGroup(
-  key: ComponentCluster,
-  label: string,
-  specs: readonly FamilySectionSpec[],
-): CatalogGroup {
-  const listed = new Set(specs.flatMap((section) => section.names))
-  const sections: CatalogSection[] = specs.flatMap((section) => {
-    const items = section.names.flatMap((name) => {
-      const item = getComponent(name)
-      return item ? [item] : []
-    })
-    return items.length > 0 ? [{ key: section.key, label: section.label, items }] : []
-  })
-  const extras = visibleComponents.filter(
-    (item) => componentCluster(item.name) === key && !listed.has(item.name),
-  )
-  if (extras.length > 0) {
-    sections.push({ key: "other", label: "其他", items: extras })
-  }
-  return {
-    key,
-    label,
-    sections,
-    items: sections.flatMap((section) => [...section.items]),
-  }
-}
 
 function itemsByNames(names: readonly string[]): ComponentMeta[] {
   return names.flatMap((name) => {
@@ -535,14 +403,13 @@ function flatGroup(key: string, label: string, items: readonly ComponentMeta[]):
   return { key, label, items, sections: [] }
 }
 
-/** 文档导航按 Layer 分组。家族仍单独成组，专题只做索引。 */
+/** 文档导航按 Layer 分组。专题只做索引。 */
 export function getCatalogGroups(): CatalogGroup[] {
-  const familyNames = new Set(components.flatMap((item) => (componentCluster(item.name) ? [item.name] : [])))
   const componentItems = components.filter((item) => {
     const layer = resolveLayer(item)
-    return (layer === "primitive" || layer === "composite" || layer === "widget") && !familyNames.has(item.name)
+    return layer === "primitive" || layer === "composite" || layer === "widget"
   })
-  const effectItems = components.filter((item) => resolveLayer(item) === "effect" && !familyNames.has(item.name))
+  const effectItems = components.filter((item) => resolveLayer(item) === "effect")
   const componentSections = bucketSections(
     componentItems,
     purposeGroups,
@@ -568,11 +435,6 @@ export function getCatalogGroups(): CatalogGroup[] {
   const groups: CatalogGroup[] = []
   const componentsGroup = grouped("components", "组件", componentSections)
   if (componentsGroup) groups.push(componentsGroup)
-  groups.push(
-    buildFamilyGroup("button", "按钮", buttonFamilySections),
-    buildFamilyGroup("input", "输入", inputFamilySections),
-    ...controlFamilyGroups.map((group) => buildFamilyGroup(group.key, group.label, group.sections)),
-  )
   const effectsGroup = grouped("effects", "特效", effectSections)
   if (effectsGroup) groups.push(effectsGroup)
   const sectionsGroup = flatGroup(
@@ -592,12 +454,4 @@ export function getCatalogGroups(): CatalogGroup[] {
   const hooksGroup = grouped("hooks-libs", "Hooks 和 Lib", hookSections)
   if (hooksGroup) groups.push(hooksGroup)
   return groups
-}
-
-export function relatedComponents(name: string): readonly ComponentMeta[] {
-  const cluster = componentCluster(name)
-  if (!cluster) return []
-  const group = getCatalogGroups().find((entry) => entry.key === cluster)
-  if (!group) return []
-  return group.items.filter((item) => item.name !== name)
 }

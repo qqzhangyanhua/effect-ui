@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     template: "%s · effect-ui",
   },
   description:
-    "把 shadcn/ui 基础组件和开源 React 特效整合到同一套 registry 里，复制即可使用。",
+    "把开源 React 特效整合到同一套 registry 里，复制即可使用。",
 }
 
 function RootLayout({ children }: { children: ReactNode }) {

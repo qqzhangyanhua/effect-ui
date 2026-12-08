@@ -7,7 +7,6 @@ import "@testing-library/jest-dom/vitest"
 import { PolaroidScrollStack } from "../sections/polaroid-scroll-stack"
 import { DepthFogGallery } from "../sections/depth-fog-gallery"
 import { TelescopeZoomScroll } from "../sections/telescope-zoom-scroll"
-import { CurvedScrollbar } from "../effects/curved-scrollbar"
 
 beforeEach(() => {
   vi.stubGlobal("matchMedia", (query: string) => ({
@@ -72,13 +71,5 @@ test("telescope zoom shows the revealed caption", () => {
   expect(screen.getByRole("heading", { name: "再把整片夜空揭开。" })).toBeInTheDocument()
 })
 
-test("curved scrollbar shows its content", () => {
-  render(
-    <CurvedScrollbar>
-      <p>弯轨里的段落</p>
-    </CurvedScrollbar>,
-  )
-  expect(screen.getByText("弯轨里的段落")).toBeInTheDocument()
-})
 
 

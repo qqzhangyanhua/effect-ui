@@ -45,7 +45,7 @@ function SiteHeader() {
               首页
             </Link>
             <Link
-              href="/docs/button"
+              href="/docs"
               className={cn(
                 "relative py-4 text-sm transition-colors hover:text-foreground",
                 pathname.startsWith("/docs/")

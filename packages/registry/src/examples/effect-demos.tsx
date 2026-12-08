@@ -2,7 +2,6 @@
 
 import { AuroraBackground } from "../effects/aurora-background"
 import { GlassCard } from "../effects/glass-card"
-import { NeonButton } from "../effects/neon-button"
 import { Spinner } from "../effects/spinner"
 
 export function AuroraBackgroundDemo({
@@ -40,10 +39,6 @@ export function GlassCardDemo({ intensity, size }: { intensity?: number; size?: 
       </GlassCard>
     </div>
   )
-}
-
-export function NeonButtonDemo({ glowColor, scale }: { glowColor?: string; scale?: number } = {}) {
-  return <NeonButton glowColor={glowColor} scale={scale}>Neon</NeonButton>
 }
 
 export function SpinnerDemo({ size, duration, color }: { size?: number; duration?: number; color?: string } = {}) {

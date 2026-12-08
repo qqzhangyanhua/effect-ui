@@ -170,7 +170,7 @@ effect-ui 在 MIT 许可下发布。下列组件从开源项目移植或二次�
 - 仓库：https://github.com/danielpetho/fancy
 - 许可：MIT
 - 版权：Copyright (c) 2024 Daniel Petho
-- 衍生组件：`variable-font-proximity`、`stacking-cards`、`image-trail`、`text-along-path`、`marquee-along-svg-path`、`footer-curtain-reveal`（curtain footer 结构）、`letter-swap-pingpong`、`random-letter-swap`、`underline-hover-link`、`element-along-svg-path`、
+- 衍生组件：`variable-font-proximity`、`stacking-cards`、`image-trail`、`text-along-path`、`marquee-along-svg-path`、`footer-curtain-reveal`（curtain footer 结构）、`letter-swap-pingpong`、`random-letter-swap`、`underline-hover-link`、`element-along-svg-path`
 
 ## Kibo UI
 
@@ -245,7 +245,7 @@ effect-ui 在 MIT 许可下发布。下列组件从开源项目移植或二次�
 - 仓库：https://github.com/TanStack/virtual
 - 许可：MIT
 - 版权：Copyright (c) Tanner Linsley
-- 衍生组件：`virtual-list`（薄封装 `@tanstack/react-virtual`）。`infinite-scroll` 为本仓库原创 IntersectionObserver 哨兵。
+- 衍生组件：`virtual-list`（薄封装 `@tanstack/react-virtual`）。
 
 ## react-photo-album
 
@@ -280,7 +280,7 @@ effect-ui 在 MIT 许可下发布。下列组件从开源项目移植或二次�
 - 仓库：https://github.com/ui-layouts/uilayouts
 - 许可：MIT
 - 版权：Copyright (c) 2024 UI LAYOUT
-- 衍生组件：`splash-mask`。路径来自 `clip-path-water-splash.tsx`，内联进组件，不请求外部 SVG。本批另加 、`liquid-gradient-button`、`hover-blocks-grid`、`char-shimmer-loader`、`timeline-reveal`、`scroll-blur-text`、`progressive-carousel`、`agent-intro-sequence`，以及 hook `use-media-query`。`next/image` 改为 `img`。示例链接和示例数据放在 demo。`agent-intro-sequence` 同时带上 `typing-writter` 与 `shimmer-loader` 的行为，序列由 props 传入。
+- 衍生组件：`splash-mask`。路径来自 `clip-path-water-splash.tsx`，内联进组件，不请求外部 SVG。本批另加 `liquid-gradient-button`、`hover-blocks-grid`、`char-shimmer-loader`、`timeline-reveal`、`scroll-blur-text`、`progressive-carousel`、`agent-intro-sequence`，以及 hook `use-media-query`。`next/image` 改为 `img`。示例链接和示例数据放在 demo。`agent-intro-sequence` 同时带上 `typing-writter` 与 `shimmer-loader` 的行为，序列由 props 传入。
 
 ## shadcn-chat
 
@@ -479,7 +479,7 @@ effect-ui 在 MIT 许可下发布。下列组件从开源项目移植或二次�
 
 ## 本仓库原创实现
 
-- `aurora-background`、`cursor-follow`、`glass-card`、`neon-button`、`spinner`、`noise-gradient`、`globe-sphere`、`cursor-trail`、`perspective-card`、`gooey-button`、`floating-navbar`、`tree-view`、`infinite-scroll`、`currency-input`、
+- `aurora-background`、`cursor-follow`、`glass-card`、`spinner`、`noise-gradient`、`globe-sphere`、`cursor-trail`、`perspective-card`、`floating-navbar`
 - Batch 6 Group B（灵感来自常见效果，**未打开原仓库源码**）：`lamp-heading`、`tracing-beam` / `SvgScrollPath`、`container-scroll-3d`、`glowing-edge`、`scroll-image-sequence`、`pixel-transition`
 - Batch 7 Group B（灵感来自 X，原创实现，**未打开 Aceternity / React Bits / Skiper / Hover.dev / Shadertoy 源码**）：`evervault-card`、`letter-glitch-wall`、`target-cursor`、`lightning`、`iridescence`、`silk`
 - Batch 8 Group B（灵感来自 X，原创实现，**未打开 Aceternity / v0 / Lovable / Preline / shadcnblocks / Tailwind Plus 源码**）：`hero-ai-prompt`、`hero-parallax-wall`、`footer-giant-wordmark`
@@ -487,27 +487,17 @@ effect-ui 在 MIT 许可下发布。下列组件从开源项目移植或二次�
 - Batch 9 Group B（灵感来自 X，原创实现，**未打开 Aceternity / Awwwards / Magic UI Pro / Once UI magic-portfolio / Tailwind Plus 源码**）：`apple-cards-carousel`、`agency-template`
 - Batch 10（Inspired by <App> (via Mobbin), original implementation。只参考版式与交互，**未复制标志、文案或图片**）：`hero-wave-mask-gallery`（Kajabi）、`hero-inline-mascot`（Phantom）、`hero-orbit-nodes`（Air）、`hero-swirl-avatars`（Wizz）、`footer-dot-matrix-wordmark`（Fuser）、`footer-social-marquee`（BAGGU）、`section-stats-cornered`（Spade）、`section-stats-blob`（Oyster）、`section-dotted-feature-tabs`（Maze）、`cta-ribbon-swoosh`（The Leap）
 - Batch 11（灵感来自 X，原创实现；**未使用 GSAP，抖动着色器未移植 Paper Shaders**）：`view-transition-gallery`（Apple）、`hero-scroll-zoom`（Apple）、`section-horizontal-scroll`（Apple）、`intro-preloader`（Linear）、`keycap-3d`（Raycast）、`liquid-glass-tabbar`（iOS 26）、`scroll-timeline-reveal`、`infinite-canvas-gallery`、`dither-gradient`
-- 微交互试用（`Batch 12`。计划里的 Batch 11 A3 与上面的滚动 / 3D Batch 11 不是同一批）：灵感来自 React Bits，原创实现，未打开源码。未在 `licenses/` 增加文件。组件：`jelly-radio`、`spring-check`、`peek-rating`、`swipe-row`、`fuse-button`、`pulse-heart`、`lattice-loader`、`warm-tooltip`。
+- 微交互试用（`Batch 12`。计划里的 Batch 11 A3 与上面的滚动 / 3D Batch 11 不是同一批）：灵感来自 React Bits，原创实现，未打开源码。未在 `licenses/` 增加文件。组件：`pulse-heart`、`lattice-loader`、`warm-tooltip`。
 - React Bits 灵感动效（`Batch 13`）：灵感来自 React Bits，原创实现。未打开 React Bits 源码，未在 `licenses/` 增加 React Bits 许可文本。未使用 GSAP。组件：`text-pressure`、`true-focus`、`split-flap-text`、`curved-loop`、`fuzzy-text`、`sticker-peel`、`glare-hover`、`card-swap`、`flowing-menu`、`dome-gallery`、`light-rays`、`hyperspeed`。`light-rays` 与 `hyperspeed` 懒加载已登记的 OGL。
-- 原创动效与实用组件（`Batch 14`）：灵感来自 X，原创实现。未打开 Aceternity、Hover.dev、Linear、Apple、GitHub 源码。未使用 GSAP。组件：`vortex-background`（Aceternity）、`beams-collision`（Aceternity）、`placeholder-vanish-input`（Aceternity）、`link-preview`（Hover.dev）、`avatar-group-tooltip`（Hover.dev）、`shuffle-grid-hero`（Aceternity）、`sortable-list`（Linear）、`countdown-timer`（Apple）、`diff-viewer`（GitHub）。
-- 滚动透镜与检索组件（`Batch 15`）：灵感来自 X，原创实现。未打开 Codrops、Aceternity、Maze、Linear、Webflow、Retool、Vercel 源码，未移植其组件。未使用 GSAP。组件：`ghost-trail-text`（Codrops）、`gravity-image-trail`（Codrops）、`sticky-grid-scroll`（Codrops）、`svg-mask-scroll-transition`（Codrops）、`macbook-scroll`（Aceternity，通用笔记本，无品牌标志）、`json-viewer`（Retool）、`heatmap-calendar`（GitHub）、`text-generate`（Vercel）、`resource-search-hero`（Maze）。
-- 漫画字、霓虹边框与反馈（`Batch 22`）：Magic UI 与 Motion Primitives 移植见上方对应条目。原创钩子 `use-click-outside`、`use-measure`（ResizeObserver，未使用 react-use-measure）。`feedback-widget` 灵感来自常见 SaaS 反馈组件，原创实现。
-- 字符点阵、视频对话框与会话（`Batch 21`）：Magic UI 移植见上方 Magic UI 条目，许可 MIT，版权 Copyright (c) Magic UI。原创组件未打开 Railway、Replit 源码。组件：`active-sessions-list`。
-- 光栅、状态页与帮助中心（`Batch 20`）：灵感来自 X，原创实现。未打开 Codrops、Liam Egan、Linear、Better Stack、Eventbrite、Vercel、ClickUp、Mintlify、fal、v0、Notion 源码，未移植其组件。未使用 GSAP 或 tldraw，没有新增依赖。组件：`lenticular-card`（Codrops R3F Lenticular Material）、`card-beam-scanner`（Codrops Card Beam Animation）、`repetition-image-hover`（Codrops Repetition Image Animation）、`hyperspace-text`（Codrops Hyperspace Text）、`tiled-swirl-loader`（Codrops Tiled Swirl）、`keyhole-scroll-reveal`（Codrops Scroll-Synced Slideshow with Keyhole Effect）、`rubber-band-drag`（Liam Egan Rubber banding）、`uptime-bars`（Linear 状态页 / Better Stack）、`status-page`（Eventbrite / Linear 状态页）、`integrations-directory`（Vercel / ClickUp）、`api-key-manager`（Mintlify / fal / v0）、`help-center-index`（Notion 帮助中心）。
-- 频谱（`Batch 19`）：灵感来自 Codrops 与 Spotify visualiser，原创实现。未打开 Codrops 或 Spotify 源码，未移植其组件。未使用 GSAP 或 tldraw，没有新增依赖。组件：`liquid-morph-slideshow`（Codrops Liquid Morphology Slideshow）、`wavefield-neon`（Codrops Wavefield Shader）、`text-3d-scroll`（Codrops 3D Text Scroll Animations）、`audio-spectrum`（Spotify visualiser，实时频谱）、`credit-card-form`、`coupon-input`、`gantt-timeline`。WebGL 项懒加载已登记的 OGL。
-- 管道、沙漏与收件箱（`Batch 18`）：灵感来自 X，原创实现。未打开 Codrops 源码，未移植其组件。未使用 GSAP 或 tldraw，没有新增依赖。组件：`image-tube-scroll`（Codrops Scroll-Driven 3D Image Tube）、`depth-fog-gallery`（Codrops Atmospheric Depth Gallery）、`fireworks-show`（Codrops Fireworks 2026）、`wobble-line-cursor`（Codrops Cursor Line Wobble）、`telescope-zoom-scroll`（Codrops Telescope Zoom）、`curved-scrollbar`（Codrops Custom curved corner scrollbars）、`particle-hourglass`（Codrops Sands of Time）、`invoice-preview`、`shortcuts-dialog`、`plan-compare-table`、`timezone-clock`。WebGL 项懒加载已登记的 OGL。
-- 星系、布料与协作表单（`Batch 17`）：灵感来自 X，原创实现。未打开 Codrops、Dropbox、Google Drive、Readymag、Campsite、DocuSign、X、Slack 源码，未移植其组件。未使用 GSAP 或 tldraw，没有新增依赖。组件：`galaxy-spiral`（Codrops Galaxy Configurator）、`proximity-scale-grid`（Codrops Proximity Scale Grid）、`polaroid-scroll-stack`（Codrops Scroll-Driven Polaroid）、`scroll-svg-graph`（Codrops Scroll-Driven SVG Graph）、`petal-dissolve-text`（Codrops Clair Obscur Gommage）、`data-tunnel`（Codrops Data Tunnel）、`signature-pad`（DocuSign，画布，零依赖）、`reaction-bar`（原创）。WebGL 项懒加载已登记的 OGL。
+- 原创动效与实用组件（`Batch 14`）：灵感来自 X，原创实现。未打开 Aceternity、Hover.dev、Linear、Apple、GitHub 源码。未使用 GSAP。组件：`vortex-background`（Aceternity）、`beams-collision`（Aceternity）、`shuffle-grid-hero`（Aceternity）。
+- 滚动透镜与检索组件（`Batch 15`）：灵感来自 X，原创实现。未打开 Codrops、Aceternity、Maze、Linear、Webflow、Retool、Vercel 源码，未移植其组件。未使用 GSAP。组件：`ghost-trail-text`（Codrops）、`gravity-image-trail`（Codrops）、`sticky-grid-scroll`（Codrops）、`svg-mask-scroll-transition`（Codrops）、`macbook-scroll`（Aceternity，通用笔记本，无品牌标志）、`text-generate`（Vercel）、`resource-search-hero`（Maze）。
+- 漫画字、霓虹边框与反馈（`Batch 22`）：Magic UI 与 Motion Primitives 移植见上方对应条目。原创钩子 `use-click-outside`、`use-measure`（ResizeObserver，未使用 react-use-measure）。
+- 字符点阵、视频对话框与会话（`Batch 21`）：Magic UI 移植见上方 Magic UI 条目，许可 MIT，版权 Copyright (c) Magic UI。原创组件未打开 Railway、Replit 源码。
+- 光栅、状态页与帮助中心（`Batch 20`）：灵感来自 X，原创实现。未打开 Codrops、Liam Egan、Linear、Better Stack、Eventbrite、Vercel、ClickUp、Mintlify、fal、v0、Notion 源码，未移植其组件。未使用 GSAP 或 tldraw，没有新增依赖。组件：`lenticular-card`（Codrops R3F Lenticular Material）、`card-beam-scanner`（Codrops Card Beam Animation）、`repetition-image-hover`（Codrops Repetition Image Animation）、`hyperspace-text`（Codrops Hyperspace Text）、`tiled-swirl-loader`（Codrops Tiled Swirl）、`keyhole-scroll-reveal`（Codrops Scroll-Synced Slideshow with Keyhole Effect）、`rubber-band-drag`（Liam Egan Rubber banding）、`status-page`（Eventbrite / Linear 状态页）、`integrations-directory`（Vercel / ClickUp）、`help-center-index`（Notion 帮助中心）。
+- 频谱（`Batch 19`）：灵感来自 Codrops 与 Spotify visualiser，原创实现。未打开 Codrops 或 Spotify 源码，未移植其组件。未使用 GSAP 或 tldraw，没有新增依赖。组件：`liquid-morph-slideshow`（Codrops Liquid Morphology Slideshow）、`wavefield-neon`（Codrops Wavefield Shader）、`text-3d-scroll`（Codrops 3D Text Scroll Animations）、`audio-spectrum`（Spotify visualiser，实时频谱）、`gantt-timeline`。WebGL 项懒加载已登记的 OGL。
+- 管道、沙漏与收件箱（`Batch 18`）：灵感来自 X，原创实现。未打开 Codrops 源码，未移植其组件。未使用 GSAP 或 tldraw，没有新增依赖。组件：`image-tube-scroll`（Codrops Scroll-Driven 3D Image Tube）、`depth-fog-gallery`（Codrops Atmospheric Depth Gallery）、`fireworks-show`（Codrops Fireworks 2026）、`wobble-line-cursor`（Codrops Cursor Line Wobble）、`telescope-zoom-scroll`（Codrops Telescope Zoom）、`particle-hourglass`（Codrops Sands of Time）、`plan-compare-table`。WebGL 项懒加载已登记的 OGL。
+- 星系、布料与协作表单（`Batch 17`）：灵感来自 X，原创实现。未打开 Codrops、Dropbox、Google Drive、Readymag、Campsite、DocuSign、X、Slack 源码，未移植其组件。未使用 GSAP 或 tldraw，没有新增依赖。组件：`galaxy-spiral`（Codrops Galaxy Configurator）、`proximity-scale-grid`（Codrops Proximity Scale Grid）、`polaroid-scroll-stack`（Codrops Scroll-Driven Polaroid）、`scroll-svg-graph`（Codrops Scroll-Driven SVG Graph）、`petal-dissolve-text`（Codrops Clair Obscur Gommage）、`data-tunnel`（Codrops Data Tunnel）。WebGL 项懒加载已登记的 OGL。
 - 织物、海面与协作清单（`Batch 16`）：灵感来自 X，原创实现。未打开 Codrops、Linear、Framer、Figma、Vanta、Claude、BL/S 源码，未移植其组件。未使用 GSAP，没有新增依赖。组件：`loom-threads-marquee`（Codrops）、`hologram-card`（BL/S，纯 CSS）、`scroll-3d-image-rotate`（Codrops）、`thumbnail-flow-path`（Codrops）、`sea-waves-background`（Vanta）。WebGL 项懒加载已登记的 OGL。
-
-## jsdiff（BSD-3-Clause）
-
-- 仓库：https://github.com/kpdecker/jsdiff
-- 许可：BSD-3-Clause
-- 版权：Copyright (c) 2009-2015, Kevin Decker <kpdecker@gmail.com>
-- LICENSE：`licenses/bsd/jsdiff/LICENSE`
-- npm：`diff` 9.0.0
-- 衍生组件：`diff-viewer`（动态 `import("diff")`，未修改上游源码）
-- 再分发须保留版权声明与免责条款。
 
 ## simplex-noise（MIT）
 

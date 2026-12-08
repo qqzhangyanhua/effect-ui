@@ -2,17 +2,14 @@
 
 import { useRef, useState } from "react"
 import Link from "next/link"
-import { useRouter } from "next/navigation"
-import { ArrowRight, Sparkles, Type, Wand2, Zap, type LucideIcon } from "lucide-react"
+import { ArrowRight, Sparkles, Type, Wand2, type LucideIcon } from "lucide-react"
 import { motion } from "motion/react"
 
 import { GlassCard } from "@/components/ui/glass-card"
 import { IridescentEdgeCard } from "@/components/ui/iridescent-edge-card"
 import { GlowingEdge } from "@/components/ui/glowing-edge"
 import { HoverLiftGlow } from "@/components/ui/hover-lift-glow"
-import { JellyButton } from "@/components/ui/jelly-button"
 import { KineticScrambleText } from "@/components/ui/kinetic-scramble-text"
-import { NeonButton } from "@/components/ui/neon-button"
 import { TextGenerate } from "@/components/ui/text-generate"
 import { TextRotate } from "@/components/ui/text-rotate"
 import { HomeSectionBackdrop } from "@/components/home-section-backdrop"
@@ -20,13 +17,12 @@ import { useAnimationActive } from "@/hooks/use-animation-active"
 import { usePrefersReducedMotion } from "@/hooks/use-prefers-reduced-motion"
 import { cn } from "@/lib/utils"
 
-type ShowcaseTab = "text" | "card" | "border" | "button"
+type ShowcaseTab = "text" | "card" | "border"
 
 const tabs: { id: ShowcaseTab; label: string; icon: LucideIcon }[] = [
   { id: "text", label: "文字特效", icon: Type },
   { id: "card", label: "交互卡片", icon: Sparkles },
   { id: "border", label: "流光边框", icon: Wand2 },
-  { id: "button", label: "动态按钮", icon: Zap },
 ]
 
 const rotateLines = ["句子滑上来", "词在换位置", "节奏很克制"] as const
@@ -179,45 +175,6 @@ function BorderPanel({ live, reduced }: { live: boolean; reduced: boolean }) {
   )
 }
 
-function ButtonPanel() {
-  const router = useRouter()
-
-  return (
-    <div className="flex min-h-[220px] flex-wrap items-center justify-center gap-x-10 gap-y-8 rounded-2xl border border-border/80 bg-card/80 px-6 py-12">
-      <div className="flex flex-col items-center gap-3">
-        <NeonButton
-          scale={0.55}
-          className={cn("rounded-lg", focusRing, "focus-visible:ring-offset-background")}
-          onClick={() => router.push("/docs")}
-        >
-          探索全部组件
-        </NeonButton>
-        <span className="font-mono text-xs text-muted-foreground">neon-button</span>
-      </div>
-      <div className="flex flex-col items-center gap-3">
-        <JellyButton
-          label="按一下回弹"
-          size={44}
-          className="focus-visible:ring-offset-2 focus-visible:ring-offset-background"
-        />
-        <DocLink href="/docs/jelly-button" />
-      </div>
-      <div className="flex flex-col items-center gap-3">
-        <Link
-          href="/docs"
-          className={cn(
-            "inline-flex h-11 items-center justify-center rounded-lg border border-border bg-background px-6 text-sm font-medium text-foreground shadow-sm transition-colors hover:bg-muted",
-            focusRing,
-          )}
-        >
-          浏览文档
-        </Link>
-        <span className="font-mono text-xs text-muted-foreground">outline</span>
-      </div>
-    </div>
-  )
-}
-
 function ShowcasePanel({
   tab,
   live,
@@ -227,10 +184,9 @@ function ShowcasePanel({
   live: boolean
   reduced: boolean
 }) {
-  if (tab === "text") return <TextPanel live={live} reduced={reduced} />
   if (tab === "card") return <CardPanel />
   if (tab === "border") return <BorderPanel live={live} reduced={reduced} />
-  return <ButtonPanel />
+  return <TextPanel live={live} reduced={reduced} />
 }
 
 export function HomeShowcase() {

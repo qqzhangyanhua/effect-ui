@@ -132,13 +132,17 @@ function ComponentTabs({
   install,
   sources,
 }: {
-  preview: ReactNode
-  fullScreenHref: string
+  preview?: ReactNode
+  fullScreenHref?: string
   usage: CodePane
   install: CodePane
   sources: readonly SourcePane[]
 }) {
   const [current, setCurrent] = useState("preview")
+
+  if (!preview) {
+    return <CodeTabs usage={usage} install={install} sources={sources} />
+  }
 
   return (
     <div className="flex flex-col gap-4">
@@ -151,13 +155,15 @@ function ComponentTabs({
             Code
           </TabButton>
         </TabList>
-        <Link
-          href={fullScreenHref}
-          className="inline-flex h-8 items-center justify-center gap-1.5 rounded-md border border-input bg-background px-3 text-sm font-medium whitespace-nowrap hover:bg-accent"
-        >
-          <Maximize2 className="size-3.5" />
-          全屏预览
-        </Link>
+        {fullScreenHref ? (
+          <Link
+            href={fullScreenHref}
+            className="inline-flex h-8 items-center justify-center gap-1.5 rounded-md border border-input bg-background px-3 text-sm font-medium whitespace-nowrap hover:bg-accent"
+          >
+            <Maximize2 className="size-3.5" />
+            全屏预览
+          </Link>
+        ) : null}
       </div>
       {current === "preview" ? preview : null}
       {current === "code" ? <CodeTabs usage={usage} install={install} sources={sources} /> : null}

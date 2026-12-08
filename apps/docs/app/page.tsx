@@ -48,7 +48,7 @@ export default function HomePage() {
               <HomeHeroTitle />
 
               <p className="mt-5 max-w-xl text-sm sm:text-base leading-relaxed text-muted-foreground">
-                effect-ui 二次开发 shadcn/ui，并移植 Magic UI、Animata、Motion
+                effect-ui 移植 Magic UI、Animata、Motion
                 Primitives、Cult UI 等 MIT 许可特效。通过{" "}
                 <code className="rounded bg-muted px-1.5 py-0.5 font-mono text-xs sm:text-sm text-foreground/90 border border-border/60">
                   npx shadcn add
@@ -92,7 +92,7 @@ export default function HomePage() {
                 <span className="mx-1">特性</span>
               </>
             }
-            description="提供丰富的基础组件与炫酷特效，帮助你快速构建现代化的 Web 应用。"
+            description="提供炫酷特效，帮助你快速构建现代化的 Web 应用。"
           />
           <Link
             href="/docs"
@@ -141,7 +141,7 @@ export default function HomePage() {
               <span className="mx-1">effect-ui</span>
             </>
           }
-          description="兼具基础 UI 的严谨规范与现代交互的灵动惊艳。"
+          description="动效可以直接复制进项目，源码留在你这边。"
         />
 
         <HomePrinciplesGrid />
@@ -165,7 +165,7 @@ export default function HomePage() {
             <Link href="/docs" className="hover:text-foreground transition-colors">
               文档
             </Link>
-            <Link href="/docs/button" className="hover:text-foreground transition-colors">
+            <Link href="/docs" className="hover:text-foreground transition-colors">
               组件库
             </Link>
             <Link href="/docs/typing-text" className="hover:text-foreground transition-colors">

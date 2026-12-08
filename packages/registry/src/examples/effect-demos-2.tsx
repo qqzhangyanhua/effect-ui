@@ -1,7 +1,6 @@
 "use client"
 import { FloatingNavbar } from "../effects/floating-navbar"
 import { GlobeSphere } from "../effects/globe-sphere"
-import { GooeyButton } from "../effects/gooey-button"
 import { NoiseGradient } from "../effects/noise-gradient"
 import { PerspectiveCard } from "../effects/perspective-card"
 import { TextRotate } from "../effects/text-rotate"
@@ -69,10 +68,6 @@ export function PerspectiveCardDemo({ angle, size }: { angle?: number; size?: nu
       <p className="mt-2 text-sm text-muted-foreground">指针移动时透视倾斜。</p>
     </PerspectiveCard>
   )
-}
-
-export function GooeyButtonDemo({ scale, intensity }: { scale?: number; intensity?: number } = {}) {
-  return <GooeyButton scale={scale} intensity={intensity}>Gooey</GooeyButton>
 }
 
 export function FloatingNavbarDemo({ duration, intensity }: { duration?: number; intensity?: number } = {}) {

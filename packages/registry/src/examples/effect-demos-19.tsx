@@ -1,8 +1,6 @@
 "use client"
 
 import { AudioSpectrum } from "../effects/audio-spectrum"
-import { CouponInput } from "../effects/coupon-input"
-import { CreditCardForm } from "../effects/credit-card-form"
 import { LiquidMorphSlideshow } from "../effects/liquid-morph-slideshow"
 import { Text3dScroll } from "../effects/text-3d-scroll"
 
@@ -54,23 +52,6 @@ export function Text3dScrollDemo({
 
 export function AudioSpectrumDemo({ mode, size, color }: { mode?: "bars" | "circle" | "wave"; size?: number; color?: string } = {}) {
   return <AudioSpectrum className="w-full" mode={mode} size={size} color={color} />
-}
-
-export function CreditCardFormDemo() {
-  return <CreditCardForm />
-}
-
-export function CouponInputDemo() {
-  return (
-    <CouponInput
-      validate={async (code) => {
-        await new Promise((resolve) => setTimeout(resolve, 350))
-        return code.trim().toUpperCase() === "NORTH"
-          ? { ok: true, label: "北窗九折" }
-          : { ok: false, message: "没有这张优惠券" }
-      }}
-    />
-  )
 }
 
 export function GanttTimelineDemo() {

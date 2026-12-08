@@ -1,9 +1,33 @@
 "use client"
 
 import { graphLinePath } from "@/components/ui/scroll-svg-graph"
-import { UptimeBars, buildUptimeDays, type UptimeService, type UptimeStatus } from "@/components/ui/uptime-bars"
 import { usePrefersReducedMotion } from "@/hooks/use-prefers-reduced-motion"
 import { cn } from "@/lib/cn"
+
+type UptimeStatus = "ok" | "degraded" | "partial" | "major" | "maintenance"
+
+interface UptimeDay {
+  date: string
+  status: UptimeStatus
+}
+
+interface UptimeService {
+  id: string
+  name: string
+  days: UptimeDay[]
+}
+
+function buildUptimeDays(seed: number, length = 90): UptimeDay[] {
+  const end = Date.UTC(2026, 9, 21)
+  return Array.from({ length }, (_, index) => {
+    const date = new Date(end - (length - 1 - index) * 86400000)
+    const month = String(date.getUTCMonth() + 1).padStart(2, "0")
+    const day = String(date.getUTCDate()).padStart(2, "0")
+    const roll = (seed * 17 + index * 13) % 100
+    const status: UptimeStatus = roll > 98 ? "major" : roll > 96 ? "partial" : roll > 93 ? "degraded" : roll > 91 ? "maintenance" : "ok"
+    return { date: `${date.getUTCFullYear()}-${month}-${day}`, status }
+  })
+}
 
 export interface StatusIncident {
   id: string
@@ -59,7 +83,11 @@ function StatusPage({ services = DEFAULT_SERVICES, samples = DEFAULT_SAMPLES, in
         <p className="text-lg font-medium">{message}</p>
         <p className="text-sm text-muted-foreground">过去 90 天的服务记录。</p>
       </header>
-      <UptimeBars services={services} />
+      <ul className="space-y-2 text-sm">
+        {services.map((service) => (
+          <li key={service.id}>{service.name}</li>
+        ))}
+      </ul>
       <section>
         <h2 className="mb-2 text-sm font-medium">响应时间</h2>
         <svg viewBox="0 0 100 100" className="h-40 w-full text-sky-300" role="img" aria-label="响应时间折线">

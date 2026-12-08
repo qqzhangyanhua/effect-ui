@@ -5,9 +5,6 @@ import { cleanup, render, screen } from "@testing-library/react"
 import userEvent from "@testing-library/user-event"
 import "@testing-library/jest-dom/vitest"
 
-import { InvoicePreview } from "./invoice-preview"
-import { ShortcutsDialog, useHotkey } from "./shortcuts-dialog"
-import { TimezoneClock } from "./timezone-clock"
 import { PlanCompareTable } from "../sections/plan-compare-table"
 
 vi.mock("@number-flow/react", () => ({
@@ -31,35 +28,6 @@ afterEach(() => {
   cleanup()
 })
 
-test("发票合计使用本地货币格式", () => {
-  render(<InvoicePreview />)
-  const total = new Intl.NumberFormat("zh-CN", { style: "currency", currency: "CNY" }).format(3180)
-  expect(screen.getByText(total)).toBeInTheDocument()
-  expect(screen.getByText("INV-2026-014")).toBeInTheDocument()
-})
-
-test("问号打开快捷键面板", async () => {
-  const user = userEvent.setup()
-  render(<ShortcutsDialog />)
-  await user.keyboard("?")
-  expect(await screen.findByRole("dialog")).toBeInTheDocument()
-  expect(screen.getByRole("heading", { name: "快捷键" })).toBeInTheDocument()
-})
-
-function HotkeyProbe({ onFire }: { onFire: () => void }) {
-  useHotkey("mod+k", onFire)
-  return <div>probe</div>
-}
-
-test("useHotkey 在 mac 上听 meta", async () => {
-  const user = userEvent.setup()
-  const onFire = vi.fn()
-  render(<HotkeyProbe onFire={onFire} />)
-  const mac = /Mac|iPhone|iPad/.test(navigator.userAgent)
-  await user.keyboard(mac ? "{Meta>}k{/Meta}" : "{Control>}k{/Control}")
-  expect(onFire).toHaveBeenCalled()
-})
-
 test("只看差异会藏起完全相同的行", async () => {
   const user = userEvent.setup()
   render(<PlanCompareTable />)
@@ -67,10 +35,4 @@ test("只看差异会藏起完全相同的行", async () => {
   await user.click(screen.getByRole("checkbox", { name: "只看差异" }))
   expect(screen.queryByRole("row", { name: /评论/ })).not.toBeInTheDocument()
   expect(screen.getByRole("row", { name: /席位/ })).toBeInTheDocument()
-})
-
-test("时钟按传入时间显示上海", () => {
-  render(<TimezoneClock now={Date.parse("2026-10-20T02:00:00Z")} />)
-  expect(screen.getByRole("img", { name: /上海 10:00:00/ })).toBeInTheDocument()
-  expect(screen.getAllByText("白天").length).toBeGreaterThan(0)
 })

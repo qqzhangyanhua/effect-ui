@@ -3,10 +3,10 @@ import { ArrowRight, FileText, Layers, LayoutGrid } from "lucide-react"
 
 const features = [
   {
-    href: "/docs/button",
+    href: "/docs",
     icon: LayoutGrid,
-    title: "丰富的基础组件",
-    description: "覆盖常用 UI 场景，基于 shadcn/ui 深度定制，灵活易用。",
+    title: "组件目录",
+    description: "文字、卡片、背景和滚动效果都在文档里。",
   },
   {
     href: "/docs/typing-text",

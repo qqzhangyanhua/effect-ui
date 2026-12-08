@@ -3,6 +3,7 @@
 import * as React from "react"
 
 import { useAnimationActive } from "@/hooks/use-animation-active"
+import { usePrefersReducedMotion } from "@/hooks/use-prefers-reduced-motion"
 import { cn } from "@/lib/cn"
 
 export interface LetterGlitchWallProps {
@@ -31,15 +32,15 @@ function LetterGlitchWall({
 }: LetterGlitchWallProps) {
   const hostRef = React.useRef<HTMLDivElement>(null)
   const active = useAnimationActive(hostRef)
+  const reduced = usePrefersReducedMotion()
   const [tick, setTick] = React.useState(0)
 
   React.useEffect(() => {
-    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches
     if (reduced || !active) return
     const rate = Number.isFinite(speed) && speed > 0 ? speed : 1
     const id = window.setInterval(() => setTick((value) => value + 1), Math.max(16, 80 / rate))
     return () => window.clearInterval(id)
-  }, [active, speed])
+  }, [active, reduced, speed])
 
   void tick
   const grid = Array.from({ length: rows * cols }, cell)

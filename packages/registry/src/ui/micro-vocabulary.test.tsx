@@ -5,14 +5,8 @@ import { cleanup, fireEvent, render, screen, within } from "@testing-library/rea
 import userEvent from "@testing-library/user-event"
 import "@testing-library/jest-dom/vitest"
 
-import { ReactionBar } from "../effects/reaction-bar"
-import { FuseButton } from "./fuse-button"
-import { JellyRadio } from "./jelly-radio"
 import { LatticeLoader } from "./lattice-loader"
-import { PeekRating } from "./peek-rating"
 import { PulseHeart } from "./pulse-heart"
-import { SpringCheck } from "./spring-check"
-import { SwipeRow } from "./swipe-row"
 import { WarmTooltip } from "./warm-tooltip"
 
 function installMatchMedia(reduce = false) {
@@ -54,21 +48,7 @@ afterEach(() => {
 
 test("canonical props match the previous render", () => {
   installMatchMedia(false)
-  const jelly = {
-    options: [
-      { value: "s", label: "小" },
-      { value: "m", label: "中" },
-    ],
-    defaultValue: "s",
-    "aria-label": "尺寸",
-  }
-  const reactions = [{ emoji: "ok", count: 1, active: true }]
   const pairs = [
-    [render(<JellyRadio {...jelly} />), render(<JellyRadio {...jelly} intensity={0.55} />)],
-    [render(<SpringCheck aria-label="勾选" />), render(<SpringCheck aria-label="勾选" intensity={0.3} />)],
-    [render(<PeekRating aria-label="评分" />), render(<PeekRating aria-label="评分" size={28} intensity={0.25} />)],
-    [render(<SwipeRow>行</SwipeRow>), render(<SwipeRow duration={150} intensity={0.4}>行</SwipeRow>)],
-    [render(<FuseButton />), render(<FuseButton scale={1} />)],
     [render(<PulseHeart />), render(<PulseHeart duration={350} scale={1} />)],
     [render(<LatticeLoader />), render(<LatticeLoader size={6} gap={6} />)],
     [
@@ -83,10 +63,6 @@ test("canonical props match the previous render", () => {
         </WarmTooltip>,
       ),
     ],
-    [
-      render(<ReactionBar items={reactions} onToggle={() => {}} />),
-      render(<ReactionBar items={reactions} onToggle={() => {}} duration={280} scale={1} gap={8} />),
-    ],
   ] as const
   for (const [omit, start] of pairs) {
     expect(markup(start.container)).toBe(markup(omit.container))
@@ -96,17 +72,6 @@ test("canonical props match the previous render", () => {
 test("new props change the painted result", () => {
   installMatchMedia(false)
 
-  const swipe = render(<SwipeRow duration={80}>行</SwipeRow>)
-  const row = within(swipe.container).getByText("行")
-  expect(row.className).not.toContain("duration-150")
-  expect(row).toHaveStyle({ transitionDuration: "80ms" })
-
-  const peek = render(<PeekRating aria-label="评分" size={40} intensity={0.5} />)
-  const star = peek.container.querySelector("svg")
-  expect(star).not.toHaveClass("size-7")
-  expect(star).toHaveStyle({ width: "40px", height: "40px" })
-  expect(peek.container.querySelector("path")).toHaveStyle({ opacity: "0.5" })
-
   const lattice = render(<LatticeLoader rows={1} cols={1} size={10} gap={12} />)
   const grid = within(lattice.container).getByRole("status")
   expect(grid.className).not.toContain("gap-1.5")
@@ -115,33 +80,6 @@ test("new props change the painted result", () => {
   expect(dot).not.toHaveClass("size-1.5")
   expect(dot).toHaveStyle({ width: "10px", height: "10px" })
 
-  const fuse = render(<FuseButton scale={2} />)
-  const ring = fuse.container.querySelector("circle")
-  const svg = fuse.container.querySelector("svg")
-  expect(ring).toHaveAttribute("r", "46")
-  expect(ring).toHaveAttribute("stroke-width", "4")
-  expect(svg).toHaveStyle({ transform: "scale(2)" })
-
-  const reaction = render(
-    <ReactionBar items={[{ emoji: "ok", count: 2, active: true }]} onToggle={() => {}} gap={12} color="#112233" />,
-  )
-  const bar = within(reaction.container).getByRole("button")
-  expect(reaction.container.querySelector("[data-slot='reaction-bar']")).toHaveStyle({ gap: "12px" })
-  expect(bar.className).not.toContain("border-primary")
-  expect(bar).toHaveStyle({ borderColor: "#112233" })
-
-  render(
-    <JellyRadio
-      aria-label="尺寸"
-      intensity={0.2}
-      defaultValue="s"
-      options={[
-        { value: "s", label: "小" },
-        { value: "m", label: "中" },
-      ]}
-    />,
-  )
-  render(<SpringCheck aria-label="勾选" intensity={0.8} defaultChecked />)
   const heart = render(<PulseHeart duration={200} scale={1.6} />)
   fireEvent.click(within(heart.container).getByRole("button"))
 })
@@ -187,25 +125,6 @@ test("reduced motion turns warm tooltip glow off", async () => {
   expect(tip.style.boxShadow).toBe("")
 })
 
-test("swipe intensity changes when the row opens", () => {
-  installMatchMedia(false)
-  render(
-    <SwipeRow intensity={0.9} actions={<button type="button">删除</button>}>
-      邮件
-    </SwipeRow>,
-  )
-  const row = within(document.body).getByText("邮件")
-  fireEvent.pointerDown(row, { clientX: 200, pointerId: 1, button: 0 })
-  fireEvent.pointerMove(row, { clientX: 150, pointerId: 1 })
-  fireEvent.pointerUp(row, { clientX: 150, pointerId: 1 })
-  expect(within(document.body).queryByRole("button", { name: "删除" })).toBeNull()
-
-  fireEvent.pointerDown(row, { clientX: 200, pointerId: 1, button: 0 })
-  fireEvent.pointerMove(row, { clientX: 100, pointerId: 1 })
-  fireEvent.pointerUp(row, { clientX: 100, pointerId: 1 })
-  expect(within(document.body).getByRole("button", { name: "删除" })).toBeTruthy()
-})
-
 test("reduced motion keeps the fallback", () => {
   installMatchMedia(true)
   const lattice = render(<LatticeLoader size={10} />)
@@ -213,8 +132,5 @@ test("reduced motion keeps the fallback", () => {
   expect(status).toHaveAttribute("data-reduced", "true")
   expect(status.querySelector("span")).not.toHaveClass("animate-pulse")
   expect(status.querySelector("span")?.getAttribute("style") ?? "").not.toContain("animation")
-
-  const reaction = render(<ReactionBar items={[{ emoji: "ok", count: 1, active: true }]} onToggle={() => {}} />)
-  expect(within(reaction.container).getByRole("button")).toBeTruthy()
 })
 

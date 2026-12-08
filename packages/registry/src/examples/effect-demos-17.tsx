@@ -1,15 +1,11 @@
 "use client"
 
-import { useState } from "react"
-
 import { DataTunnel } from "../effects/data-tunnel"
 import { GalaxySpiral } from "../effects/galaxy-spiral"
 import { PetalDissolveText } from "../effects/petal-dissolve-text"
 import { PolaroidScrollStack } from "../sections/polaroid-scroll-stack"
-import { ReactionBar, type ReactionItem } from "../effects/reaction-bar"
 import { ProximityScaleGrid } from "../effects/proximity-scale-grid"
 import { ScrollSvgGraph } from "../effects/scroll-svg-graph"
-import { SignaturePad } from "../effects/signature-pad"
 
 export function GalaxySpiralDemo({
   arms = 3,
@@ -108,42 +104,4 @@ export function DataTunnelDemo({
   intensity?: number
 } = {}) {
   return <DataTunnel className="w-full" count={count} speed={speed} colors={colors} intensity={intensity} />
-}
-
-export function SignaturePadDemo() {
-  return <SignaturePad className="w-full" />
-}
-
-export function ReactionBarDemo({
-  duration,
-  scale,
-  gap,
-  color,
-}: {
-  duration?: number
-  scale?: number
-  gap?: number
-  color?: string
-} = {}) {
-  const [items, setItems] = useState<ReactionItem[]>([
-    { emoji: "👍", count: 3 },
-    { emoji: "❤️", count: 1 },
-    { emoji: "🎉", count: 0 },
-  ])
-  return (
-    <ReactionBar
-      items={items}
-      duration={duration}
-      scale={scale}
-      gap={gap}
-      color={color}
-      onToggle={(emoji) =>
-        setItems((current) =>
-          current.map((item) =>
-            item.emoji === emoji ? { ...item, active: !item.active, count: item.count + (item.active ? -1 : 1) } : item,
-          ),
-        )
-      }
-    />
-  )
 }

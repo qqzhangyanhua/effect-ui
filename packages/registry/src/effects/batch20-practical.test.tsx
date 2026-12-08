@@ -5,10 +5,8 @@ import { cleanup, render, screen } from "@testing-library/react"
 import userEvent from "@testing-library/user-event"
 import "@testing-library/jest-dom/vitest"
 
-import { ApiKeyManager } from "./api-key-manager"
 import { HyperspaceText } from "./hyperspace-text"
 import { LenticularCard } from "./lenticular-card"
-import { UptimeBars } from "./uptime-bars"
 import { HelpCenterIndex } from "../sections/help-center-index"
 import { IntegrationsDirectory } from "../sections/integrations-directory"
 import { StatusPage } from "../templates/status-page"
@@ -59,17 +57,6 @@ test("超空间文字按钮切到下一段", async () => {
   expect(screen.getByText("再把它拼回来")).toBeInTheDocument()
 })
 
-test("可用率条可折叠并显示百分比", async () => {
-  const user = userEvent.setup()
-  render(<UptimeBars />)
-  const toggle = screen.getByRole("button", { name: "接口" })
-  expect(toggle).toHaveAttribute("aria-expanded", "true")
-  expect(screen.getAllByText(/\d+\.\d{2}%/).length).toBeGreaterThan(0)
-  await user.click(toggle)
-  expect(toggle).toHaveAttribute("aria-expanded", "false")
-  expect(screen.queryByRole("button", { name: /接口 2026-/ })).not.toBeInTheDocument()
-})
-
 test("状态页汇总横幅、折线和公告", () => {
   render(<StatusPage />)
   expect(screen.getByText("所有系统运行正常")).toBeInTheDocument()
@@ -87,38 +74,6 @@ test("集成目录按分类筛选并展开更多", async () => {
   await user.click(screen.getByRole("button", { name: "沟通" }))
   expect(screen.getByText("夜航邮件")).toBeInTheDocument()
   expect(screen.queryByText("北窗表单")).not.toBeInTheDocument()
-})
-
-test("新密钥只显示一次，确认后才吊销", async () => {
-  const user = userEvent.setup()
-  const onCreate = vi.fn(async () => ({
-    id: "fresh",
-    name: "夜航",
-    masked: "sk_live_••••91",
-    secret: "sk_live_north_91",
-    scopes: ["读取"],
-    lastUsed: "从未",
-    createdAt: "2026-10-21",
-  }))
-  const onRevoke = vi.fn()
-  render(
-    <ApiKeyManager
-      keys={[{ id: "old", name: "旧钥匙", masked: "sk_test_••••02", scopes: ["读取"], lastUsed: "昨天", createdAt: "2026-01-01" }]}
-      onCreate={onCreate}
-      onRevoke={onRevoke}
-    />,
-  )
-  await user.click(screen.getByRole("button", { name: "创建密钥" }))
-  await user.type(screen.getByRole("textbox", { name: "密钥名称" }), "夜航")
-  await user.click(screen.getByRole("button", { name: "生成" }))
-  expect(await screen.findByText("sk_live_north_91")).toBeInTheDocument()
-  await user.click(screen.getByRole("button", { name: "Close" }))
-  expect(screen.queryByText("sk_live_north_91")).not.toBeInTheDocument()
-  expect(screen.getByText("sk_live_••••91")).toBeInTheDocument()
-  await user.click(screen.getAllByRole("button", { name: "吊销" })[0]!)
-  await user.click(screen.getByRole("button", { name: "确认吊销" }))
-  expect(onRevoke).toHaveBeenCalledWith("old")
-  expect(screen.queryByText("旧钥匙")).not.toBeInTheDocument()
 })
 
 test("帮助中心搜索高亮并提示剩余篇数", async () => {

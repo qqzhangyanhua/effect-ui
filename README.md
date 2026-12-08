@@ -401,6 +401,107 @@ text-style
 | hero-video-dialog | Magic UI，MIT |
 | animated-subscribe-button | Magic UI，MIT |
 
+### 圆形揭示的主题切换
+
+登记在 `Batch 93`。这是第 87 批调研里的页面和导航效果，原创实现。`theme-reveal-toggle` 在自己的表面上从按钮位置做圆形揭示来切换明暗。`dark` 写在这块表面的根上，亮色 token 也写在这个节点上，宿主页面是暗色时摘掉 class 仍然是亮的。揭示使用名为 `theme-reveal` 的 view transition，不使用文档根上的那个 transition。没有 View Transitions，或用户偏好减弱动效时，主题立刻切换。这不是 `pixel-transition`，也不是 `view-transition-gallery`。`curtain-route-transition` 用 SVG 曲线幕布盖住一块英文内容，按钮或键盘播放，播完露出另一块；不导航，减弱动效时瞬时切换，这不是 `aisle-crossfade-route`。`morph-mega-menu` 在导航项之间切换时把同一块面板从旧位置移到新位置，点击展开而不靠悬停，方向键移动，Escape 和外部点击关闭，减弱动效时瞬时切换。不依赖文档站的主题包，也不改现有的主题开关。没有 WebGL，没有新依赖，也没有改首页。
+
+| 组件 | 来源 |
+| --- | --- |
+| theme-reveal-toggle | Original implementation |
+| curtain-route-transition | Original implementation |
+| morph-mega-menu | Original implementation |
+
+### 折射玻璃体
+
+登记在 `Batch 92`。圆形揭示已占用 `Batch 93`。这是第 86 批调研里的材质效果，原创实现。`glass-refract-hero` 用一块玻璃体折射后面的程序化后景，并带色散。传入 `src` 时折射那张图；不传或加载失败时仍用程序化后景，不抛错。组件不自带标题、副标题或按钮，children 叠在画布上面。这不是 `hero-shader`，这一批也不改它。`voice-orb` 用 SVG 表示待机、聆听、思考和播报，调用方传入的 `volume` 改变这四个状态的幅度，播报更明显，不打开麦克风也不建立音频上下文，减弱动效时球停在静帧。没有新依赖。减弱动效不挂 canvas，没有 WebGL 时停在静帧。离开视口或页面隐藏后停止绘制，卸载时释放 context。设备像素比上限 1.5。没有改首页。
+
+| 组件 | 来源 |
+| --- | --- |
+| glass-refract-hero | Original implementation |
+| voice-orb | Original implementation |
+
+### 棱纹玻璃
+
+登记在 `Batch 91`。页面效果已占用 `Batch 93`，容器内流体已占用 `Batch 90`。这是第 85 批调研里的光学纹理，这一张先放棱纹玻璃，原创实现，没有移植头。`fluted-glass-pane` 把一张图折成一条条棱，不移动指针也看得见。条数、角度和折射强度可以调。`interactive` 默认关闭，打开后指针只推动棱的相位。图片地址 `src` 不是控件；不传或加载失败都留在程序化图上，不抛错。程序化图的颜色读取组件根上的主题 token。这不是 `glass-card`，也不是 `lenticular-card`。`depth-parallax-photo` 跟着指针或手指按深度错开照片，不听设备方向；没有深度图时用亮度，都没有或加载失败时仍画程序化的一对图，不抛错。没有新依赖，没有远程样例图，也没有改首页。减弱动效不挂 canvas，没有 WebGL 时停在静帧。离开视口或页面隐藏后停止绘制，卸载时释放 context。设备像素比上限 1.5。`velocity-bend-gallery` 在自己的滚动区域里跟着滚动速度把卡片弯起来并拉开色差，不听窗口滚动；`images` 不是控件，缺省是英文程序化卡片，减弱动效或没有 WebGL 时不弯但仍可滚动。`liquid-metal-mark` 把短词画成流动的液态金属，默认文字是 Metal；传入图片遮罩后遮罩代替文字，文字不再作为标记，`text` 和 `src` 都不是控件。`ascii-halftone-filter` 把同一张图做成 ASCII 或半调网点，`mode` 只有这两种，格子大小是像素 `size`，`intensity` 调对比；`src` 不是控件，不传或加载失败都留在程序化图上，颜色读取组件根上的主题 token。
+
+| 组件 | 来源 |
+| --- | --- |
+| fluted-glass-pane | Original implementation |
+| liquid-metal-mark | Original implementation |
+| depth-parallax-photo | Original implementation |
+| velocity-bend-gallery | Original implementation |
+| ascii-halftone-filter | Original implementation |
+
+### 容器内流体墨迹
+
+登记在 `Batch 90`。拖放微反馈已占用 `Batch 89`。这是第 84 批调研里的多 pass 流体，这一张先放容器内的墨迹，原创实现，没有移植头。`fluid-ink-cursor` 绑在自己的区域里，指针按下移动或触屏拖动都会搅动墨迹，离开后墨迹消退。它不是 `cursor-follow`，也不是 `cursor-trail` 或 `brim-flick-ink`。不盖住视口，不替换系统光标。颜色不传时读取组件根上的主题 token。没有新依赖。减弱动效不挂 canvas，没有 WebGL 时停在静帧。离开视口或页面隐藏后停止绘制，卸载时释放 context。设备像素比上限 1.5。`ripple-refract-surface` 在同一块背景上随指针移动和点击激起涟漪，折射底下的图片或程序化渐变，子节点叠在画布上面。`reaction-diffusion-field` 用公开的 Gray-Scott 从内置斑点、指纹或珊瑚图案长出纹理，不接收文字、遮罩或图片，`pattern` 只有 `spots`、`print`、`coral`。没有改首页。
+
+| 组件 | 来源 |
+| --- | --- |
+| fluid-ink-cursor | Original implementation |
+| ripple-refract-surface | Original implementation |
+| reaction-diffusion-field | Original implementation |
+
+### 抓起抬升、插入缝与落位回弹
+
+登记在 `Batch 89`。表单微反馈已占用 `Batch 88`。这是第 83 批调研里的六个拖放与重排微反馈，全部原创。节奏参考 Mobbin 上的拖柄抬起、行间占位、看板插入线、无效区提示、取消回原位和成功落位，没有复制代码或素材，也没有移植头。`grip-lift-rise` 在按下拖柄时把该行短促抬起，不是 `hover-lift-glow`，也不是 `paint-lift-rail`、`press-snap-beacon` 或 `sortable-list`。`slot-gap-shim` 在拖移时张开行间占位缝，不是 `seed-slot-drop`，也不是 `digit-slot-gate`、`scrub-ghost-whisk`、`ghost-trail-text` 或 `sortable-list`。`lane-insert-beam` 用横线或列缘标出插入位，不是 `funnel-drop-stage`，也不是 `physics-dropzone`、`card-toss-stack` 或 `shuffle-grid-hero`。`rim-reject-wobble` 在无效区做一次克制描边，不是 `buzz-rim-flash`，也不是 `rubber-band-drag`、`drag-lock-escape` 或 `inline-alert-rail`。`snap-home-cancel` 让 Esc 或 Cancel 把项带回原位，不是 `press-snap-beacon`，也不是 `tether-yank-return`、`latch-thumb-spring` 或 `scrim-clean-dismiss`。`dock-settle-pop` 在成功落位时做一次短 settle，不是 `float-label-settle`，也不是 `chime-check-bloom`、`submit-check-flare` 或 `magnet-pocket-catch`。演示可以点到空列表、拖中、成功落位和取消。装饰层不接收指针，也不进 Tab。Esc 或 Cancel 能退出拖态，拖柄以外的页面仍可滚动。没有 Web Audio，没有新依赖，没有使用 GSAP、tldraw 或 WebGL，也没有改首页。减弱动效停在静帧或瞬时切态。离开视口时抬起、占位缝、插入线、拒绝描边、回位和落位都会落到稳态。
+
+| 组件 | 来源 |
+| --- | --- |
+| grip-lift-rise | Inspired by Spotify, Behance, Klarna, WhatsApp, Linktree, and SiriusXM (via Mobbin), original implementation |
+| slot-gap-shim | Inspired by Linear, Hevy, Weverse, and untitled (via Mobbin), original implementation |
+| lane-insert-beam | Inspired by Featurebase, Asana, Trello, and Linear (via Mobbin), original implementation |
+| rim-reject-wobble | Inspired by Featurebase and Eventbrite (via Mobbin), original implementation |
+| snap-home-cancel | Inspired by Spotify, Acorns, Beli, and Weverse (via Mobbin), original implementation |
+| dock-settle-pop | Inspired by Weverse, Linear, Klarna, and YouTube Music (via Mobbin), original implementation |
+
+Mobbin references: [Spotify handles](https://mobbin.com/screens/e0486c16-d841-442f-8172-e020cf712e19), [Behance lift](https://mobbin.com/screens/7714843d-d1c0-4453-811d-4e0dcd8454bb), [Klarna lift](https://mobbin.com/screens/f6b05568-9203-4f66-9cef-b2726ab8eedf), [WhatsApp lift](https://mobbin.com/screens/56db1907-2733-485e-af9a-c3c466088622), [Linktree handles](https://mobbin.com/screens/3dfe97c9-6ee6-4adb-b849-7c15e146a6ed), [SiriusXM drag hint](https://mobbin.com/screens/cfb1e560-c6ae-4883-b6b9-47eff0ade897), [Linear ghost](https://mobbin.com/screens/fc208a44-dbf9-4f79-b9b0-db57f9840964), [Hevy reorder](https://mobbin.com/screens/e6ea3069-8ef6-47c6-9358-fec40bef4368), [Weverse reorder](https://mobbin.com/flows/65e7bf52-fd2d-4ead-b2a5-898f15ecc374), [untitled tracks](https://mobbin.com/flows/812998c8-f1bc-4947-ac81-8a7260dd17d9), [Featurebase drop](https://mobbin.com/screens/19c5dddb-0f80-4955-8ad0-a3acee80a2c5), [Asana board](https://mobbin.com/screens/0a9f2bf5-409a-4af8-9493-531dd6868124), [Trello board](https://mobbin.com/screens/7b057470-11db-4250-a5a3-930994c123d6), [Trello position](https://mobbin.com/screens/f04937c0-0b75-44e4-94f9-18ee654ce6da), [Eventbrite unable](https://mobbin.com/screens/317c039d-9b52-4435-99b7-bfd6cc498a53), [Acorns sort](https://mobbin.com/flows/b458d01d-3bf1-4489-a17c-f9902cb42bc0), [Beli cancel](https://mobbin.com/screens/e9c035fc-58e0-4747-9e92-57e1e1940ada), [YouTube Music reorder](https://mobbin.com/flows/faae9455-94fd-4090-be3e-138880a10c18).
+
+### 焦点欢迎、浮动标签与提交勾
+
+登记在 `Batch 88`。声敏微反馈已占用 `Batch 87`。这是第 82 批调研里的六个表单输入与校验微反馈，全部原创。节奏参考 Mobbin 上的焦点边、浮动标签、行内错误、验证码格、口令规则和提交成功，没有复制代码或素材，也没有移植头。`caret-welcome-ring` 在字段获得焦点时让插入符欢迎一次，并亮起四角或下划线，不是 `border-focus-strip`，也不是 `echo-focus-twin`、`true-focus`、`spotlight-focus-blur` 或 `buzz-rim-flash`。`float-label-settle` 让标签从占位位置浮起并落定，不是 `placeholder-vanish-input`，也不是 `scratch-line-field` 或 `border-focus-strip`。`inline-alert-rail` 在校验失败时给出图标、文字和斜纹轨，不是 `buzz-rim-flash`，也不是 `quiet-nudge-pill`、`feedback-widget` 或 `coupon-input`。`otp-cell-cascade` 让数字格逐格接上一个短珠，不是 `digit-slot-gate`，也不是 `clay-digit-morph`、`coupon-input` 或 `credit-card-form`。`meter-rule-ticks` 用短计量和规则勾表示口令强度，不是 `strength-segment-fill`，也不是 `stress-band-meter`、`gauge-sentiment-sweep` 或 `hold-fill-commit`。`submit-check-flare` 在保存成功时画一次勾或胶囊，不是 `chime-check-bloom`，也不是 `feedback-widget`、`slide-rail-confirm`、`breath-expand-ring` 或 `charge-target-ring`。错误态同时有图标和文字。没有整页闪红，没有 Web Audio，也没有新依赖。没有使用 GSAP、tldraw 或 WebGL，也没有改首页。减弱动效停在静帧或瞬时切态。离开视口时欢迎环、标签插值、檐口、格间珠、计量和成功闪光都会落到稳态。
+
+| 组件 | 来源 |
+| --- | --- |
+| caret-welcome-ring | Inspired by Base, HubSpot, Calendly, Bonsai, and Zillow (via Mobbin), original implementation |
+| float-label-settle | Inspired by Google, Disney+, PayPal, and Intercom (via Mobbin), original implementation |
+| inline-alert-rail | Inspired by Substack, Clerk, Claude, v0, and TIDAL (via Mobbin), original implementation |
+| otp-cell-cascade | Inspired by Coinbase, Vercel, Melio, and Family (via Mobbin), original implementation |
+| meter-rule-ticks | Inspired by Uvodo, Etsy, Calendly, and Upwork (via Mobbin), original implementation |
+| submit-check-flare | Inspired by Maze, Calendly, Upwork, and Uvodo (via Mobbin), original implementation |
+
+Mobbin references: [Base email](https://mobbin.com/screens/758189a6-ec9c-47ea-96b3-0ddff9ddec5d), [HubSpot website](https://mobbin.com/screens/89fd3b1c-117a-4b76-801b-45fc76431fc5), [Calendly password](https://mobbin.com/screens/c5b09a03-1415-4325-95fa-138af5c1bf03), [Bonsai focus](https://mobbin.com/screens/9aba4849-6d29-4e47-9a9f-49ec414153c5), [Zillow password](https://mobbin.com/screens/bd3235e4-658f-49fd-aeb2-7278c55f58a6), [Google floating label](https://mobbin.com/screens/b6cf69c6-5e40-4837-9257-b45710f822f0), [Disney+ Email](https://mobbin.com/screens/3e16b612-738e-4c1a-9c4e-8d8dc3349e86), [PayPal name](https://mobbin.com/screens/6769fb7b-5de2-4110-ae7e-8706083a7bee), [Intercom name](https://mobbin.com/screens/014839ef-9b9e-46f1-88d0-3fa55adc9cb7), [Substack URL error](https://mobbin.com/screens/286c847a-7843-4ff8-a13f-4fd526bd635f), [Clerk password](https://mobbin.com/screens/cc5ea40b-c5e8-4b80-ae30-7991b8119906), [Claude card](https://mobbin.com/screens/6e3d049f-83d9-4d35-912e-3763c1030a49), [v0 coupon](https://mobbin.com/screens/6d4a5709-4a2b-4c85-8476-3a6574c8f0ef), [TIDAL password](https://mobbin.com/screens/f334b3f4-5102-44dd-a942-6635ed6aa6a8), [Coinbase code](https://mobbin.com/screens/cfdf8235-6a71-4857-ac58-5dace902f6d3), [Vercel code](https://mobbin.com/screens/ee4aff22-a01f-44eb-bb6b-157eab9ed677), [Melio code](https://mobbin.com/screens/b542daad-cc71-4d22-8622-ffe080d82e31), [Family code](https://mobbin.com/screens/588df407-0e4e-4f4a-91e8-2d75bcb3f572), [Uvodo checklist](https://mobbin.com/screens/b4e5d7e5-a39f-4196-b41e-f859d737d3ab), [Etsy password](https://mobbin.com/screens/1fca974a-bcca-4df7-8749-ae8fae282cf9), [Calendly guidance](https://mobbin.com/screens/a9e0b1c0-e3f6-4533-a168-3e6a2b04b892), [Upwork check](https://mobbin.com/screens/cf5dee34-134e-4f43-9a41-5d64a458d21a), [Maze Confirmed](https://mobbin.com/screens/30545233-1c08-436f-959b-253654674e61).
+
+### 按压短音、成功 chime 与静音锥体
+
+登记在 `Batch 87`。指针微迹已占用 `Batch 86`。这是第 81 批调研里的六个声敏微反馈，全部原创。节奏参考 Mobbin 上的主按钮、成功勾、表单错误边、通知开关、发送按钮和扬声器静音，没有复制代码或素材，也没有移植头。`tick-pip-confirm` 在按下时给一颗极小 pip 和一声短 tick，不是 `press-snap-beacon`，也不是 `click-spark`、`press-squash-tile` 或 `gooey-button`。`chime-check-bloom` 在成功时响一声短 chime 并做一次软勾 bloom，不是 `feedback-widget`，也不是 `breath-expand-ring`、`charge-target-ring` 或 `quiet-nudge-pill`。`buzz-rim-flash` 在校验失败时给一声低频 buzz 和檐口克制闪，不是 `quiet-nudge-pill`，也不是 `feedback-widget` 或 `press-snap-beacon`。`latch-gate-click` 在开关切态时给一声 latch 和线性到位，不是 `latch-thumb-spring`，也不是 `year-snap-rail` 或 `gooey-button`。`whoosh-dart-send` 在发送时给一声短 whoosh 和至多两个短 dart，不是 `nib-crumb-fade`，也不是 `brim-flick-ink`、`gravity-image-trail` 或 `cursor-trail`。`mute-cone-morph` 让扬声器锥体在静音和开音之间切换，并用固定档位表示音量，不是 `audio-spectrum`，也不是 `glyph-block-swap` 或 `quiet-nudge-pill`。演示默认静音，需要用户打开声音。装饰层不接收指针，也不替换系统光标，也不使用麦克风。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL，也没有改首页。减弱动效停在静帧或瞬时切态，并立刻停音。离开视口时 pip、bloom、檐口、合闸、dart 和试音都会落到稳态并停音。
+
+| 组件 | 来源 |
+| --- | --- |
+| tick-pip-confirm | Inspired by Meetup, Asana, Substack, and Skiff (via Mobbin), original implementation |
+| chime-check-bloom | Inspired by Maze, Stripe, Square, Pipedrive, and Tines (via Mobbin), original implementation |
+| buzz-rim-flash | Inspired by Melio, ClassDojo, Instacart, Pinterest, and 15Five (via Mobbin), original implementation |
+| latch-gate-click | Inspired by beehiiv, Buffer, Quicken, Telegram, and Asana (via Mobbin), original implementation |
+| whoosh-dart-send | Inspired by Telegram, Circle, Dribbble, Cake Equity, and Reddit (via Mobbin), original implementation |
+| mute-cone-morph | Inspired by Zoom, Google Meet, Discord, Cal.com, and Slack (via Mobbin), original implementation |
+
+Mobbin references: [Meetup Send](https://mobbin.com/screens/7003027d-4d3c-45f6-b19f-6ff1ec36984a), [Asana Send](https://mobbin.com/screens/8ebf3ef1-0d7f-4dc9-89b7-2667b95d12b0), [Substack Send](https://mobbin.com/screens/4b56e134-c4fd-4e6b-b868-cdd33b1b39a7), [Skiff Send](https://mobbin.com/screens/baf594d6-2899-495f-a1bf-b8fe67356e45), [Maze Confirmed](https://mobbin.com/screens/30545233-1c08-436f-959b-253654674e61), [Stripe Payment successful](https://mobbin.com/flows/7177ba32-60f7-4f26-ad96-3947972b9ad3), [Square Payment recorded](https://mobbin.com/flows/53486e6a-eb5a-48a0-b4cb-f0c599ef1fab), [Pipedrive message sent](https://mobbin.com/flows/c77f9668-552e-4da7-88a7-c7f2c10332ed), [Tines thank-you](https://mobbin.com/flows/906d952d-78cd-4412-a071-7344f7dbf2f8), [Melio code error](https://mobbin.com/screens/b542daad-cc71-4d22-8622-ffe080d82e31), [ClassDojo password](https://mobbin.com/screens/7f5da153-b053-455b-ae14-f38a41c2cc69), [Instacart mismatch](https://mobbin.com/screens/aead5e2a-a300-4cb1-87a5-2745db13064c), [Pinterest incorrect password](https://mobbin.com/screens/907430cd-e903-44e4-aa5e-8790065c21d5), [15Five error toast](https://mobbin.com/screens/0ef7e463-0fb3-4fbe-b21d-65f8ffdfc2a1), [beehiiv toggles](https://mobbin.com/screens/317c4244-a1e6-4cd1-80f2-db3303cfcd36), [Buffer toggles](https://mobbin.com/screens/f01206e2-93f4-48f7-84a2-1d6701dcf953), [Quicken Pause all](https://mobbin.com/screens/f5107531-79c3-4ef1-b54b-4b7e12b90329), [Telegram notifications](https://mobbin.com/screens/6e673605-09a9-4893-b0e3-0046589cc26f), [Asana prefs](https://mobbin.com/screens/426ad7e9-6572-4ad4-afbd-e4f4ee052ae2), [Telegram Send Photo](https://mobbin.com/screens/04b1a115-b892-4831-a1fd-a1385cb5d141), [Circle DM](https://mobbin.com/screens/d6f2369c-6122-407a-a0c2-3cf7b8190a32), [Dribbble Send](https://mobbin.com/screens/e93c2c22-99d1-425f-9586-1435839ea959), [Cake Send](https://mobbin.com/screens/0ff3be18-8e6f-400c-9d12-d8fc5565a5ec), [Reddit Send a message](https://mobbin.com/screens/2b8982f4-eec2-404d-88ff-c65e6075428a), [Zoom Audio](https://mobbin.com/screens/b7f94844-0c48-4ddf-9b31-a25850bf5636), [Google Meet Audio](https://mobbin.com/screens/c548e855-0a9e-4c6e-93fb-ffa488d0b505), [Discord Voice](https://mobbin.com/screens/dbb26083-0d44-4d90-9498-c07ee9df7a21), [Cal.com Speakers](https://mobbin.com/screens/ff7b5bdb-b91c-4a3b-8290-4e4a9100026b), [Slack mute](https://mobbin.com/screens/5d5e51d0-7032-4faa-b8df-c6cd650aa73c).
+
+### 墨渍残屑、按压信标与檐口墨闪
+
+登记在 `Batch 86`。轻量转场已占用 `Batch 85`。这是第 80 批调研里的六个指针微迹和光标反馈，全部原创。节奏参考 Mobbin 上的短墨迹、选中环、控件下软高亮、焦点描边、时间轴预览线和檐口选框，没有复制代码或素材，也没有移植头。`nib-crumb-fade` 只留极少颗短寿命墨渍，不是 `cursor-trail`，也不是 `gravity-image-trail`、`ghost-trail-text` 或 `frost-dot-reveal`。`press-snap-beacon` 在按下时放一圈短促信标，不是 `click-spark`，也不是 `press-squash-tile`、`charge-target-ring` 或 `breath-expand-ring`。`nest-soft-halo` 把光晕贴在当前控件包围盒下，不是 `cursor-follow`，也不是 `spotlight-focus-blur`、`glare-hover` 或 `pointer-tilt-glare`。`echo-focus-twin` 在键盘焦点外加一层很淡的孪生角点，不是 `target-cursor`，也不是 `border-focus-strip`、`presence-name-cursors` 或 `true-focus`。`scrub-ghost-whisk` 只在拖拇指时沿轨道留短幽灵，不是 `wind-streak-scrub`，也不是 `scrub-fog-clear`、`trim-handle-span`、`chapter-dash-seek` 或 `knurl-scrub-dial`。`brim-flick-ink` 在指针进入檐口时划过一道短墨闪，不是 `ink-stroke-draw`，也不是 `sill-gleam-pass`、`tracing-beam`、`glare-hover` 或 `interlock-streak-glow`。装饰层都不接收指针，也不替换系统光标。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL，也没有改首页。减弱动效停在静帧或直接不播。离开视口时残屑、信标、光晕、孪生、幽灵和墨闪都会落到稳态并停帧。
+
+| 组件 | 来源 |
+| --- | --- |
+| nib-crumb-fade | Inspired by Evernote, Apple Notes, Freeform, ChatGPT, and Mixpanel (via Mobbin), original implementation |
+| press-snap-beacon | Inspired by Buffer, Revolut, Amplitude, Cosmos, and Better Stack (via Mobbin), original implementation |
+| nest-soft-halo | Inspired by Canny, Headspace, Obsidian, Vanta, and Productboard (via Mobbin), original implementation |
+| echo-focus-twin | Inspired by Fabric, Cal.com, Figma, Uxcel, and Canva (via Mobbin), original implementation |
+| scrub-ghost-whisk | Inspired by Paramount+, Disney+, Loom, Arcade, and Magnific (via Mobbin), original implementation |
+| brim-flick-ink | Inspired by MagicPath, Slite, Synthesia, Rive, and Mural (via Mobbin), original implementation |
+
+Mobbin references: [Evernote Sketch](https://mobbin.com/screens/a88c094f-caa5-44a3-b5a5-164b3a5091bd), [Apple Notes](https://mobbin.com/screens/357a35bd-3b1d-40a6-b9cc-3e138dac6955), [Freeform](https://mobbin.com/screens/0502e28c-c215-4677-8b28-e700624589e8), [ChatGPT doodle](https://mobbin.com/screens/fff43526-eb2b-47a4-bc78-b1d5df434fcf), [Mixpanel](https://mobbin.com/screens/65625dbf-4bb2-4c68-b8e2-f895db497249), [Buffer](https://mobbin.com/screens/58994801-481b-4b08-9d3b-d7aedd27bb99), [Revolut](https://mobbin.com/screens/6fa361cc-4ea6-4323-8a7c-f0885ab324d1), [Amplitude](https://mobbin.com/screens/75fb4ce8-674d-41a2-9877-12c21d704c37), [Cosmos](https://mobbin.com/screens/fc750b0c-7575-47e2-a438-fd352fbc6ee7), [Better Stack](https://mobbin.com/screens/1ec0d237-177e-40b6-b709-5343ced7691c), [Canny](https://mobbin.com/screens/77ba2100-7588-4fb6-8dc1-6c3020ae3bbc), [Headspace](https://mobbin.com/screens/9648939e-25d6-4e09-b792-44ea435b0110), [Obsidian](https://mobbin.com/screens/f3edba70-5206-4127-81f0-83b9e4bf26e7), [Vanta](https://mobbin.com/screens/296da360-5ac5-4f1e-8812-583ab11a9520), [Productboard](https://mobbin.com/screens/00b77d69-1bb8-4f93-ac74-cb778460a385), [Fabric](https://mobbin.com/screens/e6e503a5-4b54-4f8a-b85b-7f1cf36373f1), [Cal.com](https://mobbin.com/screens/f561880a-1845-4179-904d-3c3aa8941090), [Figma](https://mobbin.com/screens/73f92eb7-2729-4dbc-8a30-500172da42d5), [Uxcel](https://mobbin.com/screens/55d35782-1f23-4609-a59d-6c0fce819924), [Canva](https://mobbin.com/screens/8318e946-f529-4c38-909b-1b2e5a502bcd), [Paramount+](https://mobbin.com/screens/481a1495-11e7-4f02-8d6f-ef961a12386b), [Disney+](https://mobbin.com/screens/f664c6b6-fd48-4c5d-9333-5aa34cc46fa5), [Loom](https://mobbin.com/screens/03405c4e-2764-41b6-9093-783df57d87e4), [Arcade](https://mobbin.com/screens/0dff4ddd-39f5-4979-8da7-d9355ec556bd), [Magnific](https://mobbin.com/screens/8e4cce47-da84-465f-8a90-9c2b704a0d75), [MagicPath](https://mobbin.com/flows/2fee0d48-7ed1-42b4-b908-13af59bf561a), [Slite](https://mobbin.com/flows/2487e42e-4285-4a02-89c7-3a7fb482cd8a), [Synthesia](https://mobbin.com/flows/ea0c9ad8-847e-4348-aa56-452fd55567e7), [Rive](https://mobbin.com/screens/e00c2c9a-3a91-47ba-b92b-6fc2b9129517), [Mural](https://mobbin.com/screens/344e8f25-1f0e-425f-8b0d-c37fd173c2fb).
+
 ### 路由交叉、围裙面板与干净关闭
 
 登记在 `Batch 85`。滚动叙事已占用 `Batch 84`。这是第 79 批调研里的六个轻量转场和弹层氛围，全部原创。节奏参考 Mobbin 上的页间过渡、侧栏、欢迎弹层、轻雾入场、定价卡边光和关后面板，没有复制代码或素材，也没有移植头。`aisle-crossfade-route` 让两页内容短时交叉淡入，不是 `before-after-wipe`，也不是 `pixel-transition` 或 `svg-mask-scroll-transition`。`apron-slide-sheet` 让侧栏短距滑入并在关闭后卸掉遮罩，不是 `spring-drawer`，也不是 `layer-peel-sheet`。`welcome-offer-stage` 是居中的欢迎舞台，打开时焦点在主按钮，不是 `cookie-consent`，也不是 `shortcuts-dialog` 或 `quiet-nudge-pill`。`haze-ambient-veil` 让一层不接收指针的薄雾淡开，不是 `particle-veil-caption`，也不是 `shard-veil-clear` 或 `aurora-background`。`sill-gleam-pass` 让窗台边光缓慢路过且不捕获指针，不是 `glare-hover`，也不是 `glowing-edge`、`electric-border` 或 `card-beam-scanner`。`scrim-clean-dismiss` 在关闭后卸掉遮罩、焦点陷阱和 inert，不是 `hover-overlay-reveal`，也不是 `shared-layout-expand` 或 `intro-preloader`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL，也没有改首页。减弱动效停在静帧或瞬时切态。离开视口时交叉、滑入、入场、薄雾、边光和关闭都会落到稳态并停帧。

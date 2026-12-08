@@ -5194,6 +5194,830 @@
           "target": "components/ui/scrim-clean-dismiss.tsx"
         }
       ]
+    },
+    {
+      "name": "nib-crumb-fade",
+      "type": "registry:ui",
+      "title": "Nib Crumb Fade",
+      "description": "原创。指针在画布上移动时留下最多几颗短寿命墨渍残屑，很快淡出，提示刚划过。残屑层不接收指针，系统光标保持原样，按钮始终可点。Toggle 可关闭残屑，焦点在画布上时 Enter 清空。这不是 cursor-trail 的常驻拖尾，也不是 gravity-image-trail、ghost-trail-text 或 frost-dot-reveal。默认最多 5 颗，间距拉开。减弱动效时不再产生残屑。离开视口时停止采样并清空。",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "cn",
+        "use-animation-active",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/nib-crumb-fade.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/nib-crumb-fade.tsx"
+        }
+      ]
+    },
+    {
+      "name": "press-snap-beacon",
+      "type": "registry:ui",
+      "title": "Press Snap Beacon",
+      "description": "原创。在按钮上按下或用键盘激活时，于按压处放一圈短促的径向 snap 信标，播完即卸。信标不接收指针，后面的按钮仍可点。这不是 click-spark 的粒子火花，也不是 press-squash-tile、charge-target-ring 或 breath-expand-ring。没有循环呼吸。减弱动效时不插值扩张，直接不放信标。离开视口时进行中的信标卸掉。",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "cn",
+        "use-animation-active",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/press-snap-beacon.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/press-snap-beacon.tsx"
+        }
+      ]
+    },
+    {
+      "name": "nest-soft-halo",
+      "type": "registry:ui",
+      "title": "Nest Soft Halo",
+      "description": "原创。软光晕贴在当前悬停或键盘聚焦的控件包围盒下，随控件跳转，不跟裸指针漂。光晕不接收指针，不挡滚动。这不是 cursor-follow，也不是 spotlight-focus-blur、glare-hover 或 pointer-tilt-glare。默认很淡。减弱动效时瞬时贴到目标，不再插值。离开视口时迁移动画停在当前控件。",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "cn",
+        "use-animation-active",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/nest-soft-halo.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/nest-soft-halo.tsx"
+        }
+      ]
+    },
+    {
+      "name": "echo-focus-twin",
+      "type": "registry:ui",
+      "title": "Echo Focus Twin",
+      "description": "原创。键盘把焦点移到控件时，在控件外叠一层很淡的孪生角点或描边，不替换系统光标，也不拿走 focus-visible。孪生层不接收指针，也没有额外的 Tab 位。这不是 target-cursor，也不是 border-focus-strip、presence-name-cursors 或 true-focus。默认只响应键盘焦点，并用角点避开双环。减弱动效时只留一帧静态描边，没有脉冲。离开视口时停掉进入动画。",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "cn",
+        "use-animation-active",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/echo-focus-twin.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/echo-focus-twin.tsx"
+        }
+      ]
+    },
+    {
+      "name": "scrub-ghost-whisk",
+      "type": "registry:ui",
+      "title": "Scrub Ghost Whisk",
+      "description": "原创。拖动时间轴拇指时，沿轨道留下一道短幽灵 whisk，抬起后按 linger 卸掉。幽灵不接收指针，轨道仍可拖、可键盘，下方 Probe 可点。这不是 wind-streak-scrub，也不是 scrub-fog-clear、trim-handle-span、chapter-dash-seek 或 knurl-scrub-dial。方向键会短闪一下。减弱动效时没有拖影。离开视口时取消拖动并卸掉幽灵。",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "cn",
+        "use-animation-active",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/scrub-ghost-whisk.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/scrub-ghost-whisk.tsx"
+        }
+      ]
+    },
+    {
+      "name": "brim-flick-ink",
+      "type": "registry:ui",
+      "title": "Brim Flick Ink",
+      "description": "原创。指针进入卡片檐口时，沿檐边一道短墨闪划过并淡出，示意可点边界。墨闪不接收指针，卡片按钮可点可 Tab。键盘焦点只用一帧静檐，不播扫光。这不是 ink-stroke-draw，也不是 sill-gleam-pass、tracing-beam、glare-hover 或 interlock-streak-glow。默认每次进入只闪一次，亮度很低。减弱动效时不插值扫边，只留静帧檐线。离开视口时卸掉墨闪。",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "cn",
+        "use-animation-active",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/brim-flick-ink.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/brim-flick-ink.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tick-pip-confirm",
+      "type": "registry:ui",
+      "title": "Tick Pip Confirm",
+      "description": "原创。在按钮上按下或用键盘激活时，播放一声极短 tick，并在按压点闪一颗很小的 pip，确认已经按下。演示默认静音，需要打开声音才听得到短促界面音。Pip 不接收指针。这不是 press-snap-beacon 的径向信标，也不是 click-spark、press-squash-tile 或 gooey-button。没有循环蜂鸣，也没有粒子火花。减弱动效时 pip 停在静帧并立刻停音。离开视口时卸掉 pip 并停音。",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "cn",
+        "use-animation-active",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/tick-pip-confirm.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/tick-pip-confirm.tsx"
+        },
+        {
+          "path": "registry/effects/tone/feedback-tone.tsx",
+          "type": "registry:file",
+          "target": "components/ui/tone/feedback-tone.tsx"
+        }
+      ]
+    },
+    {
+      "name": "chime-check-bloom",
+      "type": "registry:ui",
+      "title": "Chime Check Bloom",
+      "description": "原创。确认成功时播放一声短促上升 chime，勾选标记做一次软 bloom，然后落成静帧勾。演示默认静音，需要打开声音才听得到。Bloom 不接收指针，成功卡可以重置。这不是 feedback-widget，也不是 breath-expand-ring、charge-target-ring 或 quiet-nudge-pill。没有循环庆祝，也没有全屏粒子。减弱动效时直接显示静帧勾并停音。离开视口时停音并卸掉 bloom。",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "cn",
+        "use-animation-active",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/chime-check-bloom.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/chime-check-bloom.tsx"
+        },
+        {
+          "path": "registry/effects/tone/feedback-tone.tsx",
+          "type": "registry:file",
+          "target": "components/ui/tone/feedback-tone.tsx"
+        }
+      ]
+    },
+    {
+      "name": "buzz-rim-flash",
+      "type": "registry:ui",
+      "title": "Buzz Rim Flash",
+      "description": "原创。校验失败时播放一声低频短 buzz，并在字段檐口做一次克制的红闪或最多 2 像素的轻移，不是整页摇晃。演示默认静音。檐口层不接收指针，字段仍可编辑。这不是 quiet-nudge-pill，也不是 feedback-widget 或 press-snap-beacon。没有持续蜂鸣，也没有声纹粒子。减弱动效时只留错误文案和静帧红边，并停音。离开视口时停音并卸掉闪层，错误文案保留。",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "cn",
+        "use-animation-active",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/buzz-rim-flash.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/buzz-rim-flash.tsx"
+        },
+        {
+          "path": "registry/effects/tone/feedback-tone.tsx",
+          "type": "registry:file",
+          "target": "components/ui/tone/feedback-tone.tsx"
+        }
+      ]
+    },
+    {
+      "name": "latch-gate-click",
+      "type": "registry:ui",
+      "title": "Latch Gate Click",
+      "description": "原创。拨动开关时播放一声很短的 latch，拇指或闸门线性到位，并闪一下合闸标记。演示默认静音。合闸标记不接收指针。这不是 latch-thumb-spring 的弹簧拇指，也不是 year-snap-rail 或 gooey-button。悬停不发声。减弱动效时瞬时切态并停音。离开视口时停音，开关保持当前态。",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "cn",
+        "use-animation-active",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/latch-gate-click.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/latch-gate-click.tsx"
+        },
+        {
+          "path": "registry/effects/tone/feedback-tone.tsx",
+          "type": "registry:file",
+          "target": "components/ui/tone/feedback-tone.tsx"
+        }
+      ]
+    },
+    {
+      "name": "whoosh-dart-send",
+      "type": "registry:ui",
+      "title": "Whoosh Dart Send",
+      "description": "原创。发送时播放一声短 whoosh，并沿发送方向射出至多两个很短的 dart，播完即卸。演示默认静音。Dart 不接收指针，下方 Probe 始终可点。这不是 nib-crumb-fade，也不是 brim-flick-ink、gravity-image-trail 或 cursor-trail。没有粒子雨，也没有常驻拖尾。减弱动效时跳过 dart 并停音。离开视口时打断 whoosh 并卸掉 dart。",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "cn",
+        "use-animation-active",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/whoosh-dart-send.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/whoosh-dart-send.tsx"
+        },
+        {
+          "path": "registry/effects/tone/feedback-tone.tsx",
+          "type": "registry:file",
+          "target": "components/ui/tone/feedback-tone.tsx"
+        }
+      ]
+    },
+    {
+      "name": "mute-cone-morph",
+      "type": "registry:ui",
+      "title": "Mute Cone Morph",
+      "description": "原创。扬声器锥体在静音和开音之间切换斜杠，旁边用固定档位的体积 pip 表示音量，不是实时频谱。演示默认静音。打开声音后，Test 才播放一声短音。Pip 不接收指针。这不是 audio-spectrum，也不是 glyph-block-swap 或 quiet-nudge-pill。不使用麦克风。减弱动效时锥体瞬时切态并停音。离开视口时停音，静音状态保持。",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "cn",
+        "use-animation-active",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/mute-cone-morph.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/mute-cone-morph.tsx"
+        },
+        {
+          "path": "registry/effects/tone/feedback-tone.tsx",
+          "type": "registry:file",
+          "target": "components/ui/tone/feedback-tone.tsx"
+        }
+      ]
+    },
+    {
+      "name": "caret-welcome-ring",
+      "type": "registry:ui",
+      "title": "Caret Welcome Ring",
+      "description": "原创。文本字段获得焦点时，插入符做一次短促欢迎，檐口同时亮起四角环或一条下划线，然后停住。字段始终可编辑，系统插入符不会被换掉。装饰层不接收指针。这不是 border-focus-strip 的边条扫过，也不是 echo-focus-twin、true-focus、spotlight-focus-blur 或 buzz-rim-flash。没有整页闪，也没有声音。减弱动效时环停在静帧，不再向外扩张。离开视口时卸掉环和欢迎插入符，已输入的文字保留。",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "cn",
+        "use-animation-active",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/caret-welcome-ring.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/caret-welcome-ring.tsx"
+        }
+      ]
+    },
+    {
+      "name": "float-label-settle",
+      "type": "registry:ui",
+      "title": "Float Label Settle",
+      "description": "原创。标签从字段内的占位位置上浮，或从左侧滑入，然后落在檐口上方或字段旁侧。有焦点或有文字时保持浮起，清空并失焦后回到占位。标签是真正的 label，不挡住输入。这不是 placeholder-vanish-input 的占位消失，也不是 scratch-line-field 或 border-focus-strip。标签不会飞出组件。减弱动效时瞬时切到浮起或回落。离开视口时停住当前落点。",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "cn",
+        "use-animation-active",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/float-label-settle.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/float-label-settle.tsx"
+        }
+      ]
+    },
+    {
+      "name": "inline-alert-rail",
+      "type": "registry:ui",
+      "title": "Inline Alert Rail",
+      "description": "原创。本地校验失败时，字段下方出现图标、文字和一条斜纹轨，檐口再做一次克制的描边。错误不靠颜色单独表达，也不铺满整页。没有声音。这不是 buzz-rim-flash，也不是 quiet-nudge-pill、feedback-widget 或 coupon-input。字段在报错后仍可编辑，焦点回到字段。减弱动效时描边直接停在静帧，没有摇晃。离开视口时卸掉闪层，图标和文字保留。",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "cn",
+        "use-animation-active",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/inline-alert-rail.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/inline-alert-rail.tsx"
+        }
+      ]
+    },
+    {
+      "name": "otp-cell-cascade",
+      "type": "registry:ui",
+      "title": "OTP Cell Cascade",
+      "description": "原创。验证码按格输入，当前格获得焦点，填入一位后有一颗短珠从这一格走到下一格。满格时亮一次完成框，并对照示例码给出匹配或不匹配。不提交到后端。格子上的装饰不接收指针。这不是 digit-slot-gate 的闸门，也不是 clay-digit-morph、coupon-input 或 credit-card-form。键盘、退格和粘贴都可以用。减弱动效时直接切到下一格，没有珠子插值。离开视口时停掉珠子，已填数字保留。",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "cn",
+        "use-animation-active",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/otp-cell-cascade.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/otp-cell-cascade.tsx"
+        }
+      ]
+    },
+    {
+      "name": "meter-rule-ticks",
+      "type": "registry:ui",
+      "title": "Meter Rule Ticks",
+      "description": "原创。输入口令时，一条短计量更新，旁边的规则用勾或虚线空框标出是否满足，并写出 Empty、Weak、Fair 或 Strong。强度不靠颜色单独表达。可以显示或隐藏口令。这不是 strength-segment-fill 的分段条，也不是 stress-band-meter、gauge-sentiment-sweep 或 hold-fill-commit。规则是本地假检查，没有新的强度库。减弱动效时计量直接跳到当前档。离开视口时停住插值，当前档位和勾保留。",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "cn",
+        "use-animation-active",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/meter-rule-ticks.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/meter-rule-ticks.tsx"
+        }
+      ]
+    },
+    {
+      "name": "submit-check-flare",
+      "type": "registry:ui",
+      "title": "Submit Check Flare",
+      "description": "原创。本地校验通过后，在按钮或字段上画一次勾，或擦亮一颗胶囊，然后落到静帧 Saved。没有声音，也没有循环庆祝。失败时只在字段旁给出图标和文字。装饰层不接收指针。这不是 chime-check-bloom，也不是 feedback-widget、slide-rail-confirm、breath-expand-ring 或 charge-target-ring。成功后 Reset 和字段都可以用键盘到达。减弱动效时直接显示勾和 Saved。离开视口时卸掉闪光，成功静帧保留。",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "cn",
+        "use-animation-active",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/submit-check-flare.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/submit-check-flare.tsx"
+        }
+      ]
+    },
+    {
+      "name": "grip-lift-rise",
+      "type": "registry:ui",
+      "title": "Grip Lift Rise",
+      "description": "原创。按住行首拖柄时，该行短促抬起：阴影托板或一次微缩放，确认已经抓起。抬起层不接收指针。键盘可 Tab 到拖柄，Space 或 Enter 抓起，方向键或 Move 调序，Release 落位，Esc 或 Cancel 回到抓起前的顺序。只有拖柄接管手势，页面仍可滚动。这不是 hover-lift-glow 的悬停抬起，也不是 paint-lift-rail、press-snap-beacon 或 sortable-list 的整表重排。没有声音。减弱动效时直接停在抬起静帧。离开视口时打断抬起动画，并停在当前静帧。",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "cn",
+        "use-animation-active",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/grip-lift-rise.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/grip-lift-rise.tsx"
+        }
+      ]
+    },
+    {
+      "name": "slot-gap-shim",
+      "type": "registry:ui",
+      "title": "Slot Gap Shim",
+      "description": "原创。拖移预览时，目标行间张开一条占位 shim，原位可以留一层虚线幽灵。Shim 和幽灵都不接收指针，也不进 Tab。方向键或 Insert 移动插入位，Drop 落下，Esc 或 Cancel 关上缝并回到原顺序。这不是 seed-slot-drop 的投槽，也不是 digit-slot-gate、scrub-ghost-whisk、ghost-trail-text 或 sortable-list。没有声音。减弱动效时缝直接张开。离开视口时停在最后的插入静帧。",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "cn",
+        "use-animation-active",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/slot-gap-shim.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/slot-gap-shim.tsx"
+        }
+      ]
+    },
+    {
+      "name": "lane-insert-beam",
+      "type": "registry:ui",
+      "title": "Lane Insert Beam",
+      "description": "原创。拖到列表缝或另一列时，出现一条插入 beam：横线标出缝，或列缘亮一条竖线，并可写出 Insert here。Beam 不接收指针。焦点卡片可用方向键瞄准，Move to Open、Move to Hold 或 Commit 落位，Esc 或 Cancel 卸掉 beam。空列也能亮起 beam。这不是 funnel-drop-stage，也不是 physics-dropzone、card-toss-stack 或 shuffle-grid-hero。没有整列闪红。减弱动效时 beam 直接出现，没有扫光。离开视口时卸掉 beam，列内容保持。",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "cn",
+        "use-animation-active",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/lane-insert-beam.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/lane-insert-beam.tsx"
+        }
+      ]
+    },
+    {
+      "name": "rim-reject-wobble",
+      "type": "registry:ui",
+      "title": "Rim Reject Wobble",
+      "description": "原创。拖进 Locked 无效区，或按下 Attempt invalid move 时，容器做一次克制描边。soft 档的位移不超过 3 像素，并且只发生一次。同时有斜线和文字，不靠颜色单独表达，也不闪整页。描边不接收指针。Esc 或 Dismiss 退出，焦点回到按钮。没有声音。这不是 buzz-rim-flash，也不是 rubber-band-drag、drag-lock-escape 或 inline-alert-rail。减弱动效时只留静帧描边和文字，没有位移。离开视口时停掉插值，文字可以留下。",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "cn",
+        "use-animation-active",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/rim-reject-wobble.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/rim-reject-wobble.tsx"
+        }
+      ]
+    },
+    {
+      "name": "snap-home-cancel",
+      "type": "registry:ui",
+      "title": "Snap Home Cancel",
+      "description": "原创。拖动开始后，Esc 或 Cancel 让幽灵沿短路径回到原位并卸掉，顺序与拖前一致。Drop 才会改顺序。回位层不接收指针，Cancel 在 Tab 序里，取消后焦点回到原行。这不是 press-snap-beacon，也不是 tether-yank-return、latch-thumb-spring 或 scrim-clean-dismiss。没有声音。减弱动效时瞬间回到原位。离开视口时打断回位并直接停在原位。",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "cn",
+        "use-animation-active",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/snap-home-cancel.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/snap-home-cancel.tsx"
+        }
+      ]
+    },
+    {
+      "name": "dock-settle-pop",
+      "type": "registry:ui",
+      "title": "Dock Settle Pop",
+      "description": "原创。成功落位时，目标行或卡片做一次很短的 dock：微缩放，或落下一道阴影，然后停在新顺序。Preview 再 Cancel 或 Esc 不会触发 settle。Settle 装饰不接收指针。Commit move 或在焦点项上按 Enter 等价于成功落位，焦点留在该项。没有勾、没有粒子、没有声音。这不是 float-label-settle，也不是 chime-check-bloom、submit-check-flare 或 magnet-pocket-catch。减弱动效时直接切到新顺序。离开视口时卸掉 settle，新顺序保留。",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "cn",
+        "use-animation-active",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/dock-settle-pop.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/dock-settle-pop.tsx"
+        }
+      ]
+    },
+    {
+      "name": "theme-reveal-toggle",
+      "type": "registry:ui",
+      "title": "Theme Reveal Toggle",
+      "description": "原创。在自己的表面上从按钮位置做圆形揭示，切换明暗。dark class 写在这块表面的根上，不写文档根，也不使用文档站的主题包。亮色 token 写在表面节点上，宿主页面是暗色时摘掉 class 仍然是亮的。揭示用名为 theme-reveal 的 view transition。没有 View Transitions，或用户偏好减弱动效时，class 立刻切换。这不是 pixel-transition 的像素格，也不是 view-transition-gallery 的共享元素。没有 WebGL。",
+      "dependencies": [],
+      "registryDependencies": [
+        "cn",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/theme-reveal-toggle.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/theme-reveal-toggle.tsx"
+        }
+      ]
+    },
+    {
+      "name": "curtain-route-transition",
+      "type": "registry:ui",
+      "title": "Curtain Route Transition",
+      "description": "原创。两块英文内容之间播一段 SVG 曲线幕布，播完露出另一块。按钮或键盘播放。不包裹路由，也不导航。宿主若有自己的路由，在 onPass 里换内容。减弱动效时两块内容瞬时切换。这不是 aisle-crossfade-route 的交叉淡入。没有 WebGL。",
+      "dependencies": [],
+      "registryDependencies": [
+        "cn",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/curtain-route-transition.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/curtain-route-transition.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fluid-ink-cursor",
+      "type": "registry:ui",
+      "title": "Fluid Ink Cursor",
+      "description": "原创。在组件自己的矩形里用多 pass 流体画墨迹。指针按下并移动，或触屏拖动，都会注入速度和颜色；松开或离开后墨迹消退。不盖住视口，也不替换系统光标。colors 不传时读取组件根上的 --primary、--chart-2、--chart-4，不读 documentElement。这不是 cursor-follow，也不是 cursor-trail 或 brim-flick-ink。没有新依赖。减弱动效不挂 canvas。没有 WebGL 时停在同一张静帧。离开视口或页面隐藏时停止绘制，卸载时释放 context。设备像素比上限 1.5。",
+      "dependencies": [],
+      "registryDependencies": [
+        "cn",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/fluid-ink-cursor.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/fluid-ink-cursor.tsx"
+        },
+        {
+          "path": "registry/effects/gl/gl-loop.tsx",
+          "type": "registry:file",
+          "target": "components/ui/gl/gl-loop.tsx"
+        },
+        {
+          "path": "registry/effects/fluid-ink-shaders.ts",
+          "type": "registry:file",
+          "target": "components/ui/fluid-ink-shaders.ts"
+        }
+      ]
+    },
+    {
+      "name": "morph-mega-menu",
+      "type": "registry:ui",
+      "title": "Morph Mega Menu",
+      "description": "原创。导航项之间切换时，同一块面板从旧位置移到新位置。点击展开，不靠悬停，所以触屏可用。方向键在项之间移动，Escape 关闭，外部点击走 useClickOutside。减弱动效时面板瞬时切换。不使用浮层原语库，也没有 WebGL。",
+      "dependencies": [],
+      "registryDependencies": [
+        "cn",
+        "use-click-outside",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/morph-mega-menu.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/morph-mega-menu.tsx"
+        }
+      ]
+    },
+    {
+      "name": "glass-refract-hero",
+      "type": "registry:ui",
+      "title": "Glass Refract Hero",
+      "description": "原创。一块玻璃体折射后面的程序化后景，并带色散。src 不传或加载失败时仍画程序化后景，不抛错。children 叠在画布上面。组件不包含标题、副标题或按钮。这不是 hero-shader，也不改它。颜色读取组件根上的 --background、--primary、--chart-2，不读 documentElement。没有新依赖。减弱动效不挂 canvas。没有 WebGL 时停在同一张静帧。离开视口或页面隐藏时停止绘制，卸载时释放 context。设备像素比上限 1.5。",
+      "dependencies": [],
+      "registryDependencies": [
+        "cn",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/glass-refract-hero.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/glass-refract-hero.tsx"
+        },
+        {
+          "path": "registry/effects/gl/gl-loop.tsx",
+          "type": "registry:file",
+          "target": "components/ui/gl/gl-loop.tsx"
+        }
+      ]
+    },
+    {
+      "name": "fluted-glass-pane",
+      "type": "registry:ui",
+      "title": "Fluted Glass Pane",
+      "description": "原创。把一张图折成一条条棱，不移动指针也看得见。count 是棱的条数，angle 是棱的角度，intensity 是折射强度。interactive 默认关闭，不是控件；打开后指针只推动棱的相位。src 是图片地址，不是控件。不传或加载失败都留在程序化图上，不抛。程序化图读取组件根上的 --background、--primary、--chart-2、--chart-4，不读 documentElement。这不是 glass-card，也不是 lenticular-card。没有新依赖。减弱动效不挂 canvas。没有 WebGL 时停在同一张静帧。离开视口或页面隐藏时停止绘制，卸载时释放 context。设备像素比上限 1.5。",
+      "dependencies": [],
+      "registryDependencies": [
+        "cn",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/fluted-glass-pane.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/fluted-glass-pane.tsx"
+        },
+        {
+          "path": "registry/effects/gl/gl-loop.tsx",
+          "type": "registry:file",
+          "target": "components/ui/gl/gl-loop.tsx"
+        }
+      ]
+    },
+    {
+      "name": "ripple-refract-surface",
+      "type": "registry:ui",
+      "title": "Ripple Refract Surface",
+      "description": "原创。指针移动和点击都会在这块表面上激起涟漪，并折射底下的图片。不传 src，或图片加载失败时，用程序化渐变，不抛错。子节点叠在画布上面。没有 interactive 开关。color 不传时读取组件根上的 --primary，不读 documentElement。没有新依赖。减弱动效不挂 canvas。没有 WebGL 时停在同一张静帧。离开视口或页面隐藏时停止绘制，卸载时释放 context。设备像素比上限 1.5。",
+      "dependencies": [],
+      "registryDependencies": [
+        "cn",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/ripple-refract-surface.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/ripple-refract-surface.tsx"
+        },
+        {
+          "path": "registry/effects/gl/gl-loop.tsx",
+          "type": "registry:file",
+          "target": "components/ui/gl/gl-loop.tsx"
+        }
+      ]
+    },
+    {
+      "name": "reaction-diffusion-field",
+      "type": "registry:ui",
+      "title": "Reaction Diffusion Field",
+      "description": "原创。用 Gray-Scott 反应扩散从内置图案长出纹理。pattern 为 spots、print 或 coral，默认斑点；不接收文字、遮罩或图片。colors 不传时读取组件根上的 --primary、--chart-2、--chart-4，不读 documentElement。没有新依赖。减弱动效不挂 canvas。没有 WebGL 时停在同一张静帧。离开视口或页面隐藏时停止绘制，卸载时释放 context。设备像素比上限 1.5。",
+      "dependencies": [],
+      "registryDependencies": [
+        "cn",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/reaction-diffusion-field.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/reaction-diffusion-field.tsx"
+        },
+        {
+          "path": "registry/effects/gl/gl-loop.tsx",
+          "type": "registry:file",
+          "target": "components/ui/gl/gl-loop.tsx"
+        },
+        {
+          "path": "registry/effects/reaction-diffusion-shaders.ts",
+          "type": "registry:file",
+          "target": "components/ui/reaction-diffusion-shaders.ts"
+        }
+      ]
+    },
+    {
+      "name": "depth-parallax-photo",
+      "type": "registry:ui",
+      "title": "Depth Parallax Photo",
+      "description": "原创。照片跟着指针或手指按深度错开，不使用设备方向。intensity 是错开强度，size 是贴边时的最大位移（像素），speed 是跟上指针的速度。src 是照片地址，depthSrc 是深度图地址，都不是控件。没有深度图时用亮度；照片和深度图都没有，或加载失败，就画程序化的一对图，不抛。程序化图读取组件根上的 --background、--primary、--chart-2、--chart-4，不读 documentElement。没有新依赖。减弱动效不挂 canvas。没有 WebGL 时停在同一张静帧。离开视口或页面隐藏时停止绘制，卸载时释放 context。设备像素比上限 1.5。",
+      "dependencies": [],
+      "registryDependencies": [
+        "cn",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/depth-parallax-photo.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/depth-parallax-photo.tsx"
+        },
+        {
+          "path": "registry/effects/gl/gl-loop.tsx",
+          "type": "registry:file",
+          "target": "components/ui/gl/gl-loop.tsx"
+        }
+      ]
+    },
+    {
+      "name": "velocity-bend-gallery",
+      "type": "registry:ui",
+      "title": "Velocity Bend Gallery",
+      "description": "原创。画廊在组件自己的滚动区域里，滚得越快，卡片弯得越厉害，色差也越明显。不听窗口滚动，也不使用平滑滚动库。speed 是速度倍数，intensity 是弯曲幅度，gap 是卡片间距，单位像素。images 是图片地址列表，不是控件。不传或某一张加载失败时，该卡片留在程序化图上，不抛。程序化卡片读取组件根上的 --background、--foreground、--primary、--chart-2、--chart-4，不读 documentElement。这不是 image-tube-scroll，也不是 scroll-image-sequence。没有新依赖。减弱动效不挂 canvas，卡片不弯，仍然可以滚动。没有 WebGL 时同样停在可滚动的静帧。离开视口或页面隐藏时停止绘制，卸载时释放 context。设备像素比上限 1.5。",
+      "dependencies": [],
+      "registryDependencies": [
+        "cn",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/velocity-bend-gallery.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/velocity-bend-gallery.tsx"
+        },
+        {
+          "path": "registry/effects/gl/gl-loop.tsx",
+          "type": "registry:file",
+          "target": "components/ui/gl/gl-loop.tsx"
+        }
+      ]
+    },
+    {
+      "name": "liquid-metal-mark",
+      "type": "registry:ui",
+      "title": "Liquid Metal Mark",
+      "description": "原创。把短词画成流动的液态金属。text 默认 Metal，不是控件。src 是图片遮罩，不是控件；传了就代替文字，文字不再作为标记。遮罩加载失败回到文字，不抛。speed 是高光流速，intensity 是高光对比。colors 不传时读取组件根上的 --foreground、--primary、--chart-2，不读 documentElement。这不是 fluted-glass-pane。没有新依赖。减弱动效不挂 canvas。没有 WebGL 时停在同一张静帧。离开视口或页面隐藏时停止绘制，卸载时释放 context。设备像素比上限 1.5。",
+      "dependencies": [],
+      "registryDependencies": [
+        "cn",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/liquid-metal-mark.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/liquid-metal-mark.tsx"
+        },
+        {
+          "path": "registry/effects/gl/gl-loop.tsx",
+          "type": "registry:file",
+          "target": "components/ui/gl/gl-loop.tsx"
+        }
+      ]
+    },
+    {
+      "name": "voice-orb",
+      "type": "registry:ui",
+      "title": "Voice Orb",
+      "description": "原创。SVG 状态球表示待机、聆听、思考和播报。volume 由调用方传入，待机、聆听、思考和播报都按它改变幅度，播报更明显。不打开麦克风，不建立音频上下文，也不播放声音。颜色用组件上的 --primary 与 --foreground，不读 documentElement。减弱动效时球停在静帧。没有新依赖。",
+      "dependencies": [],
+      "registryDependencies": [
+        "cn",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/voice-orb.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/voice-orb.tsx"
+        }
+      ]
+    },
+    {
+      "name": "ascii-halftone-filter",
+      "type": "registry:ui",
+      "title": "ASCII Halftone Filter",
+      "description": "原创。把一张图做成 ASCII，或做成半调网点。mode 只有 ascii 和 halftone，默认 ascii。size 是格子边长，单位像素。intensity 是对比，0 是一片中间调，1 是拉开。src 是图片地址，不是控件。不传或加载失败都留在程序化图上，不抛。程序化图读取组件根上的 --background、--foreground、--chart-2、--chart-4，不读 documentElement。没有新依赖。减弱动效不挂 canvas。没有 WebGL 时停在同一张静帧。离开视口或页面隐藏时停止绘制，卸载时释放 context。设备像素比上限 1.5。",
+      "dependencies": [],
+      "registryDependencies": [
+        "cn",
+        "use-prefers-reduced-motion"
+      ],
+      "files": [
+        {
+          "path": "registry/effects/ascii-halftone-filter.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/ascii-halftone-filter.tsx"
+        },
+        {
+          "path": "registry/effects/gl/gl-loop.tsx",
+          "type": "registry:file",
+          "target": "components/ui/gl/gl-loop.tsx"
+        }
+      ]
     }
   ]
 }

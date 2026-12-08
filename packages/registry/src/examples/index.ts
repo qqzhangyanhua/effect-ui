@@ -51,6 +51,14 @@ import * as effectDemos84 from "./effect-demos-84"
 import * as effectDemos85 from "./effect-demos-85"
 import * as effectDemos86 from "./effect-demos-86"
 import * as effectDemos87 from "./effect-demos-87"
+import * as effectDemos88 from "./effect-demos-88"
+import * as effectDemos89 from "./effect-demos-89"
+import * as effectDemos90 from "./effect-demos-90"
+import * as effectDemos91 from "./effect-demos-91"
+import * as effectDemos92 from "./effect-demos-92"
+import * as effectDemos93 from "./effect-demos-93"
+import * as effectDemos94 from "./effect-demos-94"
+import * as effectDemos95 from "./effect-demos-95"
 
 import * as uiDemos6 from "./ui-demos-6"
 
@@ -315,6 +323,43 @@ const demoMap: Record<string, ComponentType> = {
   "haze-ambient-veil": effectDemos87.HazeAmbientVeilDemo,
   "sill-gleam-pass": effectDemos87.SillGleamPassDemo,
   "scrim-clean-dismiss": effectDemos87.ScrimCleanDismissDemo,
+  "nib-crumb-fade": effectDemos88.NibCrumbFadeDemo,
+  "press-snap-beacon": effectDemos88.PressSnapBeaconDemo,
+  "nest-soft-halo": effectDemos88.NestSoftHaloDemo,
+  "echo-focus-twin": effectDemos88.EchoFocusTwinDemo,
+  "scrub-ghost-whisk": effectDemos88.ScrubGhostWhiskDemo,
+  "brim-flick-ink": effectDemos88.BrimFlickInkDemo,
+  "tick-pip-confirm": effectDemos89.TickPipConfirmDemo,
+  "chime-check-bloom": effectDemos89.ChimeCheckBloomDemo,
+  "buzz-rim-flash": effectDemos89.BuzzRimFlashDemo,
+  "latch-gate-click": effectDemos89.LatchGateClickDemo,
+  "whoosh-dart-send": effectDemos89.WhooshDartSendDemo,
+  "mute-cone-morph": effectDemos89.MuteConeMorphDemo,
+  "caret-welcome-ring": effectDemos90.CaretWelcomeRingDemo,
+  "float-label-settle": effectDemos90.FloatLabelSettleDemo,
+  "inline-alert-rail": effectDemos90.InlineAlertRailDemo,
+  "otp-cell-cascade": effectDemos90.OtpCellCascadeDemo,
+  "meter-rule-ticks": effectDemos90.MeterRuleTicksDemo,
+  "submit-check-flare": effectDemos90.SubmitCheckFlareDemo,
+  "grip-lift-rise": effectDemos91.GripLiftRiseDemo,
+  "slot-gap-shim": effectDemos91.SlotGapShimDemo,
+  "lane-insert-beam": effectDemos91.LaneInsertBeamDemo,
+  "rim-reject-wobble": effectDemos91.RimRejectWobbleDemo,
+  "snap-home-cancel": effectDemos91.SnapHomeCancelDemo,
+  "dock-settle-pop": effectDemos91.DockSettlePopDemo,
+  "theme-reveal-toggle": effectDemos95.ThemeRevealToggleDemo,
+  "curtain-route-transition": effectDemos95.CurtainRouteTransitionDemo,
+  "fluid-ink-cursor": effectDemos92.FluidInkCursorDemo,
+  "morph-mega-menu": effectDemos95.MorphMegaMenuDemo,
+  "glass-refract-hero": effectDemos94.GlassRefractHeroDemo,
+  "fluted-glass-pane": effectDemos93.FlutedGlassPaneDemo,
+  "liquid-metal-mark": effectDemos93.LiquidMetalMarkDemo,
+  "ripple-refract-surface": effectDemos92.RippleRefractSurfaceDemo,
+  "reaction-diffusion-field": effectDemos92.ReactionDiffusionFieldDemo,
+  "depth-parallax-photo": effectDemos93.DepthParallaxPhotoDemo,
+  "velocity-bend-gallery": effectDemos93.VelocityBendGalleryDemo,
+  "voice-orb": effectDemos94.VoiceOrbDemo,
+  "ascii-halftone-filter": effectDemos93.AsciiHalftoneFilterDemo,
 }
 
 export const demoNames: readonly string[] = Object.keys(demoMap)

@@ -1,3 +1,4 @@
+import { batch94TextComponents } from "./catalog-batch94"
 import type { ComponentMeta, PropDoc } from "./catalog"
 import { batch64TextComponents } from "./catalog-batch64"
 import { batch67TextComponents } from "./catalog-batch67"
@@ -486,5 +487,5 @@ export const effectTextComponents: ComponentMeta[] = [
   ...batch71TextComponents,
   ...batch72TextComponents,
   ...batch73TextComponents,
+  ...batch94TextComponents,
 ]
-

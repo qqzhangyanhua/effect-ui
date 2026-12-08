@@ -78,3 +78,8 @@ Design and implementation notes:
 - Paper Shaders LICENSE/NOTICE are vendored in `licenses/apache/paper-shaders/`. The only modification is a thin React wrapper (`shader-backgrounds`) that selects presets and palettes.
 - React Bits was reviewed and **not** copied: its MIT + Commons Clause license forbids redistributing or porting the components themselves.
 - Aceternity UI was reviewed and **not** copied due to a non-standard license.
+
+Batch 94 的五个组件、插图、短句和示例数据均为本项目原创。英语示例使用 eSpeak NG 离线合成，逐词裁剪后拼成单声道 PCM WAV。
+
+- 旋钮的拆解顺序和字幕的词级标注分别参考两份规范与示例。[Onshape 分步装配视图](https://cad.onshape.com/help/Content/Assembly/exploded_views.htm) · [WebVTT 字幕内时间戳](https://www.w3.org/TR/webvtt1/#webvtt-cue-timestamp)
+- 排名、狭缝扫描和布面各参考一项交互演示。[Object Constancy](https://bost.ocks.org/mike/constancy/) · [Slit-Scan Video](https://thecodingtrain.com/tracks/pixels/pixels/slit-scan) · [Cloth Posters](https://tympanus.net/Demos/ClothCarousel/)

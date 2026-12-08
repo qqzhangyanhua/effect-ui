@@ -304,5 +304,10 @@ export const componentOrder = [
   "liquid-metal-mark",
   "voice-orb",
   "ascii-halftone-filter",
+  "knob-exploded-view",
+  "word-clock-caption",
+  "snapshot-rank-bars",
+  "slit-scan-print",
+  "pinned-cloth-print",
 ] as const
 

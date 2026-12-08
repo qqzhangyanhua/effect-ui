@@ -86,6 +86,23 @@ test("仓库审计没有问题", () => {
   expect(auditRegistry(repoInput())).toEqual([])
 })
 
+test.each([
+  ["knob-exploded-view", []],
+  ["word-clock-caption", ["components/ui/word-clock-caption/sample.ts"]],
+  ["snapshot-rank-bars", []],
+  ["slit-scan-print", ["hooks/use-animation-active.ts"]],
+  ["pinned-cloth-print", ["components/ui/pinned-cloth-print/mesh.ts", "hooks/use-animation-active.ts"]],
+])("%s 的直链安装文件自包含", (name, extraTargets) => {
+  const item = builtItem(name)
+  expect(item.dependencies).toEqual([])
+  expect(item.registryDependencies).toEqual([])
+  expect(item.files.map(({ target }) => target).sort()).toEqual([
+    `components/ui/${name}.tsx`,
+    "hooks/use-prefers-reduced-motion.ts",
+    ...extraTargets,
+  ].sort())
+})
+
 test("缺减弱动效已经清零，静态组件不写这条豁免", () => {
   const held = auditExemptions.filter((entry) => entry.gaps.includes("缺减弱动效") || entry.reason === "无动画")
   expect(held).toEqual([])

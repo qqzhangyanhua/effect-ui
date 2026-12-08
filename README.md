@@ -401,6 +401,18 @@ text-style
 | hero-video-dialog | Magic UI，MIT |
 | animated-subscribe-button | Magic UI，MIT |
 
+### 装配、跟读与动态海报（Batch 94）
+
+五个组件均为原创。可在文档站的 `/preview/<组件名>` 体验，或运行 `pnpm dlx shadcn@latest add http://localhost:3000/r/<组件名>.json` 单独安装。安装文件包含所需的共享 Hook。
+
+| 组件 | 用途与交互 | 来源 |
+| --- | --- | --- |
+| knob-exploded-view | 滑杆沿装配轴拆开盖帽、刻度环与轴套 | 原创 SVG 工程图 |
+| word-clock-caption | 暂停、倍速或拖动音频进度，词内填充跟随媒体时间 | 自编英语短句，离线合成 WAV 随组件分发，词界取自音频剪辑点 |
+| snapshot-rank-bars | 比较两期销量，瓶装墨水从第四升至第一 | 原创虚构销售数据 |
+| slit-scan-print | 将运动条纹的中心像素逐列印成海报，可暂停或重播 | 原创程序化图案 |
+| pinned-cloth-print | 拎动任一下角，观察连续织纹起皱和松手回落 | 原创 WEFT 印花和布面约束网格 |
+
 ### 圆形揭示的主题切换
 
 登记在 `Batch 93`。这是第 87 批调研里的页面和导航效果，原创实现。`theme-reveal-toggle` 在自己的表面上从按钮位置做圆形揭示来切换明暗。`dark` 写在这块表面的根上，亮色 token 也写在这个节点上，宿主页面是暗色时摘掉 class 仍然是亮的。揭示使用名为 `theme-reveal` 的 view transition，不使用文档根上的那个 transition。没有 View Transitions，或用户偏好减弱动效时，主题立刻切换。这不是 `pixel-transition`，也不是 `view-transition-gallery`。`curtain-route-transition` 用 SVG 曲线幕布盖住一块英文内容，按钮或键盘播放，播完露出另一块；不导航，减弱动效时瞬时切换，这不是 `aisle-crossfade-route`。`morph-mega-menu` 在导航项之间切换时把同一块面板从旧位置移到新位置，点击展开而不靠悬停，方向键移动，Escape 和外部点击关闭，减弱动效时瞬时切换。不依赖文档站的主题包，也不改现有的主题开关。没有 WebGL，没有新依赖，也没有改首页。

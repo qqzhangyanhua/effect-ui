@@ -58,6 +58,7 @@ import * as effectDemos91 from "./effect-demos-91"
 import * as effectDemos92 from "./effect-demos-92"
 import * as effectDemos93 from "./effect-demos-93"
 import * as effectDemos94 from "./effect-demos-94"
+import * as effectDemos96 from "./effect-demos-96"
 import * as effectDemos95 from "./effect-demos-95"
 
 import * as uiDemos6 from "./ui-demos-6"
@@ -359,6 +360,11 @@ const demoMap: Record<string, ComponentType> = {
   "depth-parallax-photo": effectDemos93.DepthParallaxPhotoDemo,
   "velocity-bend-gallery": effectDemos93.VelocityBendGalleryDemo,
   "voice-orb": effectDemos94.VoiceOrbDemo,
+  "knob-exploded-view": effectDemos96.KnobExplodedViewDemo,
+  "word-clock-caption": effectDemos96.WordClockCaptionDemo,
+  "snapshot-rank-bars": effectDemos96.SnapshotRankBarsDemo,
+  "slit-scan-print": effectDemos96.SlitScanPrintDemo,
+  "pinned-cloth-print": effectDemos96.PinnedClothPrintDemo,
   "ascii-halftone-filter": effectDemos93.AsciiHalftoneFilterDemo,
 }
 

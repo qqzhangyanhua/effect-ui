@@ -6018,6 +6018,126 @@
           "target": "components/ui/gl/gl-loop.tsx"
         }
       ]
+    },
+    {
+      "name": "knob-exploded-view",
+      "type": "registry:ui",
+      "title": "Knob Exploded View",
+      "description": "沿装配轴依次移开盖帽和刻度环，观察自绘旋钮的三件式结构。减弱动效时可选择合拢和展开两个静态位置。",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/effects/knob-exploded-view.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/knob-exploded-view.tsx"
+        },
+        {
+          "path": "registry/hooks/use-prefers-reduced-motion.ts",
+          "type": "registry:hook",
+          "target": "hooks/use-prefers-reduced-motion.ts"
+        }
+      ]
+    },
+    {
+      "name": "word-clock-caption",
+      "type": "registry:ui",
+      "title": "Word Clock Caption",
+      "description": "从媒体播放时钟计算词内填充，暂停、倍速和跳播始终随音频定位。附离线可播放的原创英语短句及词级时间戳。",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/effects/word-clock-caption.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/word-clock-caption.tsx"
+        },
+        {
+          "path": "registry/effects/word-clock-caption/sample.ts",
+          "type": "registry:file",
+          "target": "components/ui/word-clock-caption/sample.ts"
+        },
+        {
+          "path": "registry/hooks/use-prefers-reduced-motion.ts",
+          "type": "registry:hook",
+          "target": "hooks/use-prefers-reduced-motion.ts"
+        }
+      ]
+    },
+    {
+      "name": "snapshot-rank-bars",
+      "type": "registry:ui",
+      "title": "Snapshot Rank Bars",
+      "description": "以稳定标识在销量快照间移动同一条形。条形共用刻度，并列沿用前期顺序，减弱动效时直接更新名次。",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/effects/snapshot-rank-bars.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/snapshot-rank-bars.tsx"
+        },
+        {
+          "path": "registry/hooks/use-prefers-reduced-motion.ts",
+          "type": "registry:hook",
+          "target": "hooks/use-prefers-reduced-motion.ts"
+        }
+      ]
+    },
+    {
+      "name": "slit-scan-print",
+      "type": "registry:ui",
+      "title": "Slit Scan Print",
+      "description": "从运动原图正中取一列像素，将各个时刻并排印成海报。支持暂停、继续和重播，静态模式显示原图、采样线与成品。",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/effects/slit-scan-print.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/slit-scan-print.tsx"
+        },
+        {
+          "path": "registry/hooks/use-prefers-reduced-motion.ts",
+          "type": "registry:hook",
+          "target": "hooks/use-prefers-reduced-motion.ts"
+        },
+        {
+          "path": "registry/hooks/use-animation-active.ts",
+          "type": "registry:hook",
+          "target": "hooks/use-animation-active.ts"
+        }
+      ]
+    },
+    {
+      "name": "pinned-cloth-print",
+      "type": "registry:ui",
+      "title": "Pinned Cloth Print",
+      "description": "拖住布面下角，使整幅印花与织纹随网格起皱。两个上角固定，释放后布面自然回落。减弱动效时保留平面印花。",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/effects/pinned-cloth-print.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/pinned-cloth-print.tsx"
+        },
+        {
+          "path": "registry/effects/pinned-cloth-print/mesh.ts",
+          "type": "registry:file",
+          "target": "components/ui/pinned-cloth-print/mesh.ts"
+        },
+        {
+          "path": "registry/hooks/use-prefers-reduced-motion.ts",
+          "type": "registry:hook",
+          "target": "hooks/use-prefers-reduced-motion.ts"
+        },
+        {
+          "path": "registry/hooks/use-animation-active.ts",
+          "type": "registry:hook",
+          "target": "hooks/use-animation-active.ts"
+        }
+      ]
     }
   ]
 }

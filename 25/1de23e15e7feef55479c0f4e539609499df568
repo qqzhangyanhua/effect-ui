@@ -1,0 +1,138 @@
+apps/docs/components/home-hero-title.tsx
+  s_8887e2a28dcf89::t_6d811c72e02675 4
+apps/docs/components/home-showcase.tsx
+  s_8887e2a28dcf89::t_73fd078a395717 5,20,189
+packages/registry/src/templates/status-page.tsx
+  s_8887e2a28dcf89::t_15ab5e15d5a401 7-31,86-90
+packages/registry/src/catalog-widget-form.ts
+  s_8887e2a28dcf89::t_9d30ba3e187b24 1,3
+packages/registry/src/effects/backgrounds-batch2.test.tsx
+  s_c0d424089f278a::t_d95625171617ff 5,108-134
+  s_c0d424089f278a::t_4c469845c09bde 135-136
+apps/docs/components/home-feature-grid.tsx
+  s_8887e2a28dcf89::t_b4dd0887491cb8 6,8-9
+apps/docs/lib/source-usage.ts
+  s_c0d424089f278a::t_701dc152017bf0 1-4,8-12
+  s_c0d424089f278a::t_fb8d2c8ec956f1 5-7,13
+packages/registry/src/catalog-widget-feedback.ts
+  s_8887e2a28dcf89::t_9d30ba3e187b24 1,3
+apps/docs/app/layout.tsx
+  s_8887e2a28dcf89::t_4ab83ef96635eb 34
+apps/docs/components/component-search.tsx
+  s_8887e2a28dcf89::t_da14a3b0ababf4 8,64
+README.md
+  s_8887e2a28dcf89::t_217d9d7618a478 1086
+  s_8887e2a28dcf89::t_081dee5d8cc7a5 297,333,360,616,681,1068,1093,1095,1384,1393
+  s_8887e2a28dcf89::t_0449e8bc870b5a 3
+  s_8887e2a28dcf89::t_84cff508655c2d 1377
+  s_8887e2a28dcf89::t_9d30ba3e187b24 1299
+  s_8887e2a28dcf89::t_8fd70a6b330e95 389
+  s_8887e2a28dcf89::t_efd5c836191eae 1103
+apps/docs/public/r/letter-glitch-wall.json
+  s_c0d424089f278a::t_b6536c45c7ae12 10-11,18
+packages/registry/src/catalog-widget-layout.ts
+  s_8887e2a28dcf89::t_9d30ba3e187b24 1,3
+apps/docs/public/r/registry.json
+  s_c0d424089f278a::t_b6536c45c7ae12 393-394,1413
+  s_2e7715b19bb084::t_f318469ee91fb9 1367,1369-1370,1380,1382,1387,1389-1391,1394,1399,1401,1406,1408-1410,1418,1420,1425,1427-1428,1438,1440,1445,1447-1449,1456,1458,1463,1465-1466,1476,1478,1483,1485-1486,1488,1492
+packages/registry/src/catalog.ts
+  s_8887e2a28dcf89::t_86244c973f08fa 361,406,410,412
+  s_c0d424089f278a::t_7558b8cd9e94bb 341-345
+packages/registry/src/catalog-groups.test.ts
+  s_8887e2a28dcf89::t_021c11a6dd9c08 60-62
+  s_8887e2a28dcf89::t_4bef73c4a084c2 17,28-31
+  s_8887e2a28dcf89::t_0ad707318cf937 3,27,32
+apps/docs/components/home-hero-extras.tsx
+  s_8887e2a28dcf89::t_1a60310e016e5f 35-44
+registry.json
+  s_c0d424089f278a::t_b6536c45c7ae12 393-394,1413
+  s_2e7715b19bb084::t_79cdb3b22f7855 1367,1369-1370,1380,1382,1387,1389-1391,1394,1399,1401,1406,1408-1410,1418,1420,1425,1427-1428,1438,1440,1445,1447-1449,1456,1458,1463,1465-1466,1476,1478,1483,1485-1486,1488,1492
+apps/docs/app/docs/page.tsx
+  s_8887e2a28dcf89::t_51ebaadb473d29 46
+apps/docs/public/r/status-page.json
+  s_8887e2a28dcf89::t_467b1127e78ba7 18
+apps/docs/components/hero-showcase.tsx
+  s_8887e2a28dcf89::t_883ecc53d56507 44,46,323
+apps/docs/app/page.tsx
+  s_8887e2a28dcf89::t_e2654881531662 51,95,144
+  s_8887e2a28dcf89::t_eef3888c7e893a 168
+packages/registry/src/effects/letter-glitch-wall.tsx
+  s_c0d424089f278a::t_8981b3ffcc3fdd 6,35,43
+apps/docs/components/props-table.tsx
+  s_c0d424089f278a::t_6a4ee26185bb49 3,5
+packages/registry/src/catalog-composite-form.ts
+  s_8887e2a28dcf89::t_9d30ba3e187b24 1,3
+apps/docs/lib/source-usage.test.ts
+  s_c0d424089f278a::t_d41d6a03f87202 1-2,4,6,8,10,12-17,20-24,34-36
+  s_c0d424089f278a::t_f4a321314de8b8 27-30,32-33
+  s_c0d424089f278a::t_db356364c7c431 5
+  s_c0d424089f278a::t_878886d86efd3e 31
+  s_c0d424089f278a::t_4ddc059a1eadb0 37
+apps/docs/components/site-header.tsx
+  s_8887e2a28dcf89::t_5df9f03cce15ae 48
+THIRD_PARTY_NOTICES.md
+  s_8887e2a28dcf89::t_cc97d572da2a59 248,494-495
+  s_8887e2a28dcf89::t_9d30ba3e187b24 173,493,496-499
+  s_8887e2a28dcf89::t_059c9259fb7f48 283
+  s_8887e2a28dcf89::t_8539a6ed6f75f7 492
+  s_8887e2a28dcf89::t_530924f2b15c62 482,490
+CREDITS.md
+  s_8887e2a28dcf89::t_9d30ba3e187b24 20,59-61,69
+  s_8887e2a28dcf89::t_505528c672283e 12,42,45-46,57-58,62,64,72,74
+  s_8887e2a28dcf89::t_50e8e3bbe3d2f4 17,44,75
+  s_8887e2a28dcf89::t_34780e3f57d777 19
+apps/docs/components/home-sections.test.tsx
+  s_8887e2a28dcf89::t_97cfcde36af187 97-98
+  s_8887e2a28dcf89::t_29879fd04f2b37 66
+apps/docs/components/component-tabs.tsx
+  s_c0d424089f278a::t_29c7929b97ff0d 135-136,143-145
+  s_c0d424089f278a::t_8ac356033a11c6 158-166
+  s_c0d424089f278a::t_26cd1bf7abb55a 146
+docs/project-map.md
+  s_8887e2a28dcf89::t_b91b8403074f58 11
+packages/registry/src/effects/batch19-practical.test.tsx
+  s_8887e2a28dcf89::t_32fd999fcae906 3
+packages/registry/src/catalog-widget-data.ts
+  s_8887e2a28dcf89::t_9d30ba3e187b24 1,3
+packages/registry/src/catalog-composite-data.ts
+  s_8887e2a28dcf89::t_9d30ba3e187b24 1,3
+apps/docs/app/docs/[slug]/page.tsx
+  s_c0d424089f278a::t_bc62e4b1ba99c2 18,80-81,91-93
+  s_c0d424089f278a::t_a3aee0a0390802 151,153,182
+  s_c0d424089f278a::t_573ece35ce8a6a 94-98
+  s_8887e2a28dcf89::t_ba5176cf2a0e84 2
+packages/registry/src/catalog-widget-overlay.ts
+  s_8887e2a28dcf89::t_9d30ba3e187b24 1,3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.6.23",
+  "base_commit_sha": "251de23e15e7feef55479c0f4e539609499df568",
+  "prompts": {},
+  "sessions": {
+    "s_2e7715b19bb084": {
+      "agent_id": {
+        "tool": "grok",
+        "id": "01a255a9-ca95-7610-94f7-4f74fcc7cd7e",
+        "model": "grok-4.7"
+      },
+      "human_author": "张艳华 <939593210@qq.com>"
+    },
+    "s_8887e2a28dcf89": {
+      "agent_id": {
+        "tool": "grok",
+        "id": "01a19f64-2f66-7291-b178-3dc435b57fd3",
+        "model": "grok-4.7-build-fast"
+      },
+      "human_author": "张艳华 <939593210@qq.com>"
+    },
+    "s_c0d424089f278a": {
+      "agent_id": {
+        "tool": "grok",
+        "id": "01a1c9a3-8d26-7733-9c20-c4c4ee1c18d4",
+        "model": "grok-4.7-build-fast"
+      },
+      "human_author": "张艳华 <939593210@qq.com>"
+    }
+  }
+}

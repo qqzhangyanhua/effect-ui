@@ -1,0 +1,53 @@
+CREDITS.md
+  s_b49e5cca1767e3::t_b5ff702bf34e31 86-87
+README.md
+  s_b49e5cca1767e3::t_eb9b22a3ba5c0f 416-423
+apps/docs/public/r/code-token-shift.json
+  s_b49e5cca1767e3::t_83145a8f88526a 1-23
+apps/docs/public/r/easing-track-compare.json
+  s_b49e5cca1767e3::t_32d5681fa4d6ea 1-29
+apps/docs/public/r/moire-screen-print.json
+  s_b49e5cca1767e3::t_35b47e1e52f0df 1-23
+apps/docs/public/r/registry.json
+  s_b49e5cca1767e3::t_03b7791363ada2 6141-6205
+docs/research/effect-opportunities-batch95.md
+  s_b49e5cca1767e3::t_8f6fa5626247bf 1-43
+packages/registry/src/catalog-batch95.ts
+  s_b49e5cca1767e3::t_0cd806adf8b712 1-58
+packages/registry/src/catalog-effect-showcase.ts
+  s_b49e5cca1767e3::t_b430ef18651e97 2,299
+packages/registry/src/catalog-effect-text.ts
+  s_b49e5cca1767e3::t_70e7c3bdd801b3 2,492
+packages/registry/src/catalog-order.ts
+  s_b49e5cca1767e3::t_de44187aa73c2e 312-314
+packages/registry/src/effects/code-timing-and-moire.test.tsx
+  s_b49e5cca1767e3::t_efee5066d67c39 1-108
+packages/registry/src/effects/code-token-shift.tsx
+  s_b49e5cca1767e3::t_a29f37e539e7ca 1-110
+packages/registry/src/effects/easing-track-compare.tsx
+  s_b49e5cca1767e3::t_5e97ffcfcf3c78 1-119
+packages/registry/src/effects/moire-screen-print.tsx
+  s_b49e5cca1767e3::t_3130adacd62098 1-58
+packages/registry/src/examples/effect-demos-97.tsx
+  s_b49e5cca1767e3::t_2c577916c98bf5 1-53
+packages/registry/src/examples/index.ts
+  s_b49e5cca1767e3::t_6ca2dc81e39065 63,369-371
+registry.json
+  s_b49e5cca1767e3::t_7d511c89873038 6141-6205
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.6.23",
+  "base_commit_sha": "685d4b141d4aa394736a22b540d600d6bb8a1f6a",
+  "prompts": {},
+  "sessions": {
+    "s_b49e5cca1767e3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25615-7557-78c2-99c9-d21ed66b42cb",
+        "model": "unknown"
+      },
+      "human_author": "张艳华 <939593210@qq.com>"
+    }
+  }
+}

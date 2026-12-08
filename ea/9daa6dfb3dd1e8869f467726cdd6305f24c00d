@@ -1,0 +1,35 @@
+packages/registry/src/catalog-effect-showcase.ts
+  s_b9b7073df75004::t_d6df8931432e53 1,297
+packages/registry/src/catalog-effect-text.ts
+  s_b9b7073df75004::t_881a4c92dd3001 1,490
+packages/registry/src/catalog-order.ts
+  s_b9b7073df75004::t_ac1549b733ab76 307-311
+packages/registry/src/effects/pinned-cloth-print/mesh.ts
+  s_b9b7073df75004::t_f1ec4f028eef49 1-138
+packages/registry/src/effects/slit-scan-print.tsx
+  s_b9b7073df75004::t_fbc9027e21ca28 1-134
+packages/registry/src/effects/snapshot-rank-bars.tsx
+  s_b9b7073df75004::t_73a683e6e3f44f 1-82
+packages/registry/src/effects/word-clock-caption/sample.ts
+  s_b9b7073df75004::t_a9d60451aad56a 1-334
+packages/registry/src/examples/effect-demos-96.tsx
+  s_b9b7073df75004::t_a0961ae5399b80 1-87
+packages/registry/src/examples/index.ts
+  s_b9b7073df75004::t_dad2eac5998ba9 61,363-367
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.6.23",
+  "base_commit_sha": "ea9daa6dfb3dd1e8869f467726cdd6305f24c00d",
+  "prompts": {},
+  "sessions": {
+    "s_b9b7073df75004": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a255c2-55ec-7990-b43c-81d0db29432e",
+        "model": "unknown"
+      },
+      "human_author": "张艳华 <939593210@qq.com>"
+    }
+  }
+}

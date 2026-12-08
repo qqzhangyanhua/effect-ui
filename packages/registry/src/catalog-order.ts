@@ -309,5 +309,8 @@ export const componentOrder = [
   "snapshot-rank-bars",
   "slit-scan-print",
   "pinned-cloth-print",
+  "code-token-shift",
+  "easing-track-compare",
+  "moire-screen-print",
 ] as const
 

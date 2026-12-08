@@ -60,6 +60,7 @@ import * as effectDemos93 from "./effect-demos-93"
 import * as effectDemos94 from "./effect-demos-94"
 import * as effectDemos96 from "./effect-demos-96"
 import * as effectDemos95 from "./effect-demos-95"
+import * as effectDemos97 from "./effect-demos-97"
 
 import * as uiDemos6 from "./ui-demos-6"
 
@@ -365,6 +366,9 @@ const demoMap: Record<string, ComponentType> = {
   "snapshot-rank-bars": effectDemos96.SnapshotRankBarsDemo,
   "slit-scan-print": effectDemos96.SlitScanPrintDemo,
   "pinned-cloth-print": effectDemos96.PinnedClothPrintDemo,
+  "code-token-shift": effectDemos97.CodeTokenShiftDemo,
+  "easing-track-compare": effectDemos97.EasingTrackCompareDemo,
+  "moire-screen-print": effectDemos97.MoireScreenPrintDemo,
   "ascii-halftone-filter": effectDemos93.AsciiHalftoneFilterDemo,
 }
 

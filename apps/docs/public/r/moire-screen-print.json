@@ -1,0 +1,23 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "moire-screen-print",
+  "type": "registry:ui",
+  "title": "Moire Screen Print",
+  "description": "旋转上层线栅，观察两层规则细线叠出的宽条纹。可隐藏上层检查单层图案，减弱动效时直接切换角度。",
+  "dependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "registry/effects/moire-screen-print.tsx",
+      "type": "registry:ui",
+      "target": "components/ui/moire-screen-print.tsx",
+      "content": "\"use client\"\n\nimport { useState } from \"react\"\nimport { usePrefersReducedMotion } from \"@/hooks/use-prefers-reduced-motion\"\n\nexport interface MoireScreenPrintProps {\n  gap?: number\n  duration?: number\n  color?: string\n  className?: string\n}\n\nexport function MoireScreenPrint({ gap = 11, duration = 180, color, className }: MoireScreenPrintProps) {\n  const [angle, setAngle] = useState(6)\n  const [overlay, setOverlay] = useState(true)\n  const reduced = usePrefersReducedMotion()\n  const ink = color ?? \"var(--primary)\"\n  const spacing = Math.max(4, gap)\n  const grating = {\n    backgroundImage: `linear-gradient(90deg, ${ink} 42%, transparent 42%)`,\n    backgroundSize: `${spacing}px 100%`,\n    backgroundPosition: \"center\",\n  }\n\n  return (\n    <section aria-label=\"莫尔纹叠印\"\n      className={`rounded-2xl border bg-card p-4 text-card-foreground sm:p-6 ${className ?? \"\"}`}>\n      <div className=\"mb-4 flex flex-wrap items-center justify-between gap-3\">\n        <h3 className=\"text-xl font-semibold tracking-tight\">莫尔纹叠印</h3>\n        <button type=\"button\" aria-pressed={overlay} onClick={() => setOverlay(!overlay)}\n          className=\"min-h-11 rounded-full border px-4 text-sm hover:bg-muted focus-visible:outline-2 focus-visible:outline-ring aria-pressed:bg-foreground aria-pressed:text-background\">\n          叠加第二层\n        </button>\n      </div>\n      <div className=\"relative isolate grid min-h-64 place-items-center overflow-hidden rounded-xl border bg-muted/45 p-4 sm:p-6\">\n        <div role=\"img\" aria-label={overlay ? `两层线栅，相对角度 ${angle} 度` : \"单层平行线栅\"}\n          className=\"relative aspect-square w-full max-w-72 overflow-hidden rounded-full border border-foreground/20 bg-background\">\n          <div aria-hidden=\"true\" className=\"absolute inset-0\" style={{ ...grating, opacity: 0.52 }} />\n          <div aria-hidden=\"true\" data-moire-overlay\n            className=\"absolute -inset-1/2 transition-[transform,opacity] ease-out motion-reduce:transition-none\"\n            style={{\n              ...grating,\n              transform: `rotate(${angle}deg)`,\n              opacity: overlay ? 0.52 : 0,\n              transitionDuration: reduced ? \"0ms\" : `${duration}ms`,\n            }} />\n        </div>\n      </div>\n      <label className=\"mt-4 flex items-center gap-4 text-sm\">\n        <span className=\"shrink-0\">网版角度</span>\n        <input type=\"range\" min={0} max={30} step={1} value={angle} aria-valuetext={`${angle} 度`} disabled={!overlay}\n          onChange={(event) => setAngle(event.currentTarget.valueAsNumber)}\n          className=\"h-11 min-w-0 flex-1 accent-primary disabled:opacity-40\" />\n        <span aria-hidden=\"true\" className=\"w-9 text-right font-mono text-xs tabular-nums\">{angle}°</span>\n      </label>\n    </section>\n  )\n}\n"
+    },
+    {
+      "path": "registry/hooks/use-prefers-reduced-motion.ts",
+      "type": "registry:hook",
+      "target": "hooks/use-prefers-reduced-motion.ts",
+      "content": "\"use client\"\n\nimport { useSyncExternalStore } from \"react\"\n\nconst QUERY = \"(prefers-reduced-motion: reduce)\"\n\nfunction subscribe(onStoreChange: () => void) {\n  const media = window.matchMedia(QUERY)\n  media.addEventListener(\"change\", onStoreChange)\n  return () => media.removeEventListener(\"change\", onStoreChange)\n}\n\nfunction getSnapshot() {\n  return window.matchMedia(QUERY).matches\n}\n\n// 服务端没有媒体查询。固定 false，避免和首屏 hydration 不一致。\nfunction getServerSnapshot() {\n  return false\n}\n\nexport function usePrefersReducedMotion() {\n  return useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot)\n}\n"
+    }
+  ]
+}

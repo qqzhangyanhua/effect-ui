@@ -6138,6 +6138,71 @@
           "target": "hooks/use-animation-active.ts"
         }
       ]
+    },
+    {
+      "name": "code-token-shift",
+      "type": "registry:ui",
+      "title": "Code Token Shift",
+      "description": "在代码步骤间按稳定 ID 移动相同的片段，展示链式调用换行和新增排序。减弱动效时直接显示新步骤。",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/effects/code-token-shift.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/code-token-shift.tsx"
+        },
+        {
+          "path": "registry/hooks/use-prefers-reduced-motion.ts",
+          "type": "registry:hook",
+          "target": "hooks/use-prefers-reduced-motion.ts"
+        }
+      ]
+    },
+    {
+      "name": "easing-track-compare",
+      "type": "registry:ui",
+      "title": "Easing Track Compare",
+      "description": "在同一时钟比较三种 CSS 缓动的位移。可播放、暂停和拖动时间进度，减弱动效时保留手动采样。",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/effects/easing-track-compare.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/easing-track-compare.tsx"
+        },
+        {
+          "path": "registry/hooks/use-prefers-reduced-motion.ts",
+          "type": "registry:hook",
+          "target": "hooks/use-prefers-reduced-motion.ts"
+        },
+        {
+          "path": "registry/hooks/use-animation-active.ts",
+          "type": "registry:hook",
+          "target": "hooks/use-animation-active.ts"
+        }
+      ]
+    },
+    {
+      "name": "moire-screen-print",
+      "type": "registry:ui",
+      "title": "Moire Screen Print",
+      "description": "旋转上层线栅，观察两层规则细线叠出的宽条纹。可隐藏上层检查单层图案，减弱动效时直接切换角度。",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/effects/moire-screen-print.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/moire-screen-print.tsx"
+        },
+        {
+          "path": "registry/hooks/use-prefers-reduced-motion.ts",
+          "type": "registry:hook",
+          "target": "hooks/use-prefers-reduced-motion.ts"
+        }
+      ]
     }
   ]
 }

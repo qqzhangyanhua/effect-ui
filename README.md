@@ -413,6 +413,14 @@ text-style
 | slit-scan-print | 将运动条纹的中心像素逐列印成海报，可暂停或重播 | 原创程序化图案 |
 | pinned-cloth-print | 拎动任一下角，观察连续织纹起皱和松手回落 | 原创 WEFT 印花和布面约束网格 |
 
+### 重构、缓动与光学叠印（Batch 95）
+
+| 组件 | 用途与交互 | 来源 |
+| --- | --- | --- |
+| code-token-shift | 按步骤观察代码片段换行、对齐和新增 | 原创代码样例 |
+| easing-track-compare | 在同一播放进度比较三条缓动轨道 | 原创演示，采用 CSS 缓动函数 |
+| moire-screen-print | 转动一层线栅，观察两层叠出的莫尔纹 | 原创双层网版 |
+
 ### 圆形揭示的主题切换
 
 登记在 `Batch 93`。这是第 87 批调研里的页面和导航效果，原创实现。`theme-reveal-toggle` 在自己的表面上从按钮位置做圆形揭示来切换明暗。`dark` 写在这块表面的根上，亮色 token 也写在这个节点上，宿主页面是暗色时摘掉 class 仍然是亮的。揭示使用名为 `theme-reveal` 的 view transition，不使用文档根上的那个 transition。没有 View Transitions，或用户偏好减弱动效时，主题立刻切换。这不是 `pixel-transition`，也不是 `view-transition-gallery`。`curtain-route-transition` 用 SVG 曲线幕布盖住一块英文内容，按钮或键盘播放，播完露出另一块；不导航，减弱动效时瞬时切换，这不是 `aisle-crossfade-route`。`morph-mega-menu` 在导航项之间切换时把同一块面板从旧位置移到新位置，点击展开而不靠悬停，方向键移动，Escape 和外部点击关闭，减弱动效时瞬时切换。不依赖文档站的主题包，也不改现有的主题开关。没有 WebGL，没有新依赖，也没有改首页。

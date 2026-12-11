@@ -421,6 +421,14 @@ text-style
 | easing-track-compare | 在同一播放进度比较三条缓动轨道 | 原创演示，采用 CSS 缓动函数 |
 | moire-screen-print | 转动一层线栅，观察两层叠出的莫尔纹 | 原创双层网版 |
 
+### 纸盒折叠、光影与地形（Batch 96）
+
+| 组件 | 用途与交互 | 来源 |
+| --- | --- | --- |
+| package-net-fold | 拖动折叠进度或选择展开、合拢，观察六面纸盒的接缝与印花 | 原创刀模与跨面色带 |
+| occlusion-light-stage | 拖灯、按方向键或切换灯位，观察墙角遮挡地面印花 | 原创舞台、障碍与印花 |
+| contour-level-sweep | 调节五档水位，比较 50 米鞍部露出和淹没时的岸线 | 原创双峰地形与等高线 |
+
 ### 圆形揭示的主题切换
 
 登记在 `Batch 93`。这是第 87 批调研里的页面和导航效果，原创实现。`theme-reveal-toggle` 在自己的表面上从按钮位置做圆形揭示来切换明暗。`dark` 写在这块表面的根上，亮色 token 也写在这个节点上，宿主页面是暗色时摘掉 class 仍然是亮的。揭示使用名为 `theme-reveal` 的 view transition，不使用文档根上的那个 transition。没有 View Transitions，或用户偏好减弱动效时，主题立刻切换。这不是 `pixel-transition`，也不是 `view-transition-gallery`。`curtain-route-transition` 用 SVG 曲线幕布盖住一块英文内容，按钮或键盘播放，播完露出另一块；不导航，减弱动效时瞬时切换，这不是 `aisle-crossfade-route`。`morph-mega-menu` 在导航项之间切换时把同一块面板从旧位置移到新位置，点击展开而不靠悬停，方向键移动，Escape 和外部点击关闭，减弱动效时瞬时切换。不依赖文档站的主题包，也不改现有的主题开关。没有 WebGL，没有新依赖，也没有改首页。

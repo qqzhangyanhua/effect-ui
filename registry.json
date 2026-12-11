@@ -6203,6 +6203,51 @@
           "target": "hooks/use-prefers-reduced-motion.ts"
         }
       ]
+    },
+    {
+      "name": "package-net-fold",
+      "type": "registry:ui",
+      "title": "Package Net Fold",
+      "description": "拖动滑杆，观察印有连续色带的六个纸面依次绕折痕转动。可一键展开和合拢。",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/effects/package-net-fold.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/package-net-fold.tsx"
+        }
+      ]
+    },
+    {
+      "name": "occlusion-light-stage",
+      "type": "registry:ui",
+      "title": "Occlusion Light Stage",
+      "description": "在俯视纸剧场中拖动点光源，观察固定墙体投下的阴影与墙后显露的印花。支持方向键和三个预设灯位。",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/effects/occlusion-light-stage.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/occlusion-light-stage.tsx"
+        }
+      ]
+    },
+    {
+      "name": "contour-level-sweep",
+      "type": "registry:ui",
+      "title": "Contour Level Sweep",
+      "description": "调节虚构双峰地形的水位，在鞍部淹没前后比较一片陆地和两座岛屿的岸线。",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/effects/contour-level-sweep.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/contour-level-sweep.tsx"
+        }
+      ]
     }
   ]
 }

@@ -312,5 +312,8 @@ export const componentOrder = [
   "code-token-shift",
   "easing-track-compare",
   "moire-screen-print",
+  "package-net-fold",
+  "occlusion-light-stage",
+  "contour-level-sweep",
 ] as const
 

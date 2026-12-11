@@ -85,3 +85,5 @@ Batch 94 的五个组件、插图、短句和示例数据均为本项目原创�
 - 排名、狭缝扫描和布面各参考一项交互演示。[Object Constancy](https://bost.ocks.org/mike/constancy/) · [Slit-Scan Video](https://thecodingtrain.com/tracks/pixels/pixels/slit-scan) · [Cloth Posters](https://tympanus.net/Demos/ClothCarousel/)
 
 Batch 95 的代码片段、轨道与网版均为原创。词元位置切换参考 Code Hike 的演示，缓动数值遵循 CSS Easing，线栅叠印参考 EPFL 的实验图。[Code Hike](https://codehike.org/docs/code/token-transitions) · [CSS Easing](https://www.w3.org/TR/css-easing-1/) · [EPFL 莫尔纹演示](https://lspwww.epfl.ch/publications/books/moire/kithl.html)
+
+Batch 96 的纸盒刀模与印花、纸剧场平面和双峰地形数据均由本项目原创绘制与实现。折叠、可见区和水位交互的观察来源见[第 96 批调研](docs/research/effect-opportunities-batch96.md)。

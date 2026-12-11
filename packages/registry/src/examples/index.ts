@@ -64,6 +64,7 @@ import * as effectDemos97 from "./effect-demos-97"
 import * as effectDemos98 from "./effect-demos-98"
 import * as effectDemos99 from "./effect-demos-99"
 import * as effectDemos100 from "./effect-demos-100"
+import * as effectDemos101 from "./effect-demos-101"
 
 import * as uiDemos6 from "./ui-demos-6"
 
@@ -354,6 +355,9 @@ const demoMap: Record<string, ComponentType> = {
   "stereo-phase-scope": effectDemos100.StereoPhaseScopeDemo,
   "projection-distortion-morph": effectDemos100.ProjectionDistortionMorphDemo,
   "cycloid-trace-stage": effectDemos100.CycloidTraceStageDemo,
+  "responsive-crop-preview": effectDemos101.ResponsiveCropPreviewDemo,
+  "progress-track-handoff": effectDemos101.ProgressTrackHandoffDemo,
+  "two-ink-registration": effectDemos101.TwoInkRegistrationDemo,
   "ascii-halftone-filter": effectDemos93.AsciiHalftoneFilterDemo,
 }
 

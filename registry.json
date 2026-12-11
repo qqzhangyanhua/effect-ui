@@ -5826,6 +5826,71 @@
           "target": "components/ui/cycloid-trace-stage.tsx"
         }
       ]
+    },
+    {
+      "name": "responsive-crop-preview",
+      "type": "registry:ui",
+      "title": "Responsive Crop Preview",
+      "description": "用同一张街边花店插图演示 16:9、1:1 和 9:16 裁切。原图取景框与结果预览共用原图裁切矩形，焦点靠边时自动限制在图内。",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/effects/responsive-crop-preview.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/responsive-crop-preview.tsx"
+        },
+        {
+          "path": "registry/effects/responsive-crop-preview-artwork.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/responsive-crop-preview-artwork.tsx"
+        },
+        {
+          "path": "registry/hooks/use-prefers-reduced-motion.ts",
+          "type": "registry:hook",
+          "target": "hooks/use-prefers-reduced-motion.ts"
+        }
+      ]
+    },
+    {
+      "name": "progress-track-handoff",
+      "type": "registry:ui",
+      "title": "Progress Track Handoff",
+      "description": "同一进度轨道依次承担准备中、已知实际进度和完成状态。准备中省略原生 progress 的 value，收到首个有效值时直接反映实际比例。",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/effects/progress-track-handoff.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/progress-track-handoff.tsx"
+        },
+        {
+          "path": "registry/hooks/use-prefers-reduced-motion.ts",
+          "type": "registry:hook",
+          "target": "hooks/use-prefers-reduced-motion.ts"
+        }
+      ]
+    },
+    {
+      "name": "two-ink-registration",
+      "type": "registry:ui",
+      "title": "Two Ink Registration",
+      "description": "把双色植物海报拆成轮廓版和色块版，四角带套准标记。可单版显隐、拖动或滑杆偏移并一键归零对准。",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/effects/two-ink-registration.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/two-ink-registration.tsx"
+        },
+        {
+          "path": "registry/hooks/use-prefers-reduced-motion.ts",
+          "type": "registry:hook",
+          "target": "hooks/use-prefers-reduced-motion.ts"
+        }
+      ]
     }
   ]
 }

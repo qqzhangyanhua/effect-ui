@@ -3,6 +3,7 @@ import { batch95ShowcaseComponents } from "./catalog-batch95"
 import { batch96ShowcaseComponents } from "./catalog-batch96"
 import { batch97ShowcaseComponents } from "./catalog-batch97"
 import { batch98ShowcaseComponents } from "./catalog-batch98"
+import { batch99ShowcaseComponents } from "./catalog-batch99"
 import type { ComponentMeta, PropDoc } from "./catalog"
 import { batch64ShowcaseComponents } from "./catalog-batch64"
 import { batch66ShowcaseComponents } from "./catalog-batch66"
@@ -303,4 +304,5 @@ export const effectShowcaseComponents: ComponentMeta[] = [
   ...batch96ShowcaseComponents,
   ...batch97ShowcaseComponents,
   ...batch98ShowcaseComponents,
+  ...batch99ShowcaseComponents,
 ]

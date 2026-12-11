@@ -294,5 +294,8 @@ export const componentOrder = [
   "stereo-phase-scope",
   "projection-distortion-morph",
   "cycloid-trace-stage",
+  "responsive-crop-preview",
+  "progress-track-handoff",
+  "two-ink-registration",
 ] as const
 

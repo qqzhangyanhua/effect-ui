@@ -91,3 +91,5 @@ Batch 96 的纸盒刀模与印花、纸剧场平面和双峰地形数据均由�
 Batch 97 的走廊几何、节拍分布和弹跳姿态均为本项目原创。滑动变焦、欧几里得节奏和逐帧叠影的观察来源见[第 97 批调研](docs/research/effect-opportunities-batch97.md)。
 
 Batch 98 的正弦采样、经纬网、地表小圆和滚动圆均为本项目原创。利萨如相位、地图投影和摆线的观察来源见[第 98 批调研](docs/research/effect-opportunities-batch98.md)。
+
+Batch 99 的街边花店插图、同轨进度接力示例和双色植物版画海报均为本项目原创绘制与实现。响应式选图、原生进度条语义与分色套准标记参考 HTML Standard、CSS Images、Apple HIG 与 Adobe 印刷标记公开文档。

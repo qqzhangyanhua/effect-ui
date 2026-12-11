@@ -1,4 +1,5 @@
 import type { ComponentMeta, PropDoc } from "./catalog"
+import { batch99LoadersComponents } from "./catalog-batch99"
 const ui11: PropDoc[] = [
   {
     name: "className",
@@ -95,5 +96,6 @@ export const effectLoadersComponents: ComponentMeta[] = [
         ...ui11,
       ],
     },
+  ...batch99LoadersComponents,
 ]
 

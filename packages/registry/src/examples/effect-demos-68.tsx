@@ -3,8 +3,6 @@
 import { GlassFeatureTrio } from "../effects/glass-feature-trio"
 import { HexZoneHotspots } from "../effects/hex-zone-hotspots"
 import { OrbitalActionRing } from "../effects/orbital-action-ring"
-import { PageCurlTurn } from "../effects/page-curl-turn"
-import { ScanRailProgress } from "../effects/scan-rail-progress"
 import { StickyStackCards } from "../effects/sticky-stack-cards"
 
 export function StickyStackCardsDemo({
@@ -67,38 +65,6 @@ export function OrbitalActionRingDemo({
   return (
     <div className="w-full px-6 py-10">
       <OrbitalActionRing radius={radius} pace={pace} count={count} />
-    </div>
-  )
-}
-
-export function ScanRailProgressDemo({
-  pace = 1,
-  intensity = 0.7,
-  mode = "auto",
-}: {
-  pace?: number
-  intensity?: number
-  mode?: "auto" | "hold"
-} = {}) {
-  return (
-    <div className="w-full max-w-md px-6 py-10">
-      <ScanRailProgress pace={pace} intensity={intensity} mode={mode} />
-    </div>
-  )
-}
-
-export function PageCurlTurnDemo({
-  threshold = 0.42,
-  pace = 1,
-  curl = 36,
-}: {
-  threshold?: number
-  pace?: number
-  curl?: number
-} = {}) {
-  return (
-    <div className="w-full max-w-md px-6 py-10">
-      <PageCurlTurn threshold={threshold} pace={pace} curl={curl} />
     </div>
   )
 }

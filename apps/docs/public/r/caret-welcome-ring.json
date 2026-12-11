@@ -3,7 +3,7 @@
   "name": "caret-welcome-ring",
   "type": "registry:ui",
   "title": "Caret Welcome Ring",
-  "description": "原创。文本字段获得焦点时，插入符做一次短促欢迎，檐口同时亮起四角环或一条下划线，然后停住。字段始终可编辑，系统插入符不会被换掉。装饰层不接收指针。这不是 border-focus-strip 的边条扫过，也不是 echo-focus-twin、true-focus、spotlight-focus-blur 或 buzz-rim-flash。没有整页闪，也没有声音。减弱动效时环停在静帧，不再向外扩张。离开视口时卸掉环和欢迎插入符，已输入的文字保留。",
+  "description": "原创。文本字段获得焦点时，插入符做一次短促欢迎，檐口同时亮起四角环或一条下划线，然后停住。字段始终可编辑，系统插入符不会被换掉。装饰层不接收指针。这不是 echo-focus-twin、true-focus、spotlight-focus-blur 或 buzz-rim-flash。没有整页闪，也没有声音。减弱动效时环停在静帧，不再向外扩张。离开视口时卸掉环和欢迎插入符，已输入的文字保留。",
   "dependencies": [
     "motion"
   ],

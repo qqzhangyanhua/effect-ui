@@ -1,5 +1,4 @@
 import type { ComponentMeta, PropDoc } from "./catalog"
-import { batch66LoadersComponents } from "./catalog-batch66"
 const ui11: PropDoc[] = [
   {
     name: "className",
@@ -7,47 +6,8 @@ const ui11: PropDoc[] = [
     description: "额外 Tailwind 类名，与主题变量兼容。",
   },
 ]
-const ui37: PropDoc[] = [{ name: "className", type: "string", description: "额外 Tailwind 类名，与主题变量兼容。" }]
 
 export const effectLoadersComponents: ComponentMeta[] = [
-  {
-      name: "spinner",
-      batch: 1,
-      title: "Spinner",
-      description: "旋转加载指示。",
-      layer: "effect",
-      effectCategory: "loaders",
-      source: "original",
-      type: "registry:ui",
-      file: "effects/spinner.tsx",
-      target: "components/ui/spinner.tsx",
-      props: [
-        {
-          name: "size",
-          type: "number",
-          defaultValue: "28",
-          description: "直径（像素）。",
-          control: { kind: "range", value: 28, min: 12, max: 64, step: 2 },
-        },
-        {
-          name: "duration",
-          type: "number",
-          description: "转一圈的毫秒数。1000 与不传相同，仍是 animate-spin。",
-          control: { kind: "range", value: 1000, min: 400, max: 2000, step: 50 },
-        },
-        {
-          name: "color",
-          type: "string",
-          description: "顶部描边颜色。不传则跟随主题。",
-          control: { kind: "color" },
-        },
-      ],
-      presets: [
-        { name: "spinner-small", label: "小", values: { size: 16, duration: 1600 } },
-        { name: "spinner-default", label: "默认", values: { size: 28, duration: 1000 } },
-        { name: "spinner-large", label: "大", values: { size: 48, duration: 600 } },
-      ],
-    },
   {
       name: "intro-preloader",
       batch: 11,
@@ -100,57 +60,6 @@ export const effectLoadersComponents: ComponentMeta[] = [
       ],
     },
   {
-      name: "particle-hourglass",
-      batch: 18,
-      title: "Particle Hourglass",
-      description: "灵感来自 Codrops Sands of Time，原创实现。沙粒从上室流到下室并堆积，可用作加载或倒计时。",
-      layer: "effect",
-      effectCategory: "loaders",
-      source: "original",
-      type: "registry:ui",
-      file: "effects/particle-hourglass.tsx",
-      target: "components/ui/particle-hourglass.tsx",
-      props: [
-        { name: "progress", type: "number", defaultValue: "0.35", description: "0 表示沙都在上室，1 表示都落到下室。" },
-        {
-          name: "count",
-          type: "number",
-          description: "沙粒数量。80 与不传相同。",
-          control: { kind: "range", value: 80, min: 16, max: 160, step: 1 },
-        },
-        {
-          name: "colors",
-          type: "string[]",
-          description: "边框和沙粒颜色。不传时仍是这两色。",
-          control: { kind: "colors", value: ["#e7d7b1", "#f6d48a"] },
-        },
-        {
-          name: "speed",
-          type: "number",
-          description: "落沙跟随倍率。1 与不传相同，每帧仍跟上 0.08。",
-          control: { kind: "range", value: 1, min: 0.25, max: 2.5, step: 0.1 },
-        },
-        {
-          name: "size",
-          type: "number",
-          description: "宽度（像素）。224 与不传相同，仍是 w-56。",
-          control: { kind: "range", value: 224, min: 120, max: 360, step: 4 },
-        },
-        {
-          name: "gap",
-          type: "number",
-          description: "沙粒列距（像素）。8 与不传相同，行距仍是 7。",
-          control: { kind: "range", value: 8, min: 0, max: 20, step: 1 },
-        },
-        ...ui11,
-      ],
-      presets: [
-        { name: "particle-hourglass-sparse", label: "疏", values: { count: 32, speed: 0.6, size: 180, gap: 12 } },
-        { name: "particle-hourglass-default", label: "默认", values: { count: 80, speed: 1, size: 224, gap: 8 } },
-        { name: "particle-hourglass-dense", label: "密", values: { count: 140, speed: 1.8, size: 280, gap: 4 } },
-      ],
-    },
-  {
       name: "tiled-swirl-loader",
       batch: 20,
       title: "Tiled Swirl Loader",
@@ -186,39 +95,5 @@ export const effectLoadersComponents: ComponentMeta[] = [
         ...ui11,
       ],
     },
-  {
-      name: "upload-orbit",
-      batch: 50,
-      title: "Upload Orbit",
-      description:
-        "原创实现。上传时文件沿圆环公转，完成后收成一行。回车、空格或指针可以开始并完成。减弱动效时文件直接待在完成的一行，不再绕圈。没有新增依赖，也不使用 matter-js。",
-      layer: "effect",
-      effectCategory: "loaders",
-      source: "original",
-      type: "registry:ui",
-      file: "effects/upload-orbit.tsx",
-      target: "components/ui/upload-orbit.tsx",
-      props: [
-        { name: "files", type: "{ id: string; name: string }[]", description: "要上传的文件。省略时用内置三份。" },
-        { name: "onComplete", type: "() => void", description: "文件排成一行后调用。减弱动效时在确认完成时立刻调用。" },
-        { name: "color", type: "string", defaultValue: "var(--primary)", description: "文件描边。不传则跟随主题。", control: { kind: "color" } },
-        {
-          name: "size",
-          type: "number",
-          defaultValue: "320",
-          description: "舞台宽度，像素。",
-          control: { kind: "range", value: 320, min: 220, max: 480, step: 4 },
-        },
-        {
-          name: "duration",
-          type: "number",
-          defaultValue: "1600",
-          description: "绕一圈和归位各用的毫秒数。",
-          control: { kind: "range", value: 1600, min: 640, max: 3200, step: 40 },
-        },
-        ...ui37,
-      ],
-    },
-  ...batch66LoadersComponents,
 ]
 

@@ -39,7 +39,7 @@ export const batch83ShowcaseComponents: ComponentMeta[] = [
     batch: 83,
     title: "Tether Yank Return",
     description:
-      "原创。锚点连着一条可见弹性牵绳和拖柄。拖离时牵绳拉长，阻力随距离增加，松手后至多过冲一次再贴回锚点。方向键步进拉离，Home 或 Esc 回锚，Enter 拉满再回弹。这不是 rubber-band-drag 的列表回弹，也不是 spring-drawer 或 swipe-action-row。说明文案留在牵绳外面。减弱动效时直接贴回锚点。离开视口后回弹停在锚点。",
+      "原创。锚点连着一条可见弹性牵绳和拖柄。拖离时牵绳拉长，阻力随距离增加，松手后至多过冲一次再贴回锚点。方向键步进拉离，Home 或 Esc 回锚，Enter 拉满再回弹。这不是 rubber-band-drag 的列表回弹，也不是 spring-drawer。说明文案留在牵绳外面。减弱动效时直接贴回锚点。离开视口后回弹停在锚点。",
     layer: "effect",
     effectCategory: "showcase",
     source: "original",
@@ -91,7 +91,7 @@ export const batch83ShowcaseComponents: ComponentMeta[] = [
     batch: 83,
     title: "Shard Veil Clear",
     description:
-      "原创。短文案卡上覆一层磨砂遮罩。触发后遮罩散成少量碎片，沿边缘快速离框，终态摘掉遮罩和碎片，句子完全可读。Enter 或 Space 揭开，R、Esc 或 Reset 回到遮罩。这不是 fireworks-show，也不是 frost-dot-reveal、petal-dissolve-text 或 perforate-ticket-tear。碎片不超过 12 片，且不盖住正文。减弱动效时直接揭开，没有碎片飞行。离开视口时跳到揭开静帧。",
+      "原创。短文案卡上覆一层磨砂遮罩。触发后遮罩散成少量碎片，沿边缘快速离框，终态摘掉遮罩和碎片，句子完全可读。Enter 或 Space 揭开，R、Esc 或 Reset 回到遮罩。这不是 fireworks-show，也不是 frost-dot-reveal 或 petal-dissolve-text。碎片不超过 12 片，且不盖住正文。减弱动效时直接揭开，没有碎片飞行。离开视口时跳到揭开静帧。",
     layer: "effect",
     effectCategory: "showcase",
     source: "original",

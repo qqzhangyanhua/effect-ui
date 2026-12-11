@@ -33,7 +33,7 @@ export const batch89ShowcaseComponents: ComponentMeta[] = [
     batch: 89,
     title: "Grip Lift Rise",
     description:
-      "原创。按住行首拖柄时，该行短促抬起：阴影托板或一次微缩放，确认已经抓起。抬起层不接收指针。键盘可 Tab 到拖柄，Space 或 Enter 抓起，方向键或 Move 调序，Release 落位，Esc 或 Cancel 回到抓起前的顺序。只有拖柄接管手势，页面仍可滚动。这不是 hover-lift-glow 的悬停抬起，也不是 paint-lift-rail、press-snap-beacon 或 sortable-list 的整表重排。没有声音。减弱动效时直接停在抬起静帧。离开视口时打断抬起动画，并停在当前静帧。",
+      "原创。按住行首拖柄时，该行短促抬起：阴影托板或一次微缩放，确认已经抓起。抬起层不接收指针。键盘可 Tab 到拖柄，Space 或 Enter 抓起，方向键或 Move 调序，Release 落位，Esc 或 Cancel 回到抓起前的顺序。只有拖柄接管手势，页面仍可滚动。这不是 hover-lift-glow 的悬停抬起，也不是 press-snap-beacon 或 sortable-list 的整表重排。没有声音。减弱动效时直接停在抬起静帧。离开视口时打断抬起动画，并停在当前静帧。",
     layer: "effect",
     effectCategory: "showcase",
     source: "original",

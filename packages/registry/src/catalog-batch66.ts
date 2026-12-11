@@ -1,6 +1,6 @@
 import type { ComponentMeta, PropDoc } from "./catalog"
 
-/** 第 60 批调研，catalog batch 66。六个原创交互，灵感来自 Mobbin，没有移植头。 */
+/** 第 60 批调研，catalog batch 66。四个原创交互，灵感来自 Mobbin，没有移植头。 */
 const className: PropDoc = {
   name: "className",
   type: "string",
@@ -61,32 +61,6 @@ export const batch66CardsComponents: ComponentMeta[] = [
       className,
     ],
   },
-  {
-    name: "page-curl-turn",
-    batch: 66,
-    title: "Page Curl Turn",
-    description:
-      "原创。卡片右下角可以拖出卷曲，超过 threshold 就翻到下一页。Turn page 按钮、Enter 和右方向键也会翻，左方向键翻回去。这不是撕开贴纸，也不是绕 Y 轴的三维翻转，更不是横缝裂开。减弱动效时没有卷曲，按钮会立刻换页。",
-    layer: "effect",
-    effectCategory: "cards",
-    source: "original",
-    type: "registry:ui",
-    file: "effects/page-curl-turn.tsx",
-    target: "components/ui/page-curl-turn.tsx",
-    presets: [
-      { name: "loose", label: "松", values: { threshold: 0.6, pace: 0.7, curl: 20 } },
-      { name: "default", label: "默认", values: { threshold: 0.42, pace: 1, curl: 36 } },
-      { name: "crisp", label: "干脆", values: { threshold: 0.28, pace: 1.6, curl: 60 } },
-    ],
-    props: [
-      { name: "threshold", type: "number", defaultValue: "0.42", description: "松手后翻页所需的卷曲进度。", control: { kind: "range", value: 0.42, min: 0.2, max: 0.8, step: 0.02, group: "交互" } },
-      { name: "pace", type: "number", defaultValue: "1", description: "卷曲回弹和翻页的速度倍数。", control: { kind: "range", value: 1, min: 0.4, max: 2, step: 0.1, group: "动画" } },
-      { name: "curl", type: "number", defaultValue: "36", description: "卷角的半径，单位像素。", control: { kind: "range", value: 36, min: 8, max: 72, step: 2, group: "外观" } },
-      { name: "pages", type: "readonly CurlPage[]", description: "页面。每项含 id、title、body。省略时用三页内置文案。" },
-      { name: "onTurn", type: "(pageIndex: number) => void", description: "翻到另一页时调用，参数是新的页码，从 0 开始。" },
-      className,
-    ],
-  },
 ]
 
 export const batch66ShowcaseComponents: ComponentMeta[] = [
@@ -142,34 +116,6 @@ export const batch66MicroComponents: ComponentMeta[] = [
       { name: "count", type: "number", defaultValue: "3", description: "轨道上的动作数，3 到 5。", control: { kind: "range", value: 3, min: 3, max: 5, step: 1 } },
       { name: "actions", type: "readonly OrbitalAction[]", description: "动作。每项含 id 和 label。省略时用确认、删除、刷新、替换和固定，再按 count 截取。" },
       { name: "onAction", type: "(id: string) => void", description: "确认一个动作时调用。同一次打开里只调用一次。" },
-      className,
-    ],
-  },
-]
-
-export const batch66LoadersComponents: ComponentMeta[] = [
-  {
-    name: "scan-rail-progress",
-    batch: 66,
-    title: "Scan Rail Progress",
-    description:
-      "原创。圆角遮罩里有一条横轨上下来回扫。auto 按 pace 把进度走到 1，hold 要按住空格或按住画面才会涨，松手就停。到 1 时 onComplete 只调用一次，然后可以 Reset。这不是转圈，也不是开屏或聚光清字。减弱动效关掉扫描，用 Complete 一次完成。离开视口后动画帧暂停。",
-    layer: "effect",
-    effectCategory: "loaders",
-    source: "original",
-    type: "registry:ui",
-    file: "effects/scan-rail-progress.tsx",
-    target: "components/ui/scan-rail-progress.tsx",
-    presets: [
-      { name: "slow", label: "慢", values: { pace: 0.6, intensity: 0.4, mode: "auto" } },
-      { name: "default", label: "默认", values: { pace: 1, intensity: 0.7, mode: "auto" } },
-      { name: "hold", label: "按住", values: { pace: 1.4, intensity: 0.9, mode: "hold" } },
-    ],
-    props: [
-      { name: "pace", type: "number", defaultValue: "1", description: "进度和扫描轨的速度倍数。", control: { kind: "range", value: 1, min: 0.4, max: 2, step: 0.1, group: "动画" } },
-      { name: "intensity", type: "number", defaultValue: "0.7", description: "遮罩变暗和扫描轨的亮度。", control: { kind: "range", value: 0.7, min: 0, max: 1, step: 0.05 } },
-      { name: "mode", type: '"auto" | "hold"', defaultValue: '"auto"', description: "auto 自己走到完成，hold 要按住才涨。", control: { kind: "select", value: "auto", options: ["auto", "hold"], group: "交互" } },
-      { name: "onComplete", type: "() => void", description: "进度到 1 时调用一次。Reset 之后可以再完成一次。" },
       className,
     ],
   },

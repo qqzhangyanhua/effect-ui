@@ -3,7 +3,6 @@
 import { act, cleanup, fireEvent, render, screen } from "@testing-library/react"
 import "@testing-library/jest-dom/vitest"
 import { afterEach, beforeEach, expect, test, vi } from "vitest"
-import { CodeTokenShift } from "./code-token-shift"
 import { EasingTrackCompare } from "./easing-track-compare"
 import { MoireScreenPrint } from "./moire-screen-print"
 
@@ -21,28 +20,9 @@ afterEach(() => {
   vi.unstubAllGlobals()
 })
 
-test("重复调用片段按 ID 保持同一个词元节点，切换时更新完整代码", () => {
-  const { container } = render(<CodeTokenShift />)
-  const token = () => container.querySelector('[data-code-token="map"]')
-  const original = token()
-  expect(original).toHaveStyle({ transform: "translate(13ch, 1.7em)" })
-  fireEvent.click(screen.getByRole("button", { name: "拆成多行" }))
-  expect(token()).toBe(original)
-  expect(token()).toHaveStyle({ transform: "translate(2ch, 3.4em)" })
-  expect(container.querySelector("pre")?.textContent).toBe("const tags = items\n  .filter(ok)\n  .map(toTag)")
-  fireEvent.click(screen.getByRole("button", { name: "加入排序" }))
-  const sort = container.querySelector('[data-code-token="sort"]')
-  expect(sort).toHaveStyle({ opacity: "1" })
-  fireEvent.click(screen.getByRole("button", { name: "连续调用" }))
-  expect(token()).toBe(original)
-  expect(sort).toHaveStyle({ opacity: "0" })
-})
-
-test("减弱动效时词元直接到位，缓动轨道仍可比较同一时刻", () => {
+test("减弱动效时缓动轨道仍可比较同一时刻", () => {
   reduced = true
-  const { container } = render(<><CodeTokenShift /><EasingTrackCompare /></>)
-  fireEvent.click(screen.getByRole("button", { name: "拆成多行" }))
-  expect(container.querySelector('[data-code-token="map"]')).toHaveStyle({ transitionDuration: "0ms" })
+  const { container } = render(<EasingTrackCompare />)
   expect(screen.queryByRole("button", { name: "播放" })).toBeNull()
   fireEvent.change(screen.getByRole("slider", { name: "时间进度" }), { target: { value: "50" } })
   expect(screen.getByRole("slider", { name: "时间进度" })).toHaveValue("50")

@@ -34,7 +34,7 @@
 
 适合调色板和主题色文档。选定同一对端点色，拖动一个比例滑杆，让 sRGB、线性 sRGB 和 Oklab 三条色带同时显示各自的取样色。先用黑白端点观察中点的明度差，再用自编彩色端点观察中段色相。Gradient.style 可切换插值色彩空间观察差异，CSS Color 规范定义了指定空间和比例的混色。[Gradient.style 交互编辑器](https://gradient.style/) · [W3C `color-mix()`](https://www.w3.org/TR/css-color-5/#color-mix) · [W3C 插值色彩空间](https://www.w3.org/TR/css-color-4/#interpolation-space)
 
-`color-step-rail` 选择预先生成的离散色阶，`pane-blend-compare` 拖动遮罩边界来比较两层内容。这里改变的是同一比例下真正计算出来的颜色。首版使用两组固定端点、原生滑杆和 CSS 混色，配上空间名和比例。减弱动效时直接更新色样，仍可逐点比较。[离散色阶](../../packages/registry/src/effects/color-step-rail.tsx) · [双层遮罩对照](../../packages/registry/src/effects/pane-blend-compare.tsx)
+`pane-blend-compare` 拖动遮罩边界来比较两层内容。这里改变的是同一比例下真正计算出来的颜色。首版使用两组固定端点、原生滑杆和 CSS 混色，配上空间名和比例。减弱动效时直接更新色样，仍可逐点比较。[双层遮罩对照](../../packages/registry/src/effects/pane-blend-compare.tsx)
 
 ## 5. 可编辑切向箭头
 

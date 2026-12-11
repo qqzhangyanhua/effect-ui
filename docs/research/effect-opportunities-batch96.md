@@ -2,7 +2,7 @@
 
 **建议先做包装刀模折叠、光源遮挡剧场和水位等高线。** 三个演示分别让用户看见平面如何围成立体、障碍物如何改变光照边界，以及水位如何把一片陆地分成两个岛。首版可以用 HTML/CSS 和 SVG 完成。
 
-以 `685d4b1` 为查重基线，加载 catalog 得到 312 个注册条目，其中 274 个是特效。Batch 94 的装配展开、逐词字幕、排名换位、狭缝扫描和布面拖拽均已入库。Batch 95 已入库代码词元换位、缓动对比和莫尔纹。本轮按可见交互差异、适用场景和首版成本排序，成本尚未通过原型验证。[组件目录](../../packages/registry/src/catalog.ts) · [Batch 94](../../packages/registry/src/catalog-batch94.ts) · [Batch 95](../../packages/registry/src/catalog-batch95.ts)
+以 `685d4b1` 为查重基线，加载 catalog 得到 312 个注册条目，其中 274 个是特效。Batch 94 的装配展开、逐词字幕、排名换位、狭缝扫描和布面拖拽均已入库。Batch 95 已入库缓动对比和莫尔纹。本轮按可见交互差异、适用场景和首版成本排序，成本尚未通过原型验证。[组件目录](../../packages/registry/src/catalog.ts) · [Batch 94](../../packages/registry/src/catalog-batch94.ts) · [Batch 95](../../packages/registry/src/catalog-batch95.ts)
 
 | 优先级 | 候选 | 首版成本 |
 | --- | --- | --- |
@@ -16,7 +16,7 @@
 
 适合包装设计作品集、印刷工艺介绍和立体几何教学。拖动滑杆把自绘彩盒的六个面依次立起，观察一条跨面的印刷色带如何对齐。GeoGebra 的交互例子展示了滑杆驱动立方体展开图折叠，Pacdora 的产品页面展示了同一刀模上的平面设计和 3D 包装预览。[GeoGebra 立方体展开图](https://www.geogebra.org/m/sac5cytc) · [Pacdora 包装结构预览](https://www.pacdora.com/tools/ai-structural-packaging-design)
 
-`knob-exploded-view` 沿轴平移零件，`page-curl-turn` 弯曲单页。包装折叠的关键是每个平面绕自己的折痕转动，相邻边全程相连。首版用固定盒型、CSS 3D 和原生滑杆，保留展开和合拢两个快捷位置。验收看半折处是否出现断缝、背面是否穿过正面，以及缩小画幅后能否读出折叠顺序。[旋钮装配展开](../../packages/registry/src/effects/knob-exploded-view.tsx) · [卷页](../../packages/registry/src/effects/page-curl-turn.tsx)
+`knob-exploded-view` 沿轴平移零件。包装折叠的关键是每个平面绕自己的折痕转动，相邻边全程相连。首版用固定盒型、CSS 3D 和原生滑杆，保留展开和合拢两个快捷位置。验收看半折处是否出现断缝、背面是否穿过正面，以及缩小画幅后能否读出折叠顺序。[旋钮装配展开](../../packages/registry/src/effects/knob-exploded-view.tsx)
 
 ## 2. 光源遮挡剧场
 
@@ -28,7 +28,7 @@
 
 适合地形图入门、户外内容和标量场演示。用两座虚构山峰和中间的鞍部绘制俯视地形。调高水位淹过鞍部时，同一片陆地分成两个岛。Bondringo 的地图工具可用水位滑杆观察岸线，Observable 的例子展示了如何根据二维网格的阈值生成轮廓。[交互水位示例](https://bondringo.com/navigation/tools/) · [Observable 等值轮廓示例](https://d3js.org/d3-contour/contour)
 
-`ridge-profile-scrub` 沿一条路线读取侧视海拔，此处改变的是整张地图的阈值与陆地边界。首版预生成几档关键水位的 SVG，拖动滑杆时同步更新水位数值和轮廓。验收看鞍部前后两档是否清楚呈现连通状态变化。[山脊海拔剖面](../../packages/registry/src/effects/ridge-profile-scrub.tsx)
+首版预生成几档关键水位的 SVG，拖动滑杆时同步更新水位数值和轮廓。验收看鞍部前后两档是否清楚呈现连通状态变化。
 
 ## 4. 水底焦散
 

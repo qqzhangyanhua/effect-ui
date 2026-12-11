@@ -3,7 +3,7 @@
   "name": "strength-segment-fill",
   "type": "registry:ui",
   "title": "Strength Segment Fill",
-  "description": "原创。Passphrase 样本文字变长或变复杂时，分段条按分数填色，下面的清单从图叉变成对勾。Weak、Medium、Strong 是预设，也可以直接打字。这是派生出来的强度反馈，不是 color-step-rail 的色阶选择，也不是金额字号。减弱动效瞬时填段和打勾。没有循环帧。",
+  "description": "原创。Passphrase 样本文字变长或变复杂时，分段条按分数填色，下面的清单从图叉变成对勾。Weak、Medium、Strong 是预设，也可以直接打字。这是派生出来的强度反馈，不是色阶选择，也不是金额字号。减弱动效瞬时填段和打勾。没有循环帧。",
   "dependencies": [],
   "registryDependencies": [
     "cn",

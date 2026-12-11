@@ -71,7 +71,7 @@ export const batch76ShowcaseComponents: ComponentMeta[] = [
     batch: 76,
     title: "Stage Lane Flow",
     description:
-      "原创。Awake、REM、Light、Deep 四条色道排成合成阶段图，拖竖线读出当前阶段和占比。图例可以滤掉其它道。方向键微调时刻。这是可 scrub 的阶段色道，不是 wind-streak-scrub 的风纹，也不是 ridge-profile-scrub 的海拔。减弱动效瞬时切竖线，不再微流。离开视口后微流停止。",
+      "原创。Awake、REM、Light、Deep 四条色道排成合成阶段图，拖竖线读出当前阶段和占比。图例可以滤掉其它道。方向键微调时刻。这是可 scrub 的阶段色道，不是 wind-streak-scrub 的风纹。减弱动效瞬时切竖线，不再微流。离开视口后微流停止。",
     layer: "effect",
     effectCategory: "showcase",
     source: "original",
@@ -155,7 +155,7 @@ export const batch76ShowcaseComponents: ComponentMeta[] = [
     batch: 76,
     title: "Tide Curve Scrub",
     description:
-      "原创。合成潮位面积曲线，拖竖线或按 Play 读出米数和涨落。峰谷点可以吸附。方向键微调，空格启停。站名只用 Station A。这是可 scrub 的潮位周期，不是 ridge-profile-scrub 的海拔剖面，也不是 sea-waves-background 的装饰海浪。减弱动效瞬时切读数，不再自动播放。离开视口后播放停止。",
+      "原创。合成潮位面积曲线，拖竖线或按 Play 读出米数和涨落。峰谷点可以吸附。方向键微调，空格启停。站名只用 Station A。这是可 scrub 的潮位周期，不是 sea-waves-background 的装饰海浪。减弱动效瞬时切读数，不再自动播放。离开视口后播放停止。",
     layer: "effect",
     effectCategory: "showcase",
     source: "original",

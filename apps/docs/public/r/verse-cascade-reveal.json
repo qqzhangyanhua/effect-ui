@@ -3,7 +3,7 @@
   "name": "verse-cascade-reveal",
   "type": "registry:ui",
   "title": "Verse Cascade Reveal",
-  "description": "原创。多段短 verse 越过各自的滚动阈值后逐段显现，带一点上升，显现后保持可读静置。开始时只有首段全显。方向键和 Page 键步进，Enter 让全部瞬时显现，R 或 Reset 收回。这不是 scroll-split-reveal 的左右劈开，也不是 reveal、frost-dot-reveal、scroll-timeline-reveal 或 particle-dial-reveal。减弱动效时按当前进度瞬时切态，没有 cascade 插值。离开视口时已过阈值的段落保持全显。",
+  "description": "原创。多段短 verse 越过各自的滚动阈值后逐段显现，带一点上升，显现后保持可读静置。开始时只有首段全显。方向键和 Page 键步进，Enter 让全部瞬时显现，R 或 Reset 收回。这不是 scroll-split-reveal 的左右劈开，也不是 reveal、frost-dot-reveal 或 scroll-timeline-reveal。减弱动效时按当前进度瞬时切态，没有 cascade 插值。离开视口时已过阈值的段落保持全显。",
   "dependencies": [
     "motion"
   ],

@@ -1,5 +1,4 @@
 import type { ComponentMeta, PropDoc } from "./catalog"
-import { batch64MicroComponents } from "./catalog-batch64"
 import { batch65MicroComponents } from "./catalog-batch65"
 import { batch66MicroComponents } from "./catalog-batch66"
 import { batch67MicroComponents } from "./catalog-batch67"
@@ -152,51 +151,6 @@ export const effectMicroComponents: ComponentMeta[] = [
       ],
     },
   {
-      name: "warm-tooltip",
-      batch: 12,
-      title: "Warm Tooltip",
-      description: "包住 tooltip，从触发器淡入，并可带一圈柔光。灵感来自 React Bits，原创实现，未打开源码。",
-      layer: "effect",
-      effectCategory: "micro",
-      source: "original",
-      type: "registry:ui",
-      file: "ui/warm-tooltip.tsx",
-      target: "components/ui/warm-tooltip.tsx",
-      props: [
-        { name: "content", type: "ReactNode", description: "提示内容。" },
-        { name: "children", type: "ReactElement", description: "触发器。会作为 TooltipTrigger 的子元素。" },
-        {
-          name: "delay",
-          type: "number",
-          defaultValue: "200",
-          description: "出现延迟（毫秒）。减弱动效时为 0。",
-          control: { kind: "range", value: 200, min: 0, max: 800, step: 50 },
-        },
-        {
-          name: "side",
-          type: '"top" | "right" | "bottom" | "left"',
-          defaultValue: '"top"',
-          description: "相对触发器的位置。",
-          control: { kind: "select", value: "top", options: ["top", "right", "bottom", "left"] },
-        },
-        {
-          name: "glow",
-          type: "boolean",
-          defaultValue: "false",
-          description: "是否带柔光。减弱动效时关闭。",
-          control: { kind: "boolean", value: true },
-        },
-        { name: "intensity", type: "number", description: "柔光强度。1 与不传相同。没有柔光时不起作用。", control: { kind: "range", value: 1, min: 0, max: 1, step: 0.05 } },
-        className,
-        { name: "ref", type: "React.Ref<HTMLDivElement>", description: "提示内容节点的 ref。" },
-      ],
-      presets: [
-        { name: "warm-tooltip-plain", label: "无光", values: { glow: false, delay: 200, intensity: 1 } },
-        { name: "warm-tooltip-default", label: "默认", values: { glow: true, delay: 200, intensity: 1, side: "top" } },
-        { name: "warm-tooltip-dim", label: "弱光", values: { glow: true, intensity: 0.45 } },
-      ],
-    },
-  {
       name: "rubber-band-drag",
       batch: 20,
       title: "Rubber Band Drag",
@@ -246,7 +200,6 @@ export const effectMicroComponents: ComponentMeta[] = [
         ...ui36,
       ],
     },
-  ...batch64MicroComponents,
   ...batch65MicroComponents,
   ...batch66MicroComponents,
   ...batch67MicroComponents,

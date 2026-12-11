@@ -5,7 +5,6 @@ import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/re
 import "@testing-library/jest-dom/vitest"
 
 import { getComponent } from "../catalog"
-import { DragRateTiles } from "./drag-rate-tiles"
 import { RadialHotspotLabels } from "./radial-hotspot-labels"
 import { ScrollSplitReveal } from "./scroll-split-reveal"
 import { SliceShiftText } from "./slice-shift-text"
@@ -83,7 +82,7 @@ afterEach(() => {
   vi.unstubAllGlobals()
 })
 
-test("六个控件的起始值等于组件默认", () => {
+test("五个控件的起始值等于组件默认", () => {
   expect(start("space-jump-hero", "pace")).toBe(1)
   expect(start("space-jump-hero", "height")).toBe(104)
   expect(start("space-jump-hero", "gravity")).toBe(1)
@@ -99,9 +98,6 @@ test("六个控件的起始值等于组件默认", () => {
   expect(start("spotlight-focus-blur", "blur")).toBe(8)
   expect(start("spotlight-focus-blur", "glow")).toBe(0.65)
   expect(start("spotlight-focus-blur", "pace")).toBe(1)
-  expect(start("drag-rate-tiles", "threshold")).toBe(0.34)
-  expect(start("drag-rate-tiles", "snap")).toBe(0.8)
-  expect(start("drag-rate-tiles", "pace")).toBe(1)
 })
 
 test("空格和按钮都能让角色跳起", async () => {
@@ -239,40 +235,4 @@ test("聚光句始终读得到，减弱动效去掉模糊", () => {
   expect(still).toHaveAttribute("data-blur", "12")
   const clear = reduced.getAllByText("聚光停住的地方，这句话才清楚。").find((node) => node.getAttribute("aria-hidden") !== "true")
   expect(clear).toBeVisible()
-})
-
-test("方向键和拖动都能给卡片评分", async () => {
-  installMedia(false)
-  const onRate = vi.fn()
-  render(<DragRateTiles onRate={onRate} />)
-  const root = document.querySelector("[data-slot='drag-rate-tiles']")
-  expect(root).toHaveAttribute("data-threshold", "0.34")
-  expect(root).toHaveAttribute("data-snap", "0.8")
-  expect(root).toHaveAttribute("data-pace", "1")
-  expect(screen.getByText("不爱")).toBeVisible()
-  expect(screen.getByText("爱")).toBeVisible()
-  const cedar = screen.getByRole("slider", { name: /雪松/ })
-  fireEvent.keyDown(cedar, { key: "ArrowRight" })
-  expect(onRate).toHaveBeenCalledWith("cedar", "love")
-  await waitFor(() => expect(screen.queryByRole("slider", { name: /雪松/ })).not.toBeInTheDocument())
-  const citrus = screen.getByRole("slider", { name: /柑橘/ })
-  fireEvent.pointerDown(citrus, { button: 0, pointerId: 1, clientX: 0 })
-  fireEvent.pointerMove(citrus, { pointerId: 1, clientX: -80 })
-  fireEvent.pointerUp(citrus, { pointerId: 1, clientX: -80 })
-  expect(onRate).toHaveBeenCalledWith("citrus", "skip")
-  await waitFor(() => expect(screen.queryByRole("slider", { name: /柑橘/ })).not.toBeInTheDocument())
-})
-
-test("减弱动效时左右键立刻记分", () => {
-  installMedia(true)
-  const onRate = vi.fn()
-  render(<DragRateTiles onRate={onRate} threshold={0.5} snap={0} pace={1.4} />)
-  const root = document.querySelector("[data-slot='drag-rate-tiles']")
-  expect(root).toHaveAttribute("data-motion", "off")
-  expect(root).toHaveAttribute("data-threshold", "0.5")
-  expect(root).toHaveAttribute("data-snap", "0")
-  fireEvent.keyDown(screen.getByRole("slider", { name: /墨/ }), { key: "ArrowLeft" })
-  expect(onRate).toHaveBeenCalledWith("ink", "skip")
-  expect(screen.queryByRole("slider", { name: /墨/ })).not.toBeInTheDocument()
-  expect(root).toHaveAttribute("data-remaining", "3")
 })

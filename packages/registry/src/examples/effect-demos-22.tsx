@@ -6,7 +6,6 @@ import { LenticularCard } from "../effects/lenticular-card"
 import { RepetitionImageHover } from "../effects/repetition-image-hover"
 import { RubberBandDrag } from "../effects/rubber-band-drag"
 import { TiledSwirlLoader } from "../effects/tiled-swirl-loader"
-import { HelpCenterIndex } from "../sections/help-center-index"
 import { IntegrationsDirectory } from "../sections/integrations-directory"
 import { KeyholeScrollReveal } from "../sections/keyhole-scroll-reveal"
 import { StatusPage } from "../templates/status-page"
@@ -49,8 +48,4 @@ export function StatusPageDemo() {
 
 export function IntegrationsDirectoryDemo() {
   return <IntegrationsDirectory />
-}
-
-export function HelpCenterIndexDemo() {
-  return <HelpCenterIndex />
 }

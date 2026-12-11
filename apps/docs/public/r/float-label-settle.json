@@ -3,7 +3,7 @@
   "name": "float-label-settle",
   "type": "registry:ui",
   "title": "Float Label Settle",
-  "description": "原创。标签从字段内的占位位置上浮，或从左侧滑入，然后落在檐口上方或字段旁侧。有焦点或有文字时保持浮起，清空并失焦后回到占位。标签是真正的 label，不挡住输入。这不是 placeholder-vanish-input 的占位消失，也不是 scratch-line-field 或 border-focus-strip。标签不会飞出组件。减弱动效时瞬时切到浮起或回落。离开视口时停住当前落点。",
+  "description": "原创。标签从字段内的占位位置上浮，或从左侧滑入，然后落在檐口上方或字段旁侧。有焦点或有文字时保持浮起，清空并失焦后回到占位。标签是真正的 label，不挡住输入。这不是 placeholder-vanish-input 的占位消失，也不是 scratch-line-field。标签不会飞出组件。减弱动效时瞬时切到浮起或回落。离开视口时停住当前落点。",
   "dependencies": [
     "motion"
   ],

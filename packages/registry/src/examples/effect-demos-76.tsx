@@ -4,7 +4,6 @@ import { BreathExpandRing, type BreathPhases } from "../effects/breath-expand-ri
 import { EyedropLoupePick } from "../effects/eyedrop-loupe-pick"
 import { HorizonSunScrub } from "../effects/horizon-sun-scrub"
 import { MasonryDensityLive } from "../effects/masonry-density-live"
-import { PerforateTicketTear } from "../effects/perforate-ticket-tear"
 import { PresenceNameCursors } from "../effects/presence-name-cursors"
 
 export function HorizonSunScrubDemo({
@@ -75,24 +74,6 @@ export function EyedropLoupePickDemo({
   return (
     <div className="w-full max-w-md px-6 py-10">
       <EyedropLoupePick pace={pace} intensity={intensity} grid={grid} snap={snap} />
-    </div>
-  )
-}
-
-export function PerforateTicketTearDemo({
-  pace = 1,
-  intensity = 0.65,
-  threshold = 0.45,
-  axis = "vertical",
-}: {
-  pace?: number
-  intensity?: number
-  threshold?: number
-  axis?: "vertical" | "horizontal"
-} = {}) {
-  return (
-    <div className="w-full max-w-sm px-6 py-10">
-      <PerforateTicketTear pace={pace} intensity={intensity} threshold={threshold} axis={axis} />
     </div>
   )
 }

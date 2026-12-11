@@ -1,7 +1,6 @@
 "use client"
 
 import { ArcFilmCarousel } from "../effects/arc-film-carousel"
-import { BorderFocusStrip } from "../effects/border-focus-strip"
 import { DepthBlurLine } from "../effects/depth-blur-line"
 import { FilmstripFramePick } from "../effects/filmstrip-frame-pick"
 import { KnurlScrubDial } from "../effects/knurl-scrub-dial"
@@ -93,24 +92,6 @@ export function DepthBlurLineDemo({
   return (
     <div className="w-full max-w-xl px-6 py-10">
       <DepthBlurLine pace={pace} intensity={intensity} lines={lines} falloff={falloff} />
-    </div>
-  )
-}
-
-export function BorderFocusStripDemo({
-  pace = 1,
-  intensity = 0.7,
-  count = 8,
-  snap = true,
-}: {
-  pace?: number
-  intensity?: number
-  count?: number
-  snap?: boolean
-} = {}) {
-  return (
-    <div className="w-full max-w-3xl px-6 py-10">
-      <BorderFocusStrip pace={pace} intensity={intensity} count={count} snap={snap} />
     </div>
   )
 }

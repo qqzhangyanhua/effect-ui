@@ -3,7 +3,7 @@
   "name": "echo-focus-twin",
   "type": "registry:ui",
   "title": "Echo Focus Twin",
-  "description": "原创。键盘把焦点移到控件时，在控件外叠一层很淡的孪生角点或描边，不替换系统光标，也不拿走 focus-visible。孪生层不接收指针，也没有额外的 Tab 位。这不是 target-cursor，也不是 border-focus-strip、presence-name-cursors 或 true-focus。默认只响应键盘焦点，并用角点避开双环。减弱动效时只留一帧静态描边，没有脉冲。离开视口时停掉进入动画。",
+  "description": "原创。键盘把焦点移到控件时，在控件外叠一层很淡的孪生角点或描边，不替换系统光标，也不拿走 focus-visible。孪生层不接收指针，也没有额外的 Tab 位。这不是 target-cursor，也不是 presence-name-cursors 或 true-focus。默认只响应键盘焦点，并用角点避开双环。减弱动效时只留一帧静态描边，没有脉冲。离开视口时停掉进入动画。",
   "dependencies": [
     "motion"
   ],

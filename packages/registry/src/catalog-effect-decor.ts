@@ -122,39 +122,6 @@ export const effectDecorComponents: ComponentMeta[] = [
         ...ui43,
       ],
     },
-  {
-      name: "empty-state-scene",
-      batch: 50,
-      title: "Empty State Scene",
-      description:
-        "原创实现。空状态插画里的零件自己上下漂，指针或方向键可以把它们拨开，松手后慢慢漂回去。减弱动效时插画静止，拨动只改位置。没有新增依赖，也不使用 matter-js。",
-      layer: "effect",
-      effectCategory: "decor",
-      source: "original",
-      type: "registry:ui",
-      file: "effects/empty-state-scene.tsx",
-      target: "components/ui/empty-state-scene.tsx",
-      props: [
-        { name: "pieces", type: "{ id: string; label: string }[]", description: "插画零件。省略时用空盒子、纸飞机和放大镜。" },
-        { name: "onNudge", type: "(id: string) => void", description: "零件被拨动后调用，参数是零件 id。" },
-        { name: "color", type: "string", defaultValue: "var(--primary)", description: "零件描边。不传则跟随主题。", control: { kind: "color" } },
-        {
-          name: "size",
-          type: "number",
-          defaultValue: "320",
-          description: "插画宽度，像素。",
-          control: { kind: "range", value: 320, min: 220, max: 480, step: 4 },
-        },
-        {
-          name: "duration",
-          type: "number",
-          defaultValue: "2400",
-          description: "漂浮往返一圈的毫秒数。越长，拨开后回位越慢。",
-          control: { kind: "range", value: 2400, min: 960, max: 4800, step: 40 },
-        },
-        ...ui43,
-      ],
-    },
   ...batch91DecorComponents,
 ]
 

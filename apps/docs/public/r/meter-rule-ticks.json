@@ -3,7 +3,7 @@
   "name": "meter-rule-ticks",
   "type": "registry:ui",
   "title": "Meter Rule Ticks",
-  "description": "原创。输入口令时，一条短计量更新，旁边的规则用勾或虚线空框标出是否满足，并写出 Empty、Weak、Fair 或 Strong。强度不靠颜色单独表达。可以显示或隐藏口令。这不是 strength-segment-fill 的分段条，也不是 stress-band-meter、gauge-sentiment-sweep 或 hold-fill-commit。规则是本地假检查，没有新的强度库。减弱动效时计量直接跳到当前档。离开视口时停住插值，当前档位和勾保留。",
+  "description": "原创。输入口令时，一条短计量更新，旁边的规则用勾或虚线空框标出是否满足，并写出 Empty、Weak、Fair 或 Strong。强度不靠颜色单独表达。可以显示或隐藏口令。这不是 strength-segment-fill 的分段条，也不是 gauge-sentiment-sweep 或 hold-fill-commit。规则是本地假检查，没有新的强度库。减弱动效时计量直接跳到当前档。离开视口时停住插值，当前档位和勾保留。",
   "dependencies": [
     "motion"
   ],

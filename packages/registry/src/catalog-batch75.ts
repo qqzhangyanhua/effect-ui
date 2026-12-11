@@ -1,6 +1,6 @@
 import type { ComponentMeta, PropDoc } from "./catalog"
 
-/** 第 69 批调研，catalog batch 75。六个原创交互，灵感来自 Mobbin，没有移植头。 */
+/** 第 69 批调研，catalog batch 75。四个原创交互，灵感来自 Mobbin，没有移植头。 */
 const className: PropDoc = {
   name: "className",
   type: "string",
@@ -39,7 +39,7 @@ export const batch75ShowcaseComponents: ComponentMeta[] = [
     batch: 75,
     title: "Hex Trail Claim",
     description:
-      "原创。浅色底上一条弯曲的六边形探路，滑杆或方向键让格子依次点亮，底部显示 explored 百分比。Home 和 End 跳到两端。这是单列蜂窝认领，不是 hex-zone-hotspots 的热区，也不是 scan-rail-progress 的扫描条。减弱动效瞬时点亮，没有逐格弹簧。离开视口后自动认领停止。",
+      "原创。浅色底上一条弯曲的六边形探路，滑杆或方向键让格子依次点亮，底部显示 explored 百分比。Home 和 End 跳到两端。这是单列蜂窝认领，不是 hex-zone-hotspots 的热区。减弱动效瞬时点亮，没有逐格弹簧。离开视口后自动认领停止。",
     layer: "effect",
     effectCategory: "showcase",
     source: "original",
@@ -57,64 +57,6 @@ export const batch75ShowcaseComponents: ComponentMeta[] = [
       { name: "count", type: "number", defaultValue: "16", description: "路径上的六边形数量，12 到 24。", control: { kind: "range", value: 16, min: 12, max: 24, step: 1 } },
       { name: "auto", type: "boolean", defaultValue: "false", description: "自动沿路径认领。", control: { kind: "boolean", value: false, group: "动画" } },
       { name: "onProgressChange", type: "(progress: number) => void", description: "进度变化时调用，范围 0 到 1。" },
-      className,
-    ],
-  },
-  {
-    name: "ridge-profile-scrub",
-    batch: 75,
-    title: "Ridge Profile Scrub",
-    description:
-      "原创。合成海拔脊线，拖竖线或距离轨时读出米数，迷你路径上的点一起走。可以按斜率着色，也可以标出起终点。这是可拖的海拔剖面，不是 scroll-svg-graph 的滚动描边，也不是 kpi-sparkline-card 的火花线。减弱动效瞬时改竖线和读数。没有循环帧。",
-    layer: "effect",
-    effectCategory: "showcase",
-    source: "original",
-    type: "registry:ui",
-    file: "effects/ridge-profile-scrub.tsx",
-    target: "components/ui/ridge-profile-scrub.tsx",
-    presets: [
-      { name: "plain", label: "素", values: { pace: 0.6, intensity: 0.3, marks: true, tint: false } },
-      { name: "default", label: "默认", values: { pace: 1, intensity: 0.65, marks: true, tint: true } },
-      { name: "steep", label: "陡", values: { pace: 1.6, intensity: 1, marks: false, tint: true } },
-    ],
-    props: [
-      { name: "pace", type: "number", defaultValue: "1", description: "竖线和读数跟随的速度倍数。", control: { kind: "range", value: 1, min: 0.4, max: 2, step: 0.1, group: "动画" } },
-      { name: "intensity", type: "number", defaultValue: "0.65", description: "填色对比和线粗。", control: { kind: "range", value: 0.65, min: 0, max: 1, step: 0.05 } },
-      { name: "marks", type: "boolean", defaultValue: "true", description: "显示起终点海拔。", control: { kind: "boolean", value: true, group: "外观" } },
-      { name: "tint", type: "boolean", defaultValue: "true", description: "按局部斜率给脊线着色。", control: { kind: "boolean", value: true, group: "外观" } },
-      { name: "onValueChange", type: "(distance: number) => void", description: "距离比变化时调用，范围 0 到 1。" },
-      className,
-    ],
-  },
-  {
-    name: "stress-band-meter",
-    batch: 75,
-    title: "Stress Band Meter",
-    description:
-      "原创。竖轴旁边三条有机色带，滑杆或点色带改应力值，大号数字和 LOW、MEDIUM、HIGH 一起变。当前色带更亮。这是应力色带读数，不是 breath-expand-ring 的呼吸环，也不是半圆情绪针。减弱动效瞬时切换，色带不再起伏。离开视口后微动停止。",
-    layer: "effect",
-    effectCategory: "showcase",
-    source: "original",
-    type: "registry:ui",
-    file: "effects/stress-band-meter.tsx",
-    target: "components/ui/stress-band-meter.tsx",
-    presets: [
-      { name: "still", label: "静", values: { pace: 0.6, intensity: 0.3, scaleMax: "2", breathe: false } },
-      { name: "default", label: "默认", values: { pace: 1, intensity: 0.6, scaleMax: "3", breathe: true } },
-      { name: "wide", label: "宽", values: { pace: 1.6, intensity: 1, scaleMax: "5", breathe: true } },
-    ],
-    props: [
-      { name: "pace", type: "number", defaultValue: "1", description: "色带过渡和微动的速度倍数。", control: { kind: "range", value: 1, min: 0.4, max: 2, step: 0.1, group: "动画" } },
-      { name: "intensity", type: "number", defaultValue: "0.6", description: "色带最大透明度和起伏幅度。", control: { kind: "range", value: 0.6, min: 0, max: 1, step: 0.05 } },
-      {
-        name: "scaleMax",
-        type: '"2" | "3" | "5"',
-        defaultValue: '"3"',
-        description: "满刻度。",
-        control: { kind: "select", value: "3", options: ["2", "3", "5"], group: "外观" },
-      },
-      { name: "breathe", type: "boolean", defaultValue: "true", description: "色带轻微起伏。", control: { kind: "boolean", value: true, group: "动画" } },
-      { name: "onValueChange", type: "(value: number) => void", description: "应力值变化时调用。" },
       className,
     ],
   },
@@ -155,7 +97,7 @@ export const batch75MicroComponents: ComponentMeta[] = [
     batch: 75,
     title: "Gauge Sentiment Sweep",
     description:
-      "原创。半圆从低到高的色弧，拖指针或点区段，落到 Strong down、Down、Neutral、Up、Strong up。松手可以吸到区段中心。这是情绪色阶和标签，不是 oscillation-arc-dial 的弧角选值，也不是 particle-dial-reveal 的粒子环。减弱动效瞬时跳针。离开视口后吸附帧停止。",
+      "原创。半圆从低到高的色弧，拖指针或点区段，落到 Strong down、Down、Neutral、Up、Strong up。松手可以吸到区段中心。这是情绪色阶和标签，不是 oscillation-arc-dial 的弧角选值。减弱动效瞬时跳针。离开视口后吸附帧停止。",
     layer: "effect",
     effectCategory: "micro",
     source: "original",

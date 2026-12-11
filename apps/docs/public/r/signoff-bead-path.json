@@ -3,7 +3,7 @@
   "name": "signoff-bead-path",
   "type": "registry:ui",
   "title": "Signoff Bead Path",
-  "description": "原创。水平珠串表示审阅人从 pending 到 signed 的进度。点珠查看短状态，Advance 把当前珠标为已签并激活下一颗。方向键切换珠。这不是 spine-node-march 的竖脊，也不是 funnel-drop-stage 或 scan-rail-progress。连线用低透明度主题色，没有彩带和礼花。减弱动效瞬时切换珠态和连线。离开视口后当前珠微脉冲停止。",
+  "description": "原创。水平珠串表示审阅人从 pending 到 signed 的进度。点珠查看短状态，Advance 把当前珠标为已签并激活下一颗。方向键切换珠。这不是 spine-node-march 的竖脊，也不是 funnel-drop-stage。连线用低透明度主题色，没有彩带和礼花。减弱动效瞬时切换珠态和连线。离开视口后当前珠微脉冲停止。",
   "dependencies": [],
   "registryDependencies": [
     "cn",

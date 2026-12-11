@@ -3,7 +3,7 @@
   "name": "ruler-tick-scrub",
   "type": "registry:ui",
   "title": "Ruler Tick Scrub",
-  "description": "原创。水平刻度尺有主刻度和次刻度，拖动后吸附到最近的里程碑，下面的日期和说明跟着换。左右方向键和两侧按钮也能步进。这不是 color-step-rail 的色采样，也不是 scan-rail-progress 的遮罩扫描。减弱动效只留按钮和方向键切换，拖动不再带动尺子。",
+  "description": "原创。水平刻度尺有主刻度和次刻度，拖动后吸附到最近的里程碑，下面的日期和说明跟着换。左右方向键和两侧按钮也能步进。这不是色采样。减弱动效只留按钮和方向键切换，拖动不再带动尺子。",
   "dependencies": [],
   "registryDependencies": [
     "cn",

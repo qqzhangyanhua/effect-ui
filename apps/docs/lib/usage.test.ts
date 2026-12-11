@@ -6,15 +6,15 @@ import { expect, test } from "vitest"
 
 import { readUsageExample } from "./usage"
 
-const heroWaveMaskGalleryUsage = `import { HeroWaveMaskGallery } from "@/components/ui/hero-wave-mask-gallery"
+const heroInlineMascotUsage = `import { HeroInlineMascot } from "@/components/ui/hero-inline-mascot"
 
-export function HeroWaveMaskGalleryDemo() {
-  return <HeroWaveMaskGallery className="w-full" />
+export function HeroInlineMascotDemo() {
+  return <HeroInlineMascot className="w-full" />
 }
 `
 
 test("无参 demo 的用法代码与改写前一致", () => {
-  expect(readUsageExample("hero-wave-mask-gallery")).toBe(heroWaveMaskGalleryUsage)
+  expect(readUsageExample("hero-inline-mascot")).toBe(heroInlineMascotUsage)
 })
 
 test("单行带默认值的 demo 被改写成常量", () => {

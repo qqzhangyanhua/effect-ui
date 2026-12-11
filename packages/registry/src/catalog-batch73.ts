@@ -1,6 +1,6 @@
 import type { ComponentMeta, PropDoc } from "./catalog"
 
-/** 第 67 批调研，catalog batch 73。六个原创交互，灵感来自 Mobbin，没有移植头。 */
+/** 第 67 批调研，catalog batch 73。五个原创交互，灵感来自 Mobbin，没有移植头。 */
 const className: PropDoc = {
   name: "className",
   type: "string",
@@ -141,35 +141,6 @@ export const batch73TextComponents: ComponentMeta[] = [
       { name: "lines", type: "number", defaultValue: "5", description: "行数，4 到 7。", control: { kind: "range", value: 5, min: 4, max: 7, step: 1 } },
       { name: "falloff", type: '"linear" | "quadratic"', defaultValue: '"linear"', description: "模糊随距离的衰减。", control: { kind: "select", value: "linear", options: ["linear", "quadratic"] } },
       { name: "onIndexChange", type: "(index: number) => void", description: "焦点行变化时调用，参数从 0 开始。" },
-      className,
-    ],
-  },
-]
-
-export const batch73CardsComponents: ComponentMeta[] = [
-  {
-    name: "border-focus-strip",
-    batch: 73,
-    title: "Border Focus Strip",
-    description:
-      "原创。横向海报条，焦点卡用主题色粗描边并轻微放大，邻卡降低透明度。拖动、滚轮、点选或左右方向键改焦点。这是海报条加描边焦点，不是 logo-focus-dim 的标志云，也不是 apple-cards-carousel 的堆叠透视，也不是 sticky-stack-cards。减弱动效瞬时切边和透明度，不再放大。离开视口后惯性帧停止。",
-    layer: "effect",
-    effectCategory: "cards",
-    source: "original",
-    type: "registry:ui",
-    file: "effects/border-focus-strip.tsx",
-    target: "components/ui/border-focus-strip.tsx",
-    presets: [
-      { name: "short", label: "短", values: { pace: 0.6, intensity: 0.3, count: 6, snap: true } },
-      { name: "default", label: "默认", values: { pace: 1, intensity: 0.7, count: 8, snap: true } },
-      { name: "free", label: "不吸附", values: { pace: 1.6, intensity: 1, count: 10, snap: false } },
-    ],
-    props: [
-      { name: "pace", type: "number", defaultValue: "1", description: "描边和缩放过渡的速度倍数。", control: { kind: "range", value: 1, min: 0.4, max: 2, step: 0.1, group: "动画" } },
-      { name: "intensity", type: "number", defaultValue: "0.7", description: "描边宽度和邻卡最低透明度。", control: { kind: "range", value: 0.7, min: 0, max: 1, step: 0.05 } },
-      { name: "count", type: "number", defaultValue: "8", description: "海报数量，6 到 10。", control: { kind: "range", value: 8, min: 6, max: 10, step: 1 } },
-      { name: "snap", type: "boolean", defaultValue: "true", description: "松手时播放吸附过渡。", control: { kind: "boolean", value: true, group: "交互" } },
-      { name: "onIndexChange", type: "(index: number) => void", description: "焦点海报变化时调用，参数从 0 开始。" },
       className,
     ],
   },

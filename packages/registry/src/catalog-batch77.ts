@@ -13,7 +13,7 @@ export const batch77ShowcaseComponents: ComponentMeta[] = [
     batch: 77,
     title: "Route Path Scrub",
     description:
-      "原创。抽象地图上一条折线路途，拖 playhead 或底部进度轨时高亮已走段，并读出距离、配速和心率。左右方向键微调，Home 和 End 跳到起点与终点。这是路途折线 playhead，不是 ridge-profile-scrub 的海拔剖面，也不是 tide-curve-scrub 的潮位正弦。减弱动效瞬时切标记和读数。离开视口后自动推进停止。",
+      "原创。抽象地图上一条折线路途，拖 playhead 或底部进度轨时高亮已走段，并读出距离、配速和心率。左右方向键微调，Home 和 End 跳到起点与终点。这是路途折线 playhead，不是 tide-curve-scrub 的潮位正弦。减弱动效瞬时切标记和读数。离开视口后自动推进停止。",
     layer: "effect",
     effectCategory: "showcase",
     source: "original",

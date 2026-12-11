@@ -7,7 +7,6 @@ import "@testing-library/jest-dom/vitest"
 
 import { HyperspaceText } from "./hyperspace-text"
 import { LenticularCard } from "./lenticular-card"
-import { HelpCenterIndex } from "../sections/help-center-index"
 import { IntegrationsDirectory } from "../sections/integrations-directory"
 import { StatusPage } from "../templates/status-page"
 
@@ -74,14 +73,4 @@ test("集成目录按分类筛选并展开更多", async () => {
   await user.click(screen.getByRole("button", { name: "沟通" }))
   expect(screen.getByText("夜航邮件")).toBeInTheDocument()
   expect(screen.queryByText("北窗表单")).not.toBeInTheDocument()
-})
-
-test("帮助中心搜索高亮并提示剩余篇数", async () => {
-  const user = userEvent.setup()
-  render(<HelpCenterIndex />)
-  expect(screen.getByText("还有 2 篇 →")).toBeInTheDocument()
-  await user.type(screen.getByRole("textbox", { name: "搜索帮助" }), "快捷键")
-  expect(screen.getByRole("mark")).toHaveTextContent("快捷键")
-  expect(screen.queryByRole("heading", { name: "编辑与发布" })).not.toBeInTheDocument()
-  expect(screen.getByRole("button", { name: "编辑与发布" })).toBeInTheDocument()
 })

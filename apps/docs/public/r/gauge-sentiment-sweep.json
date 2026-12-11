@@ -3,7 +3,7 @@
   "name": "gauge-sentiment-sweep",
   "type": "registry:ui",
   "title": "Gauge Sentiment Sweep",
-  "description": "原创。半圆从低到高的色弧，拖指针或点区段，落到 Strong down、Down、Neutral、Up、Strong up。松手可以吸到区段中心。这是情绪色阶和标签，不是 oscillation-arc-dial 的弧角选值，也不是 particle-dial-reveal 的粒子环。减弱动效瞬时跳针。离开视口后吸附帧停止。",
+  "description": "原创。半圆从低到高的色弧，拖指针或点区段，落到 Strong down、Down、Neutral、Up、Strong up。松手可以吸到区段中心。这是情绪色阶和标签，不是 oscillation-arc-dial 的弧角选值。减弱动效瞬时跳针。离开视口后吸附帧停止。",
   "dependencies": [
     "motion"
   ],

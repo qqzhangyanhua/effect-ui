@@ -4,7 +4,6 @@ import { BlurRepCount } from "../effects/blur-rep-count"
 import { DragTokenGate } from "../effects/drag-token-gate"
 import { FrostDotReveal } from "../effects/frost-dot-reveal"
 import { LogoFocusDim } from "../effects/logo-focus-dim"
-import { PaintLiftRail } from "../effects/paint-lift-rail"
 import { TitleYearList } from "../effects/title-year-list"
 
 export function TitleYearListDemo({
@@ -41,24 +40,6 @@ export function LogoFocusDimDemo({
   return (
     <div className="w-full max-w-3xl px-6 py-10">
       <LogoFocusDim pace={pace} intensity={intensity} layout={layout} count={count} hold={hold} />
-    </div>
-  )
-}
-
-export function PaintLiftRailDemo({
-  pace = 1,
-  intensity = 0.6,
-  snap = false,
-  hue = 28,
-}: {
-  pace?: number
-  intensity?: number
-  snap?: boolean
-  hue?: number
-} = {}) {
-  return (
-    <div className="w-full max-w-md px-6 py-10">
-      <PaintLiftRail pace={pace} intensity={intensity} snap={snap} hue={hue} />
     </div>
   )
 }

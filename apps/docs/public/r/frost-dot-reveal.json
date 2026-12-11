@@ -3,7 +3,7 @@
   "name": "frost-dot-reveal",
   "type": "registry:ui",
   "title": "Frost Dot Reveal",
-  "description": "原创。大号 Value 由霜点点阵构成。拖滑条或方向键改数值时，点阵凝聚变清晰；松手可以保持，也可以淡回霜态。这是数字点阵凝聚，不是 scrub-fog-clear 的擦雾看图，也不是 particle-dial-reveal 的粒子环选盘。减弱动效改为实心数字，滑条瞬时改值。离开视口后点抖动停止。",
+  "description": "原创。大号 Value 由霜点点阵构成。拖滑条或方向键改数值时，点阵凝聚变清晰；松手可以保持，也可以淡回霜态。这是数字点阵凝聚，不是 scrub-fog-clear 的擦雾看图。减弱动效改为实心数字，滑条瞬时改值。离开视口后点抖动停止。",
   "dependencies": [],
   "registryDependencies": [
     "cn",

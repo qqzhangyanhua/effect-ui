@@ -7,8 +7,6 @@ import { HeroKineticText } from "../sections/hero-kinetic-text"
 import { HeroParallaxWall } from "../sections/hero-parallax-wall"
 import { HeroProductMockup } from "../sections/hero-product-mockup"
 import { HeroShader, type HeroShaderBackground } from "../sections/hero-shader"
-import { SectionAnimatedBento } from "../sections/section-animated-bento"
-import { SectionLogoCloud } from "../sections/section-logo-cloud"
 
 const shaderVariants: HeroShaderBackground[] = ["silk", "iridescence", "lightning", "mesh", "aurora"]
 
@@ -55,12 +53,4 @@ export function HeroParallaxWallDemo() {
 
 export function FooterGiantWordmarkDemo() {
   return <FooterGiantWordmark className="w-full" />
-}
-
-export function SectionLogoCloudDemo() {
-  return <SectionLogoCloud className="w-full" />
-}
-
-export function SectionAnimatedBentoDemo() {
-  return <SectionAnimatedBento className="w-full" />
 }

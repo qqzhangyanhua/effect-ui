@@ -4,29 +4,9 @@ import { FlipRevealCard } from "../effects/flip-reveal-card"
 import { HoverLiftGlow } from "../effects/hover-lift-glow"
 import { HoverOverlayReveal } from "../effects/hover-overlay-reveal"
 import { PointerTiltGlare } from "../effects/pointer-tilt-glare"
-import { TwistInCard } from "../effects/twist-in-card"
 
 const frame = "flex min-h-80 w-full items-center justify-center px-6 py-10"
 
-export function TwistInCardDemo({
-  pace = 1,
-  intensity = 1,
-  delay = 0,
-}: {
-  pace?: number
-  intensity?: number
-  delay?: number
-} = {}) {
-  return (
-    <div className={frame}>
-      <TwistInCard pace={pace} intensity={intensity} delay={delay} className="max-w-sm p-6">
-        <p className="text-xs tracking-[0.18em] text-muted-foreground">行程</p>
-        <p className="mt-2 font-display text-3xl tracking-tight">山脊路线</p>
-        <p className="mt-3 text-sm text-muted-foreground">卡片从缩小、微微侧转和下移，一起回到正体。</p>
-      </TwistInCard>
-    </div>
-  )
-}
 export function HoverLiftGlowDemo({
   lift = 8,
   glow = 1,

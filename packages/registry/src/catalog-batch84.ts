@@ -13,7 +13,7 @@ export const batch84ShowcaseComponents: ComponentMeta[] = [
     batch: 84,
     title: "Stanza Rise Enter",
     description:
-      "原创。阅读栏里的一节 stanza 进入视口后短升入位（轻微 translateY 与不透明度），落稳后静置。方向键和 Page 键步进滚动，Enter 对焦点节重播一次入场。这不是 entrance-presets 的通用入场，也不是 scroll-timeline-reveal、sticky-stack-cards 或 twist-in-card。正文保持可读，没有整屏抢焦。减弱动效时直接停在入位静帧。离开视口时进行中的升起落到已入位。",
+      "原创。阅读栏里的一节 stanza 进入视口后短升入位（轻微 translateY 与不透明度），落稳后静置。方向键和 Page 键步进滚动，Enter 对焦点节重播一次入场。这不是 entrance-presets 的通用入场，也不是 scroll-timeline-reveal 或 sticky-stack-cards。正文保持可读，没有整屏抢焦。减弱动效时直接停在入位静帧。离开视口时进行中的升起落到已入位。",
     layer: "effect",
     effectCategory: "showcase",
     source: "original",
@@ -65,7 +65,7 @@ export const batch84ShowcaseComponents: ComponentMeta[] = [
     batch: 84,
     title: "Margin Ink Progress",
     description:
-      "原创。阅读栏一侧的竖向墨迹轨随阅读进度填充，轨上的章节刻度可以点击或用键盘跳转。填充是实线墨迹。方向键微调，方括号或数字跳节，Home 与 End 到两端。这不是 scan-rail-progress 的扫描遮罩，也不是 curved-scrollbar、chapter-dash-seek 或 spine-node-march。进度不自动循环。减弱动效时墨迹直接跳到目标。离开视口后停止插值，进度保持当前值。",
+      "原创。阅读栏一侧的竖向墨迹轨随阅读进度填充，轨上的章节刻度可以点击或用键盘跳转。填充是实线墨迹。方向键微调，方括号或数字跳节，Home 与 End 到两端。这不是 curved-scrollbar、chapter-dash-seek 或 spine-node-march。进度不自动循环。减弱动效时墨迹直接跳到目标。离开视口后停止插值，进度保持当前值。",
     layer: "effect",
     effectCategory: "showcase",
     source: "original",
@@ -91,7 +91,7 @@ export const batch84ShowcaseComponents: ComponentMeta[] = [
     batch: 84,
     title: "Verse Cascade Reveal",
     description:
-      "原创。多段短 verse 越过各自的滚动阈值后逐段显现，带一点上升，显现后保持可读静置。开始时只有首段全显。方向键和 Page 键步进，Enter 让全部瞬时显现，R 或 Reset 收回。这不是 scroll-split-reveal 的左右劈开，也不是 reveal、frost-dot-reveal、scroll-timeline-reveal 或 particle-dial-reveal。减弱动效时按当前进度瞬时切态，没有 cascade 插值。离开视口时已过阈值的段落保持全显。",
+      "原创。多段短 verse 越过各自的滚动阈值后逐段显现，带一点上升，显现后保持可读静置。开始时只有首段全显。方向键和 Page 键步进，Enter 让全部瞬时显现，R 或 Reset 收回。这不是 scroll-split-reveal 的左右劈开，也不是 reveal、frost-dot-reveal 或 scroll-timeline-reveal。减弱动效时按当前进度瞬时切态，没有 cascade 插值。离开视口时已过阈值的段落保持全显。",
     layer: "effect",
     effectCategory: "showcase",
     source: "original",

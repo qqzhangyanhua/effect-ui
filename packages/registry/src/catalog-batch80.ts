@@ -143,7 +143,7 @@ export const batch80ShowcaseComponents: ComponentMeta[] = [
     batch: 80,
     title: "Chapter Dash Seek",
     description:
-      "原创。播放进度条拆成若干不等长章节虚线段，当前段实心填色，点段或拖拇指跳章并显示章节标题。方向键细步进，方括号上或下章，空格启停。这是不等长章节段可跳，不是 scan-rail-progress 的线性扫描轨，也不是 stage-lane-flow 的泳道阶段，更不是 stress-band-meter 的应力色带。减弱动效瞬时切进度与章，无自动播放。离开视口后播放停止。demo 用 Chapter 中性标题，不用播客品牌与真实封面。",
+      "原创。播放进度条拆成若干不等长章节虚线段，当前段实心填色，点段或拖拇指跳章并显示章节标题。方向键细步进，方括号上或下章，空格启停。这是不等长章节段可跳，不是 stage-lane-flow 的泳道阶段。减弱动效瞬时切进度与章，无自动播放。离开视口后播放停止。demo 用 Chapter 中性标题，不用播客品牌与真实封面。",
     layer: "effect",
     effectCategory: "showcase",
     source: "original",

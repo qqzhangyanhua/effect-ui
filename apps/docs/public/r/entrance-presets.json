@@ -3,7 +3,7 @@
   "name": "entrance-presets",
   "type": "registry:ui",
   "title": "Entrance Presets",
-  "description": "原创。包住任意子元素，进入视口后按 grow、slide、fade、spin 或 soft 播放一次。slide 的方向用 from。这是命名预设的外壳，不是 twist-in-card 那种固定卡片。减弱动效直接显示。",
+  "description": "原创。包住任意子元素，进入视口后按 grow、slide、fade、spin 或 soft 播放一次。slide 的方向用 from。这是命名预设的外壳，不是固定卡片。减弱动效直接显示。",
   "dependencies": [
     "motion"
   ],

@@ -3,7 +3,7 @@
   "name": "stage-lane-flow",
   "type": "registry:ui",
   "title": "Stage Lane Flow",
-  "description": "原创。Awake、REM、Light、Deep 四条色道排成合成阶段图，拖竖线读出当前阶段和占比。图例可以滤掉其它道。方向键微调时刻。这是可 scrub 的阶段色道，不是 wind-streak-scrub 的风纹，也不是 ridge-profile-scrub 的海拔。减弱动效瞬时切竖线，不再微流。离开视口后微流停止。",
+  "description": "原创。Awake、REM、Light、Deep 四条色道排成合成阶段图，拖竖线读出当前阶段和占比。图例可以滤掉其它道。方向键微调时刻。这是可 scrub 的阶段色道，不是 wind-streak-scrub 的风纹。减弱动效瞬时切竖线，不再微流。离开视口后微流停止。",
   "dependencies": [
     "motion"
   ],

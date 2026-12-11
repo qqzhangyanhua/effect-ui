@@ -182,14 +182,12 @@ text-style
 | --- | --- |
 | pulse-heart | 灵感来自 React Bits，原创实现，未打开源码 |
 | lattice-loader | 灵感来自 React Bits，原创实现，未打开源码 |
-| warm-tooltip | 灵感来自 React Bits，原创实现，未打开源码 |
 | reaction-tray | 原创 |
 
 ### 加载
 
 | 组件 | 来源 |
 | --- | --- |
-| spinner | 原创 |
 | orbit-loader | Animata |
 | dots-loader | Animata |
 | progress-ring | Magic UI |
@@ -243,18 +241,12 @@ text-style
 | footer-giant-wordmark | 灵感来自巨型字标光标描边，原创实现 |
 | footer-interactive-wordmark | matter-js + variable-font-proximity |
 | footer-shader-wordmark | Paper Shaders |
-| section-logo-cloud | 原创（组合 marquee / progressive-blur / timeline） |
 | section-sticky-feature-scroll | Cult UI（MIT） |
-| section-animated-bento | 原创（组合 bento-grid 与迷你动画） |
-| hero-wave-mask-gallery | Inspired by Kajabi (via Mobbin), original implementation |
 | hero-inline-mascot | Inspired by Phantom (via Mobbin), original implementation |
 | hero-orbit-nodes | Inspired by Air (via Mobbin), original implementation |
 | hero-swirl-avatars | Inspired by Wizz (via Mobbin), original implementation |
 | footer-dot-matrix-wordmark | Inspired by Fuser (via Mobbin), original implementation |
-| footer-social-marquee | Inspired by BAGGU (via Mobbin), original implementation |
-| section-stats-cornered | Inspired by Spade (via Mobbin), original implementation |
 | section-stats-blob | Inspired by Oyster (via Mobbin), original implementation |
-| section-dotted-feature-tabs | Inspired by Maze (via Mobbin), original implementation |
 | cta-ribbon-swoosh | Inspired by The Leap (via Mobbin), original implementation |
 
 ### 2025-26 动效
@@ -341,9 +333,9 @@ text-style
 | petal-dissolve-text | 灵感来自 Codrops Clair Obscur Gommage，原创实现 |
 | data-tunnel | 灵感来自 Codrops Data Tunnel，原创实现 |
 
-### 管道、沙漏与收件箱
+### 管道与收件箱
 
-登记在 `Batch 18`。未打开 Codrops 源码，未移植其组件。未使用 GSAP 或 tldraw，没有新增依赖。WebGL 懒加载已有的 OGL。减弱动效时烟花不渲染，沙漏改成进度条，图片管道改成静态画面。
+登记在 `Batch 18`。未打开 Codrops 源码，未移植其组件。未使用 GSAP 或 tldraw，没有新增依赖。WebGL 懒加载已有的 OGL。减弱动效时烟花不渲染，图片管道改成静态画面。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -352,7 +344,6 @@ text-style
 | fireworks-show | 灵感来自 Codrops Fireworks 2026，原创实现 |
 | wobble-line-cursor | 灵感来自 Codrops Cursor Line Wobble，原创实现 |
 | telescope-zoom-scroll | 灵感来自 Codrops Telescope Zoom，原创实现 |
-| particle-hourglass | 灵感来自 Codrops Sands of Time，原创实现 |
 | plan-compare-table | 原创 |
 
 ### 频谱
@@ -367,9 +358,9 @@ text-style
 | audio-spectrum | 灵感来自 Spotify visualiser，原创实现。实时频谱 |
 | gantt-timeline | 原创 |
 
-### 光栅、状态页与帮助中心
+### 光栅与状态页
 
-登记在 `Batch 20`。上一批光管组件已占用 `Batch 19`。未打开 Codrops、Linear、Better Stack、Eventbrite、Vercel、ClickUp、Mintlify、fal、v0 或 Notion 的源码，未移植其组件。未使用 GSAP 或 tldraw，没有新增依赖。WebGL 只懒加载已有的 OGL。离开视口时暂停动画帧。减弱动效时光栅改为点击切换，光束直接显示成品，回声不复制，超空间文字交叉淡入，旋涡改为静态图标，雨面停在静帧，钥匙孔改为普通图片序列，橡皮筋松手后不再振荡。
+登记在 `Batch 20`。上一批光管组件已占用 `Batch 19`。未打开 Codrops、Linear、Better Stack、Eventbrite、Vercel、ClickUp、Mintlify、fal 或 v0 的源码，未移植其组件。未使用 GSAP 或 tldraw，没有新增依赖。WebGL 只懒加载已有的 OGL。离开视口时暂停动画帧。减弱动效时光栅改为点击切换，光束直接显示成品，回声不复制，超空间文字交叉淡入，旋涡改为静态图标，雨面停在静帧，钥匙孔改为普通图片序列，橡皮筋松手后不再振荡。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -382,11 +373,10 @@ text-style
 | rubber-band-drag | 灵感来自 Liam Egan Rubber banding，原创实现 |
 | status-page | 灵感来自 Eventbrite 与 Linear 状态页，原创实现 |
 | integrations-directory | 灵感来自 Vercel 与 ClickUp，原创实现 |
-| help-center-index | 灵感来自 Notion 帮助中心，原创实现 |
 
 ### 字符点阵、视频对话框与会话
 
-登记在 `Batch 21`。上一批光栅组件已占用 `Batch 20`。这些组件移植自 Magic UI（MIT，Copyright (c) Magic UI），并改成 effect-ui 的 props 与 Tailwind v4 主题变量。未使用 GSAP 或 tldraw，没有新增依赖。离开视口时暂停动画帧。减弱动效时点阵、透视网格和粒子停在静帧，文字立刻显示，视频暂停并露出封面，光标恢复系统样式，斜纹不再漂移。
+登记在 `Batch 21`。光栅与状态页已占用 `Batch 20`。这些组件移植自 Magic UI（MIT，Copyright (c) Magic UI），并改成 effect-ui 的 props 与 Tailwind v4 主题变量。未使用 GSAP 或 tldraw，没有新增依赖。离开视口时暂停动画帧。减弱动效时点阵、透视网格和粒子停在静帧，文字立刻显示，视频暂停并露出封面，光标恢复系统样式，斜纹不再漂移。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -413,11 +403,10 @@ text-style
 | slit-scan-print | 将运动条纹的中心像素逐列印成海报，可暂停或重播 | 原创程序化图案 |
 | pinned-cloth-print | 拎动任一下角，观察连续织纹起皱和松手回落 | 原创 WEFT 印花和布面约束网格 |
 
-### 重构、缓动与光学叠印（Batch 95）
+### 缓动与光学叠印（Batch 95）
 
 | 组件 | 用途与交互 | 来源 |
 | --- | --- | --- |
-| code-token-shift | 按步骤观察代码片段换行、对齐和新增 | 原创代码样例 |
 | easing-track-compare | 在同一播放进度比较三条缓动轨道 | 原创演示，采用 CSS 缓动函数 |
 | moire-screen-print | 转动一层线栅，观察两层叠出的莫尔纹 | 原创双层网版 |
 
@@ -466,7 +455,7 @@ text-style
 
 ### 棱纹玻璃
 
-登记在 `Batch 91`。页面效果已占用 `Batch 93`，容器内流体已占用 `Batch 90`。这是第 85 批调研里的光学纹理，这一张先放棱纹玻璃，原创实现，没有移植头。`fluted-glass-pane` 把一张图折成一条条棱，不移动指针也看得见。条数、角度和折射强度可以调。`interactive` 默认关闭，打开后指针只推动棱的相位。图片地址 `src` 不是控件；不传或加载失败都留在程序化图上，不抛错。程序化图的颜色读取组件根上的主题 token。这不是 `glass-card`，也不是 `lenticular-card`。`depth-parallax-photo` 跟着指针或手指按深度错开照片，不听设备方向；没有深度图时用亮度，都没有或加载失败时仍画程序化的一对图，不抛错。没有新依赖，没有远程样例图，也没有改首页。减弱动效不挂 canvas，没有 WebGL 时停在静帧。离开视口或页面隐藏后停止绘制，卸载时释放 context。设备像素比上限 1.5。`velocity-bend-gallery` 在自己的滚动区域里跟着滚动速度把卡片弯起来并拉开色差，不听窗口滚动；`images` 不是控件，缺省是英文程序化卡片，减弱动效或没有 WebGL 时不弯但仍可滚动。`liquid-metal-mark` 把短词画成流动的液态金属，默认文字是 Metal；传入图片遮罩后遮罩代替文字，文字不再作为标记，`text` 和 `src` 都不是控件。`ascii-halftone-filter` 把同一张图做成 ASCII 或半调网点，`mode` 只有这两种，格子大小是像素 `size`，`intensity` 调对比；`src` 不是控件，不传或加载失败都留在程序化图上，颜色读取组件根上的主题 token。
+登记在 `Batch 91`。页面效果已占用 `Batch 93`，表面涟漪与反应扩散已占用 `Batch 90`。这是第 85 批调研里的光学纹理，这一张先放棱纹玻璃，原创实现，没有移植头。`fluted-glass-pane` 把一张图折成一条条棱，不移动指针也看得见。条数、角度和折射强度可以调。`interactive` 默认关闭，打开后指针只推动棱的相位。图片地址 `src` 不是控件；不传或加载失败都留在程序化图上，不抛错。程序化图的颜色读取组件根上的主题 token。这不是 `glass-card`，也不是 `lenticular-card`。`depth-parallax-photo` 跟着指针或手指按深度错开照片，不听设备方向；没有深度图时用亮度，都没有或加载失败时仍画程序化的一对图，不抛错。没有新依赖，没有远程样例图，也没有改首页。减弱动效不挂 canvas，没有 WebGL 时停在静帧。离开视口或页面隐藏后停止绘制，卸载时释放 context。设备像素比上限 1.5。`velocity-bend-gallery` 在自己的滚动区域里跟着滚动速度把卡片弯起来并拉开色差，不听窗口滚动；`images` 不是控件，缺省是英文程序化卡片，减弱动效或没有 WebGL 时不弯但仍可滚动。`liquid-metal-mark` 把短词画成流动的液态金属，默认文字是 Metal；传入图片遮罩后遮罩代替文字，文字不再作为标记，`text` 和 `src` 都不是控件。`ascii-halftone-filter` 把同一张图做成 ASCII 或半调网点，`mode` 只有这两种，格子大小是像素 `size`，`intensity` 调对比；`src` 不是控件，不传或加载失败都留在程序化图上，颜色读取组件根上的主题 token。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -476,19 +465,18 @@ text-style
 | velocity-bend-gallery | Original implementation |
 | ascii-halftone-filter | Original implementation |
 
-### 容器内流体墨迹
+### 表面涟漪与反应扩散
 
-登记在 `Batch 90`。拖放微反馈已占用 `Batch 89`。这是第 84 批调研里的多 pass 流体，这一张先放容器内的墨迹，原创实现，没有移植头。`fluid-ink-cursor` 绑在自己的区域里，指针按下移动或触屏拖动都会搅动墨迹，离开后墨迹消退。它不是 `cursor-follow`，也不是 `cursor-trail` 或 `brim-flick-ink`。不盖住视口，不替换系统光标。颜色不传时读取组件根上的主题 token。没有新依赖。减弱动效不挂 canvas，没有 WebGL 时停在静帧。离开视口或页面隐藏后停止绘制，卸载时释放 context。设备像素比上限 1.5。`ripple-refract-surface` 在同一块背景上随指针移动和点击激起涟漪，折射底下的图片或程序化渐变，子节点叠在画布上面。`reaction-diffusion-field` 用公开的 Gray-Scott 从内置斑点、指纹或珊瑚图案长出纹理，不接收文字、遮罩或图片，`pattern` 只有 `spots`、`print`、`coral`。没有改首页。
+登记在 `Batch 90`。拖放微反馈已占用 `Batch 89`。这是第 84 批调研里的两张表面，原创实现，没有移植头。`ripple-refract-surface` 在同一块背景上随指针移动和点击激起涟漪，折射底下的图片或程序化渐变，子节点叠在画布上面。`reaction-diffusion-field` 用公开的 Gray-Scott 从内置斑点、指纹或珊瑚图案长出纹理，不接收文字、遮罩或图片，`pattern` 只有 `spots`、`print`、`coral`。没有新依赖，也没有改首页。减弱动效不挂 canvas，没有 WebGL 时停在静帧。离开视口或页面隐藏后停止绘制，卸载时释放 context。设备像素比上限 1.5。
 
 | 组件 | 来源 |
 | --- | --- |
-| fluid-ink-cursor | Original implementation |
 | ripple-refract-surface | Original implementation |
 | reaction-diffusion-field | Original implementation |
 
 ### 抓起抬升、插入缝与落位回弹
 
-登记在 `Batch 89`。表单微反馈已占用 `Batch 88`。这是第 83 批调研里的六个拖放与重排微反馈，全部原创。节奏参考 Mobbin 上的拖柄抬起、行间占位、看板插入线、无效区提示、取消回原位和成功落位，没有复制代码或素材，也没有移植头。`grip-lift-rise` 在按下拖柄时把该行短促抬起，不是 `hover-lift-glow`，也不是 `paint-lift-rail`、`press-snap-beacon` 或 `sortable-list`。`slot-gap-shim` 在拖移时张开行间占位缝，不是 `seed-slot-drop`，也不是 `digit-slot-gate`、`scrub-ghost-whisk`、`ghost-trail-text` 或 `sortable-list`。`lane-insert-beam` 用横线或列缘标出插入位，不是 `funnel-drop-stage`，也不是 `physics-dropzone`、`card-toss-stack` 或 `shuffle-grid-hero`。`rim-reject-wobble` 在无效区做一次克制描边，不是 `buzz-rim-flash`，也不是 `rubber-band-drag`、`drag-lock-escape` 或 `inline-alert-rail`。`snap-home-cancel` 让 Esc 或 Cancel 把项带回原位，不是 `press-snap-beacon`，也不是 `tether-yank-return`、`latch-thumb-spring` 或 `scrim-clean-dismiss`。`dock-settle-pop` 在成功落位时做一次短 settle，不是 `float-label-settle`，也不是 `chime-check-bloom`、`submit-check-flare` 或 `magnet-pocket-catch`。演示可以点到空列表、拖中、成功落位和取消。装饰层不接收指针，也不进 Tab。Esc 或 Cancel 能退出拖态，拖柄以外的页面仍可滚动。没有 Web Audio，没有新依赖，没有使用 GSAP、tldraw 或 WebGL，也没有改首页。减弱动效停在静帧或瞬时切态。离开视口时抬起、占位缝、插入线、拒绝描边、回位和落位都会落到稳态。
+登记在 `Batch 89`。表单微反馈已占用 `Batch 88`。这是第 83 批调研里的六个拖放与重排微反馈，全部原创。节奏参考 Mobbin 上的拖柄抬起、行间占位、看板插入线、无效区提示、取消回原位和成功落位，没有复制代码或素材，也没有移植头。`grip-lift-rise` 在按下拖柄时把该行短促抬起，不是 `hover-lift-glow`，也不是 `press-snap-beacon` 或 `sortable-list`。`slot-gap-shim` 在拖移时张开行间占位缝，不是 `seed-slot-drop`，也不是 `digit-slot-gate`、`scrub-ghost-whisk`、`ghost-trail-text` 或 `sortable-list`。`lane-insert-beam` 用横线或列缘标出插入位，不是 `funnel-drop-stage`，也不是 `physics-dropzone`、`card-toss-stack` 或 `shuffle-grid-hero`。`rim-reject-wobble` 在无效区做一次克制描边，不是 `buzz-rim-flash`，也不是 `rubber-band-drag`、`drag-lock-escape` 或 `inline-alert-rail`。`snap-home-cancel` 让 Esc 或 Cancel 把项带回原位，不是 `press-snap-beacon`，也不是 `tether-yank-return`、`latch-thumb-spring` 或 `scrim-clean-dismiss`。`dock-settle-pop` 在成功落位时做一次短 settle，不是 `float-label-settle`，也不是 `chime-check-bloom`、`submit-check-flare` 或 `magnet-pocket-catch`。演示可以点到空列表、拖中、成功落位和取消。装饰层不接收指针，也不进 Tab。Esc 或 Cancel 能退出拖态，拖柄以外的页面仍可滚动。没有 Web Audio，没有新依赖，没有使用 GSAP、tldraw 或 WebGL，也没有改首页。减弱动效停在静帧或瞬时切态。离开视口时抬起、占位缝、插入线、拒绝描边、回位和落位都会落到稳态。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -503,7 +491,7 @@ Mobbin references: [Spotify handles](https://mobbin.com/screens/e0486c16-d841-44
 
 ### 焦点欢迎、浮动标签与提交勾
 
-登记在 `Batch 88`。声敏微反馈已占用 `Batch 87`。这是第 82 批调研里的六个表单输入与校验微反馈，全部原创。节奏参考 Mobbin 上的焦点边、浮动标签、行内错误、验证码格、口令规则和提交成功，没有复制代码或素材，也没有移植头。`caret-welcome-ring` 在字段获得焦点时让插入符欢迎一次，并亮起四角或下划线，不是 `border-focus-strip`，也不是 `echo-focus-twin`、`true-focus`、`spotlight-focus-blur` 或 `buzz-rim-flash`。`float-label-settle` 让标签从占位位置浮起并落定，不是 `placeholder-vanish-input`，也不是 `scratch-line-field` 或 `border-focus-strip`。`inline-alert-rail` 在校验失败时给出图标、文字和斜纹轨，不是 `buzz-rim-flash`，也不是 `quiet-nudge-pill`、`feedback-widget` 或 `coupon-input`。`otp-cell-cascade` 让数字格逐格接上一个短珠，不是 `digit-slot-gate`，也不是 `clay-digit-morph`、`coupon-input` 或 `credit-card-form`。`meter-rule-ticks` 用短计量和规则勾表示口令强度，不是 `strength-segment-fill`，也不是 `stress-band-meter`、`gauge-sentiment-sweep` 或 `hold-fill-commit`。`submit-check-flare` 在保存成功时画一次勾或胶囊，不是 `chime-check-bloom`，也不是 `feedback-widget`、`slide-rail-confirm`、`breath-expand-ring` 或 `charge-target-ring`。错误态同时有图标和文字。没有整页闪红，没有 Web Audio，也没有新依赖。没有使用 GSAP、tldraw 或 WebGL，也没有改首页。减弱动效停在静帧或瞬时切态。离开视口时欢迎环、标签插值、檐口、格间珠、计量和成功闪光都会落到稳态。
+登记在 `Batch 88`。声敏微反馈已占用 `Batch 87`。这是第 82 批调研里的六个表单输入与校验微反馈，全部原创。节奏参考 Mobbin 上的焦点边、浮动标签、行内错误、验证码格、口令规则和提交成功，没有复制代码或素材，也没有移植头。`caret-welcome-ring` 在字段获得焦点时让插入符欢迎一次，并亮起四角或下划线，不是 `echo-focus-twin`、`true-focus`、`spotlight-focus-blur` 或 `buzz-rim-flash`。`float-label-settle` 让标签从占位位置浮起并落定，不是 `placeholder-vanish-input`，也不是 `scratch-line-field`。`inline-alert-rail` 在校验失败时给出图标、文字和斜纹轨，不是 `buzz-rim-flash`，也不是 `quiet-nudge-pill`、`feedback-widget` 或 `coupon-input`。`otp-cell-cascade` 让数字格逐格接上一个短珠，不是 `digit-slot-gate`，也不是 `clay-digit-morph`、`coupon-input` 或 `credit-card-form`。`meter-rule-ticks` 用短计量和规则勾表示口令强度，不是 `strength-segment-fill`，也不是 `gauge-sentiment-sweep` 或 `hold-fill-commit`。`submit-check-flare` 在保存成功时画一次勾或胶囊，不是 `chime-check-bloom`，也不是 `feedback-widget`、`slide-rail-confirm`、`breath-expand-ring` 或 `charge-target-ring`。错误态同时有图标和文字。没有整页闪红，没有 Web Audio，也没有新依赖。没有使用 GSAP、tldraw 或 WebGL，也没有改首页。减弱动效停在静帧或瞬时切态。离开视口时欢迎环、标签插值、檐口、格间珠、计量和成功闪光都会落到稳态。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -533,7 +521,7 @@ Mobbin references: [Meetup Send](https://mobbin.com/screens/7003027d-4d3c-45f6-b
 
 ### 墨渍残屑、按压信标与檐口墨闪
 
-登记在 `Batch 86`。轻量转场已占用 `Batch 85`。这是第 80 批调研里的六个指针微迹和光标反馈，全部原创。节奏参考 Mobbin 上的短墨迹、选中环、控件下软高亮、焦点描边、时间轴预览线和檐口选框，没有复制代码或素材，也没有移植头。`nib-crumb-fade` 只留极少颗短寿命墨渍，不是 `cursor-trail`，也不是 `gravity-image-trail`、`ghost-trail-text` 或 `frost-dot-reveal`。`press-snap-beacon` 在按下时放一圈短促信标，不是 `click-spark`，也不是 `press-squash-tile`、`charge-target-ring` 或 `breath-expand-ring`。`nest-soft-halo` 把光晕贴在当前控件包围盒下，不是 `cursor-follow`，也不是 `spotlight-focus-blur`、`glare-hover` 或 `pointer-tilt-glare`。`echo-focus-twin` 在键盘焦点外加一层很淡的孪生角点，不是 `target-cursor`，也不是 `border-focus-strip`、`presence-name-cursors` 或 `true-focus`。`scrub-ghost-whisk` 只在拖拇指时沿轨道留短幽灵，不是 `wind-streak-scrub`，也不是 `scrub-fog-clear`、`trim-handle-span`、`chapter-dash-seek` 或 `knurl-scrub-dial`。`brim-flick-ink` 在指针进入檐口时划过一道短墨闪，不是 `ink-stroke-draw`，也不是 `sill-gleam-pass`、`tracing-beam`、`glare-hover` 或 `interlock-streak-glow`。装饰层都不接收指针，也不替换系统光标。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL，也没有改首页。减弱动效停在静帧或直接不播。离开视口时残屑、信标、光晕、孪生、幽灵和墨闪都会落到稳态并停帧。
+登记在 `Batch 86`。轻量转场已占用 `Batch 85`。这是第 80 批调研里的六个指针微迹和光标反馈，全部原创。节奏参考 Mobbin 上的短墨迹、选中环、控件下软高亮、焦点描边、时间轴预览线和檐口选框，没有复制代码或素材，也没有移植头。`nib-crumb-fade` 只留极少颗短寿命墨渍，不是 `cursor-trail`，也不是 `gravity-image-trail`、`ghost-trail-text` 或 `frost-dot-reveal`。`press-snap-beacon` 在按下时放一圈短促信标，不是 `click-spark`，也不是 `press-squash-tile`、`charge-target-ring` 或 `breath-expand-ring`。`nest-soft-halo` 把光晕贴在当前控件包围盒下，不是 `cursor-follow`，也不是 `spotlight-focus-blur`、`glare-hover` 或 `pointer-tilt-glare`。`echo-focus-twin` 在键盘焦点外加一层很淡的孪生角点，不是 `target-cursor`，也不是 `presence-name-cursors` 或 `true-focus`。`scrub-ghost-whisk` 只在拖拇指时沿轨道留短幽灵，不是 `wind-streak-scrub`，也不是 `scrub-fog-clear`、`trim-handle-span`、`chapter-dash-seek` 或 `knurl-scrub-dial`。`brim-flick-ink` 在指针进入檐口时划过一道短墨闪，不是 `ink-stroke-draw`，也不是 `sill-gleam-pass`、`tracing-beam`、`glare-hover` 或 `interlock-streak-glow`。装饰层都不接收指针，也不替换系统光标。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL，也没有改首页。减弱动效停在静帧或直接不播。离开视口时残屑、信标、光晕、孪生、幽灵和墨闪都会落到稳态并停帧。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -563,7 +551,7 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 
 ### 章节升起、页边墨迹与阅读书签
 
-登记在 `Batch 84`。物理微交互已占用 `Batch 83`。这是第 78 批调研里的六个滚动叙事，全部原创。阅读节奏参考 Mobbin 上的章节过渡、浅层背景、阅读进度、段落显现、粘性章节标签和页边书签，没有复制代码或素材，也没有移植头。`stanza-rise-enter` 让阅读栏里的一节短升入位后静置，不是 `entrance-presets`，也不是 `scroll-timeline-reveal` 或 `sticky-stack-cards`。`folio-drift-plane` 让正文固定可读，只让背后一层装饰面极轻漂移，不是 `scroll-parallax-layers`，也不是 `parallax` 或 `container-scroll-3d`。`margin-ink-progress` 用竖向页边墨迹和可点刻度表示阅读进度，不是 `scan-rail-progress`，也不是 `curved-scrollbar` 或 `chapter-dash-seek`。`verse-cascade-reveal` 让多段短文越过阈值后逐段显现，不是 `scroll-split-reveal`，也不是 `frost-dot-reveal` 或 `particle-dial-reveal`。`ledge-chapter-chip` 在窄顶栏上切换一枚章节 chip，不是 `sticky-stack-cards`，也不是 `floating-navbar`。`margin-bookmark-notch` 用页边小书签凹口标记读到哪里，不是 `wave-pin-anchor`，也不是 `rail-pin-annotate` 或 `pin-cluster-burst`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL，也没有改首页。减弱动效停在静帧或瞬时切态，减动效下不会继续插值滚动。离开视口时入场、漂移、墨迹、cascade、章节切换和凹口滑动都会落到稳态并停帧。
+登记在 `Batch 84`。物理微交互已占用 `Batch 83`。这是第 78 批调研里的六个滚动叙事，全部原创。阅读节奏参考 Mobbin 上的章节过渡、浅层背景、阅读进度、段落显现、粘性章节标签和页边书签，没有复制代码或素材，也没有移植头。`stanza-rise-enter` 让阅读栏里的一节短升入位后静置，不是 `entrance-presets`，也不是 `scroll-timeline-reveal` 或 `sticky-stack-cards`。`folio-drift-plane` 让正文固定可读，只让背后一层装饰面极轻漂移，不是 `scroll-parallax-layers`，也不是 `parallax` 或 `container-scroll-3d`。`margin-ink-progress` 用竖向页边墨迹和可点刻度表示阅读进度，不是 `curved-scrollbar` 或 `chapter-dash-seek`。`verse-cascade-reveal` 让多段短文越过阈值后逐段显现，不是 `scroll-split-reveal`，也不是 `frost-dot-reveal`。`ledge-chapter-chip` 在窄顶栏上切换一枚章节 chip，不是 `sticky-stack-cards`，也不是 `floating-navbar`。`margin-bookmark-notch` 用页边小书签凹口标记读到哪里，不是 `wave-pin-anchor`，也不是 `rail-pin-annotate` 或 `pin-cluster-burst`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL，也没有改首页。减弱动效停在静帧或瞬时切态，减动效下不会继续插值滚动。离开视口时入场、漂移、墨迹、cascade、章节切换和凹口滑动都会落到稳态并停帧。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -589,7 +577,7 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 
 ### 边距批注、裁决轨与静默提醒
 
-登记在 `Batch 82`。轨钉已占用 `Batch 81`。这是第 76 批调研里的六个交互，全部原创。运动参考 Mobbin 上的侧栏批注、同意驳回、句内提及、diff 窄条、审阅进度和未读角标，没有复制代码或素材，也没有移植头。`margin-note-pop` 在段落旁的边距列展开一张批注卡，不是 `rail-pin-annotate`，也不是 `sticky-note-board` 或 `hotspot-pulse-map`。`verdict-lane-slide` 是同意与驳回的二元裁决轨，不是 `status-rail-hop`。`cite-handle-mark` 只读高亮句内 `@handle`，不是 `mention-textarea`。`hunk-delta-bar` 用窄竖 gutter 表示增减密度，不是 `diff-viewer` 或 `pane-blend-compare`。`signoff-bead-path` 用珠串表示审阅签名进度，不是 `spine-node-march` 或 `scan-rail-progress`。`quiet-nudge-pill` 是角落里呼吸一次就静置的未读 pill，不是 `breath-expand-ring`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL，也没有新增 Button 变体。减弱动效停在终态：批注、裁决、提及、hunk、珠串和未读标记都瞬时切换，没有弹簧、霓虹或弹跳。离开视口时锚点呼吸、提及轮询、当前珠脉冲和未读呼吸都会停下。
+登记在 `Batch 82`。轨钉已占用 `Batch 81`。这是第 76 批调研里的六个交互，全部原创。运动参考 Mobbin 上的侧栏批注、同意驳回、句内提及、diff 窄条、审阅进度和未读角标，没有复制代码或素材，也没有移植头。`margin-note-pop` 在段落旁的边距列展开一张批注卡，不是 `rail-pin-annotate`，也不是 `sticky-note-board` 或 `hotspot-pulse-map`。`verdict-lane-slide` 是同意与驳回的二元裁决轨，不是 `status-rail-hop`。`cite-handle-mark` 只读高亮句内 `@handle`，不是 `mention-textarea`。`hunk-delta-bar` 用窄竖 gutter 表示增减密度，不是 `diff-viewer` 或 `pane-blend-compare`。`signoff-bead-path` 用珠串表示审阅签名进度，不是 `spine-node-march`。`quiet-nudge-pill` 是角落里呼吸一次就静置的未读 pill，不是 `breath-expand-ring`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL，也没有新增 Button 变体。减弱动效停在终态：批注、裁决、提及、hunk、珠串和未读标记都瞬时切换，没有弹簧、霓虹或弹跳。离开视口时锚点呼吸、提及轮询、当前珠脉冲和未读呼吸都会停下。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -615,7 +603,7 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 
 ### 剪辑柄、波形钉与章节轨
 
-登记在 `Batch 80`。位槽已占用 `Batch 79`。这是第 74 批调研里的六个交互，全部原创。运动参考 Mobbin 上的时间线剪柄、波形标记、产品热点、习惯圆点、连胜环和分段播放轨，没有复制代码或素材，也没有移植头。`trim-handle-span` 用左右粗柄改剪辑跨度，中间是 playhead，不是 `filmstrip-frame-pick` 的单帧点选，也不是 `vinyl-clip-window` 或 `wave-clip-window`。`wave-pin-anchor` 在合成波形上点钉吸附并展开短文，不是 `audio-spectrum`，也没有真实音频。`hotspot-pulse-map` 在抽象产品线稿上展开脉冲热点，不是 `hex-zone-hotspots`，也不是 `radial-hotspot-labels`。`dot-scale-matrix` 用圆点半径编码强度，不是 `heatmap-calendar`。`interlock-streak-glow` 把多个进度圆用液体桥连起来依次点亮，不是 `charge-target-ring`。`chapter-dash-seek` 用不等长虚线段跳章，不是 `scan-rail-progress`，也不是 `stage-lane-flow`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL，也没有新增 Button 变体。减弱动效停在终态：剪辑跨度、波形进度、热点标注、圆点焦点、连胜数和章节进度都瞬时切换，没有弹簧、呼吸或自动播放。离开视口时播放、脉冲、微呼吸和外辉都会停下。
+登记在 `Batch 80`。位槽已占用 `Batch 79`。这是第 74 批调研里的六个交互，全部原创。运动参考 Mobbin 上的时间线剪柄、波形标记、产品热点、习惯圆点、连胜环和分段播放轨，没有复制代码或素材，也没有移植头。`trim-handle-span` 用左右粗柄改剪辑跨度，中间是 playhead，不是 `filmstrip-frame-pick` 的单帧点选，也不是 `vinyl-clip-window` 或 `wave-clip-window`。`wave-pin-anchor` 在合成波形上点钉吸附并展开短文，不是 `audio-spectrum`，也没有真实音频。`hotspot-pulse-map` 在抽象产品线稿上展开脉冲热点，不是 `hex-zone-hotspots`，也不是 `radial-hotspot-labels`。`dot-scale-matrix` 用圆点半径编码强度，不是 `heatmap-calendar`。`interlock-streak-glow` 把多个进度圆用液体桥连起来依次点亮，不是 `charge-target-ring`。`chapter-dash-seek` 用不等长虚线段跳章，不是 `stage-lane-flow`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL，也没有新增 Button 变体。减弱动效停在终态：剪辑跨度、波形进度、热点标注、圆点焦点、连胜数和章节进度都瞬时切换，没有弹簧、呼吸或自动播放。离开视口时播放、脉冲、微呼吸和外辉都会停下。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -654,7 +642,7 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 
 ### 路线、透视扭曲与罗盘方位
 
-登记在 `Batch 77`。月相已占用 `Batch 76`。这是第 71 批调研里的六个交互，全部原创。运动参考 Mobbin 上的路线折线、双轴透视、波形剪辑窗、充电目标环、四点梯形和方位罗盘，没有复制代码或素材，也没有移植头。`route-path-scrub` 在抽象折线路途上拖 playhead，读出距离、配速和心率，不是 `ridge-profile-scrub` 的海拔剖面。`skew-axis-warp` 用 X/Y 双轴把整幅栅格做透视扭曲，不是 `balance-plane-puck` 的正交读数盘。`wave-clip-window` 在波形条上拖固定时长的剪辑窗，不是 `vinyl-clip-window` 的黑胶窗，也没有真实音频。`charge-target-ring` 是当前充电弧加单柄目标刻度，不是 `sleep-arc-range` 的双柄区间。`keystone-corner-drag` 拖四点梯形并在角点旁显示圆形放大镜，不是 `eyedrop-loupe-pick` 的取色镜。`bearing-compass-turn` 转罗盘读出方位角和 N/NE 这类方向，不是 `knurl-scrub-dial` 的滚花旋钮。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：路线瞬时改读数，扭曲没有回弹，波形窗不再播放，充电环不再脉冲，透视框没有吸附弹簧，罗盘不再微抖。离开视口时路线自动推进、波形播放、充电脉冲、回零弹簧和罗盘噪声都会停下。
+登记在 `Batch 77`。月相已占用 `Batch 76`。这是第 71 批调研里的六个交互，全部原创。运动参考 Mobbin 上的路线折线、双轴透视、波形剪辑窗、充电目标环、四点梯形和方位罗盘，没有复制代码或素材，也没有移植头。`route-path-scrub` 在抽象折线路途上拖 playhead，读出距离、配速和心率。`skew-axis-warp` 用 X/Y 双轴把整幅栅格做透视扭曲，不是 `balance-plane-puck` 的正交读数盘。`wave-clip-window` 在波形条上拖固定时长的剪辑窗，不是 `vinyl-clip-window` 的黑胶窗，也没有真实音频。`charge-target-ring` 是当前充电弧加单柄目标刻度，不是 `sleep-arc-range` 的双柄区间。`keystone-corner-drag` 拖四点梯形并在角点旁显示圆形放大镜，不是 `eyedrop-loupe-pick` 的取色镜。`bearing-compass-turn` 转罗盘读出方位角和 N/NE 这类方向，不是 `knurl-scrub-dial` 的滚花旋钮。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：路线瞬时改读数，扭曲没有回弹，波形窗不再播放，充电环不再脉冲，透视框没有吸附弹簧，罗盘不再微抖。离开视口时路线自动推进、波形播放、充电脉冲、回零弹簧和罗盘噪声都会停下。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -667,7 +655,7 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 
 ### 月相、睡眠弧与潮位曲线
 
-登记在 `Batch 76`。风纹已占用 `Batch 75`。这是第 70 批调研里的六个交互，全部原创。运动参考 Mobbin 上的月相照度、睡眠双柄环、阶段色道、竖杆混音、二维平衡盘和潮位曲线，没有复制代码或素材，也没有移植头。`phase-illum-scrub` 用月相球体的照度遮罩和相位名跟随日轨，不是 `solar-orbit-scrub` 的太阳立方，也不是 `horizon-sun-scrub` 的地平线天空。`sleep-arc-range` 是 24 小时环上的入睡与醒来双柄，不是 `oscillation-arc-dial` 的单值弧。`stage-lane-flow` 用多道阶段色块和竖向 scrub 读当前阶段，不是 `wind-streak-scrub` 的风纹。`stem-fader-mix` 是多列竖杆推子，不是 `audio-spectrum` 的只读频谱。`balance-plane-puck` 在正交平面上拖 puck 改平衡与前后，不是 `presence-name-cursors`。`tide-curve-scrub` 拖潮位面积曲线读高度和涨落，不是 `ridge-profile-scrub` 的海拔剖面。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：月相瞬时切遮罩，睡眠弧瞬时改读数，阶段线不再微流，推子没有电平微抖，平衡盘没有回中弹簧，潮位不再自动播放。离开视口时月相自动推进、阶段微流、电平微抖、回中弹簧和潮位播放都会停下。
+登记在 `Batch 76`。风纹与探路已占用 `Batch 75`。这是第 70 批调研里的六个交互，全部原创。运动参考 Mobbin 上的月相照度、睡眠双柄环、阶段色道、竖杆混音、二维平衡盘和潮位曲线，没有复制代码或素材，也没有移植头。`phase-illum-scrub` 用月相球体的照度遮罩和相位名跟随日轨，不是 `solar-orbit-scrub` 的太阳立方，也不是 `horizon-sun-scrub` 的地平线天空。`sleep-arc-range` 是 24 小时环上的入睡与醒来双柄，不是 `oscillation-arc-dial` 的单值弧。`stage-lane-flow` 用多道阶段色块和竖向 scrub 读当前阶段，不是 `wind-streak-scrub` 的风纹。`stem-fader-mix` 是多列竖杆推子，不是 `audio-spectrum` 的只读频谱。`balance-plane-puck` 在正交平面上拖 puck 改平衡与前后，不是 `presence-name-cursors`。`tide-curve-scrub` 拖潮位面积曲线读高度和涨落。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：月相瞬时切遮罩，睡眠弧瞬时改读数，阶段线不再微流，推子没有电平微抖，平衡盘没有回中弹簧，潮位不再自动播放。离开视口时月相自动推进、阶段微流、电平微抖、回中弹簧和潮位播放都会停下。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -678,9 +666,9 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 | balance-plane-puck | 原创，灵感来自 Mobbin |
 | tide-curve-scrub | 原创，灵感来自 Mobbin |
 
-### 风纹、探路与应力色带
+### 风纹与探路
 
-登记在 `Batch 75`。地平线已占用 `Batch 74`。这是第 69 批调研里的六个交互，全部原创。运动参考 Mobbin 上的风场时刻、六边形探路、扇形牌面、情绪半圆、海拔剖面和应力色带，没有复制代码或素材，也没有移植头。`wind-streak-scrub` 用矢量场短纹和底部时轴改风向与密度，不是 `wave-background`，也不是 `horizon-sun-scrub`。`hex-trail-claim` 沿单列蜂窝依次认领并显示 explored 百分比，不是 `hex-zone-hotspots`。`fan-deck-pick` 在扇形牌背里点选翻面，不是 `peek-fan-stack`，也不是 `arc-film-carousel`。`gauge-sentiment-sweep` 用半圆色阶和区段标签落针，不是 `oscillation-arc-dial`。`ridge-profile-scrub` 拖海拔脊线读出米数，不是 `scroll-svg-graph`。`stress-band-meter` 用竖轴有机色带显示 LOW、MEDIUM、HIGH，不是 `breath-expand-ring`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：风纹不再流动，蜂窝瞬时点亮，牌面瞬时翻转，指针瞬时跳区，脊线瞬时改读数，色带不再起伏。离开视口时风粒子、自动认领、指针吸附和色带微动都会停下。
+登记在 `Batch 75`。地平线已占用 `Batch 74`。这是第 69 批调研里的四个交互，全部原创。运动参考 Mobbin 上的风场时刻、六边形探路、扇形牌面和情绪半圆，没有复制代码或素材，也没有移植头。`wind-streak-scrub` 用矢量场短纹和底部时轴改风向与密度，不是 `wave-background`，也不是 `horizon-sun-scrub`。`hex-trail-claim` 沿单列蜂窝依次认领并显示 explored 百分比，不是 `hex-zone-hotspots`。`fan-deck-pick` 在扇形牌背里点选翻面，不是 `peek-fan-stack`，也不是 `arc-film-carousel`。`gauge-sentiment-sweep` 用半圆色阶和区段标签落针，不是 `oscillation-arc-dial`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：风纹不再流动，蜂窝瞬时点亮，牌面瞬时翻转，指针瞬时跳区。离开视口时风粒子、自动认领和指针吸附都会停下。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -688,12 +676,10 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 | hex-trail-claim | 原创，灵感来自 Mobbin |
 | fan-deck-pick | 原创，灵感来自 Mobbin |
 | gauge-sentiment-sweep | 原创，灵感来自 Mobbin |
-| ridge-profile-scrub | 原创，灵感来自 Mobbin |
-| stress-band-meter | 原创，灵感来自 Mobbin |
 
 ### 地平线、呼吸环与砌体密度
 
-登记在 `Batch 74`。胶片条已占用 `Batch 73`。这是第 68 批调研里的六个交互，全部原创。运动参考 Mobbin 上的地平线太阳弧、引导呼吸环、具名协同光标、取色放大镜、齿孔票根和密度滑杆砌体，没有复制代码或素材，也没有移植头。`horizon-sun-scrub` 用天空洗色和地平线虚线弧上的太阳改时刻，不是 `solar-orbit-scrub` 的中央立方投影。`breath-expand-ring` 按吸气、停、呼气扩缩同心环，不是 `hold-fill-commit` 的长按确认。`presence-name-cursors` 是多枚具名彩色光标一起漂移，不是 `cursor-follow` 的单指针。`eyedrop-loupe-pick` 拖动放大镜取样并涂满外环，不是 `color-step-rail`。`perforate-ticket-tear` 把 Stub A 拖过齿孔阈值后撕开，不是 `sticker-peel`。`masonry-density-live` 用 Size、Gap、Padding 即时改瀑布列密度，不是 `bento-asymmetric-grid`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：时刻瞬时跳到滑块，呼吸环不再扩缩，光标停在布局位，放大镜不再放大，票根瞬时撕开或复位，砌体间距瞬时落下。离开视口时吸附、呼吸相位、光标漂移和回弹都会停下。
+登记在 `Batch 74`。胶片条已占用 `Batch 73`。这是第 68 批调研里的五个交互，全部原创。运动参考 Mobbin 上的地平线太阳弧、引导呼吸环、具名协同光标、取色放大镜和密度滑杆砌体，没有复制代码或素材，也没有移植头。`horizon-sun-scrub` 用天空洗色和地平线虚线弧上的太阳改时刻，不是 `solar-orbit-scrub` 的中央立方投影。`breath-expand-ring` 按吸气、停、呼气扩缩同心环，不是 `hold-fill-commit` 的长按确认。`presence-name-cursors` 是多枚具名彩色光标一起漂移，不是 `cursor-follow` 的单指针。`eyedrop-loupe-pick` 拖动放大镜取样并涂满外环，不是离散色阶。`masonry-density-live` 用 Size、Gap、Padding 即时改瀑布列密度，不是 `bento-asymmetric-grid`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：时刻瞬时跳到滑块，呼吸环不再扩缩，光标停在布局位，放大镜不再放大，砌体间距瞬时落下。离开视口时吸附、呼吸相位和光标漂移都会停下。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -701,12 +687,11 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 | breath-expand-ring | 原创，灵感来自 Mobbin |
 | presence-name-cursors | 原创，灵感来自 Mobbin |
 | eyedrop-loupe-pick | 原创，灵感来自 Mobbin |
-| perforate-ticket-tear | 原创，灵感来自 Mobbin |
 | masonry-density-live | 原创，灵感来自 Mobbin |
 
 ### 胶片条、滚花拨盘与景深标题
 
-登记在 `Batch 73`。片名年份已占用 `Batch 72`。这是第 67 批调研里的六个交互，全部原创。运动参考 Mobbin 上的封面胶片条、滚花拨盘、弧形胶片走马灯、波形剪辑窗、景深标题和横向海报条，没有复制代码或素材，也没有移植头。`filmstrip-frame-pick` 用横向胶片帧同步大预览，不是 `year-snap-rail` 的年份轨。`knurl-scrub-dial` 让滚花圆柱表面跟手滚动，不是 `barrel-value-wheel` 的数字筒。`arc-film-carousel` 把帧卡排在开弧胶片带上，不是 `curve-focus-rail`。`vinyl-clip-window` 用旋转黑胶和可拖剪辑窗选一段，不是 `audio-spectrum`。`depth-blur-line` 按行索引做景深模糊，不是 `title-year-list`。`border-focus-strip` 给焦点海报加粗描边，不是 `apple-cards-carousel`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：胶片瞬时切帧，拨盘改成滑块，弧带瞬时换焦，黑胶停止旋转，标题只降透明度，海报不再放大。离开视口时吸附、惯性和旋转都会停下。
+登记在 `Batch 73`。片名年份、令牌与模糊计数已占用 `Batch 72`。这是第 67 批调研里的五个交互，全部原创。运动参考 Mobbin 上的封面胶片条、滚花拨盘、弧形胶片走马灯、波形剪辑窗和景深标题，没有复制代码或素材，也没有移植头。`filmstrip-frame-pick` 用横向胶片帧同步大预览，不是 `year-snap-rail` 的年份轨。`knurl-scrub-dial` 让滚花圆柱表面跟手滚动，不是 `barrel-value-wheel` 的数字筒。`arc-film-carousel` 把帧卡排在开弧胶片带上，不是 `curve-focus-rail`。`vinyl-clip-window` 用旋转黑胶和可拖剪辑窗选一段，不是 `audio-spectrum`。`depth-blur-line` 按行索引做景深模糊，不是 `title-year-list`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：胶片瞬时切帧，拨盘改成滑块，弧带瞬时换焦，黑胶停止旋转，标题只降透明度。离开视口时吸附、惯性和旋转都会停下。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -715,37 +700,34 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 | arc-film-carousel | 原创，灵感来自 Mobbin |
 | vinyl-clip-window | 原创，灵感来自 Mobbin |
 | depth-blur-line | 原创，灵感来自 Mobbin |
-| border-focus-strip | 原创，灵感来自 Mobbin |
 
-### 片名年份、油漆轨与模糊计数
+### 片名年份、令牌与模糊计数
 
-登记在 `Batch 72`。日轨与弧形焦点已占用 `Batch 71`。这是第 66 批调研里的六个交互，全部原创。运动参考 Mobbin 上的片名年份列表、合作标志焦点变暗、竖轨彩绘、拖令牌入门、霜点揭数字和计数运动模糊，没有复制代码或素材，也没有移植头。`title-year-list` 是竖排大号标题加年份上标，焦点提亮、邻项变淡，不是 `year-snap-rail` 的横向年份轨，也不是 `curve-focus-rail`。`logo-focus-dim` 是静态几何字标，焦点一枚全亮、其余一起变暗，不是 `logo-marquee` 的跑马灯，也不是 `proximity-scale-grid` 的连续缩放。`paint-lift-rail` 用竖轨手柄把油漆填充从下往上揭开，不是 `slide-rail-confirm` 的横向确认。`drag-token-gate` 把单枚令牌拖进目标圈后解锁 Enter，不是 `seed-slot-drop`，也不是 `drag-lock-escape`。`frost-dot-reveal` 用点阵凝聚揭出 Value，不是 `scrub-fog-clear`。`blur-rep-count` 用纵向运动模糊甩换计数，不是 `clay-digit-morph`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：列表瞬时切焦点，标志瞬时变暗，油漆填充瞬时改高度，令牌改为按钮入槽，霜点改为实心数字，计数瞬时替换。离开视口时惯性、弹簧、点抖动和自动计数都会停下。
+登记在 `Batch 72`。日轨与弧形焦点已占用 `Batch 71`。这是第 66 批调研里的五个交互，全部原创。运动参考 Mobbin 上的片名年份列表、合作标志焦点变暗、拖令牌入门、霜点揭数字和计数运动模糊，没有复制代码或素材，也没有移植头。`title-year-list` 是竖排大号标题加年份上标，焦点提亮、邻项变淡，不是 `year-snap-rail` 的横向年份轨，也不是 `curve-focus-rail`。`logo-focus-dim` 是静态几何字标，焦点一枚全亮、其余一起变暗，不是 `logo-marquee` 的跑马灯，也不是 `proximity-scale-grid` 的连续缩放。`drag-token-gate` 把单枚令牌拖进目标圈后解锁 Enter，不是 `seed-slot-drop`，也不是 `drag-lock-escape`。`frost-dot-reveal` 用点阵凝聚揭出 Value，不是 `scrub-fog-clear`。`blur-rep-count` 用纵向运动模糊甩换计数，不是 `clay-digit-morph`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：列表瞬时切焦点，标志瞬时变暗，令牌改为按钮入槽，霜点改为实心数字，计数瞬时替换。离开视口时惯性、点抖动和自动计数都会停下。
 
 | 组件 | 来源 |
 | --- | --- |
 | title-year-list | 原创，灵感来自 Mobbin |
 | logo-focus-dim | 原创，灵感来自 Mobbin |
-| paint-lift-rail | 原创，灵感来自 Mobbin |
 | drag-token-gate | 原创，灵感来自 Mobbin |
 | frost-dot-reveal | 原创，灵感来自 Mobbin |
 | blur-rep-count | 原创，灵感来自 Mobbin |
 
 ### 日轨、阶段胶囊与弧形焦点
 
-登记在 `Batch 71`。马赛克与金额字号已占用 `Batch 70`。这是第 65 批调研里的六个交互，全部原创。运动参考 Mobbin 上的太阳轨道阴影、直播阶段胶囊、分段强度、横滑换肤、黏土数字和弧形焦点轨，没有复制代码或素材，也没有移植头。`solar-orbit-scrub` 用椭圆轨道上的太阳手柄带动中央圆角立方的投影和 06:00–20:00 时刻，不是 `oscillation-arc-dial` 的数值刻度拨杆。`live-stage-capsule` 在深色胶囊里推进离散阶段，可以收起再展开，不是扫描轨或撤销倒计时。`strength-segment-fill` 让 Passphrase 样本驱动分段填色和清单打勾，不是 `color-step-rail`，也不是现成的密码强度条。`swipe-style-cycle` 只更换同一张卡的皮肤，没过阈值就弹回，不是 `swipe-action-row` 的底层动作钮。`clay-digit-morph` 用纵向挤胀过渡大号数字，不是 `amount-fit-type` 的宽度自适应。`curve-focus-rail` 让左侧标签沿圆弧进入焦点，右侧媒体跟着换，不是 `barrel-value-wheel`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：轨道改成更早和更晚，阶段瞬时切换，分段瞬时填满，换肤改成按钮，数字瞬时替换，弧轨改成平铺列表。离开视口时弹簧、自动推进、回弹、挤胀和惯性帧都会停下。
+登记在 `Batch 71`。马赛克与金额字号已占用 `Batch 70`。这是第 65 批调研里的五个交互，全部原创。运动参考 Mobbin 上的太阳轨道阴影、直播阶段胶囊、分段强度、黏土数字和弧形焦点轨，没有复制代码或素材，也没有移植头。`solar-orbit-scrub` 用椭圆轨道上的太阳手柄带动中央圆角立方的投影和 06:00–20:00 时刻，不是 `oscillation-arc-dial` 的数值刻度拨杆。`live-stage-capsule` 在深色胶囊里推进离散阶段，可以收起再展开，不是扫描轨或撤销倒计时。`strength-segment-fill` 让 Passphrase 样本驱动分段填色和清单打勾，不是色阶选择，也不是现成的密码强度条。`clay-digit-morph` 用纵向挤胀过渡大号数字，不是 `amount-fit-type` 的宽度自适应。`curve-focus-rail` 让左侧标签沿圆弧进入焦点，右侧媒体跟着换，不是 `barrel-value-wheel`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：轨道改成更早和更晚，阶段瞬时切换，分段瞬时填满，数字瞬时替换，弧轨改成平铺列表。离开视口时弹簧、自动推进、挤胀和惯性帧都会停下。
 
 | 组件 | 来源 |
 | --- | --- |
 | solar-orbit-scrub | 原创，灵感来自 Mobbin |
 | live-stage-capsule | 原创，灵感来自 Mobbin |
 | strength-segment-fill | 原创，灵感来自 Mobbin |
-| swipe-style-cycle | 原创，灵感来自 Mobbin |
 | clay-digit-morph | 原创，灵感来自 Mobbin |
 | curve-focus-rail | 原创，灵感来自 Mobbin |
 
 ### 马赛克、滑轨与金额字号
 
-登记在 `Batch 70`。编号条与散落照片已占用 `Batch 69`。这是第 64 批调研里的六个交互，全部原创。运动参考 Mobbin 上的品牌格交错翻转、像素色流标题、滑轨确认、色卡换面漆、撤销倒计时环和金额自适应字号，没有复制代码或素材，也没有移植头。`mosaic-tile-flip` 是规则网格瓦片按对角线翻转或错落入场，不是 `bento-asymmetric-grid` 的不等分放大格。`pixel-stream-morph` 把短词栅格成像素蒙版，色带在字面里流，不是 `pixel-transition` 的整图溶解。`slide-rail-confirm` 要拇指滑到阈值才确认，没到就弹回，成功后停在对勾直到 Reset，不是 `slide-to-confirm` 松手归零，也不是 `swipe-action-row` 或 `hold-fill-commit`。`finish-swatch-morph` 用底部色卡切换同一块产品剪影的色泽，不是 `tab-media-swap` 的左表右媒。`undo-countdown-ring` 在提交后给出带环倒计时的撤销，归零后锁定，不是长按提交。`amount-fit-type` 让货币金额随位数在容器里缩小或回到上限，不是 `barrel-value-wheel`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：瓦片瞬时出现，像素字静止，滑轨改成一键确认，色卡瞬时切换，撤销环改成静态秒数，金额字号瞬时落下。离开视口时色流、入场、回弹和倒计时帧都会停下。
+登记在 `Batch 70`。编号条与散落照片已占用 `Batch 69`。这是第 64 批调研里的六个交互，全部原创。运动参考 Mobbin 上的品牌格交错翻转、像素色流标题、滑轨确认、色卡换面漆、撤销倒计时环和金额自适应字号，没有复制代码或素材，也没有移植头。`mosaic-tile-flip` 是规则网格瓦片按对角线翻转或错落入场，不是 `bento-asymmetric-grid` 的不等分放大格。`pixel-stream-morph` 把短词栅格成像素蒙版，色带在字面里流，不是 `pixel-transition` 的整图溶解。`slide-rail-confirm` 要拇指滑到阈值才确认，没到就弹回，成功后停在对勾直到 Reset，不是 `slide-to-confirm` 松手归零，也不是 `hold-fill-commit`。`finish-swatch-morph` 用底部色卡切换同一块产品剪影的色泽，不是 `tab-media-swap` 的左表右媒。`undo-countdown-ring` 在提交后给出带环倒计时的撤销，归零后锁定，不是长按提交。`amount-fit-type` 让货币金额随位数在容器里缩小或回到上限，不是 `barrel-value-wheel`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：瓦片瞬时出现，像素字静止，滑轨改成一键确认，色卡瞬时切换，撤销环改成静态秒数，金额字号瞬时落下。离开视口时色流、入场、回弹和倒计时帧都会停下。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -758,7 +740,7 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 
 ### 编号条、表媒与散落照片
 
-登记在 `Batch 69`。放大镜与墨线已占用 `Batch 68`。这是第 63 批调研里的六个交互，全部原创。运动参考 Mobbin 上的编号水平条、左表右媒、词块入槽、弧角拨杆、拼图滑块和散落照片拖动，没有复制代码或素材，也没有移植头。`strip-step-expand` 是水平编号条，折叠时标题竖排，展开时占宽，不是 `shared-layout-expand` 的共享布局放大卡。`tab-media-swap` 是左侧特性列表配右侧媒体交叉切换，不是前后擦除，也不是作品集横卡。`seed-slot-drop` 把词块拖进或点进固定空槽，填满后有一记脉冲，不是 `physics-dropzone` 的自由落区。`oscillation-arc-dial` 沿弧轨拖拇指，松手弹簧振荡后吸附刻度，不是 `particle-dial-reveal`，也不是 `barrel-value-wheel` 或 `ruler-tick-scrub`。`puzzle-slide-fit` 让拼图块跟着底滑块走，对齐缺口才成功，不是 `before-after-wipe`。`scatter-photo-drag` 是散落倾斜的占位照片，可以自由拖动并带一点惯性，不是 `peek-fan-stack`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：编号条瞬时切换，媒体不再交叉淡入并关掉自动播放，词块改为点选，弧拨不再振荡，拼图改成一键对齐，照片拖动不再惯性。离开视口时自动播放、弹簧和惯性帧都会停下。
+登记在 `Batch 69`。放大镜与墨线已占用 `Batch 68`。这是第 63 批调研里的六个交互，全部原创。运动参考 Mobbin 上的编号水平条、左表右媒、词块入槽、弧角拨杆、拼图滑块和散落照片拖动，没有复制代码或素材，也没有移植头。`strip-step-expand` 是水平编号条，折叠时标题竖排，展开时占宽，不是 `shared-layout-expand` 的共享布局放大卡。`tab-media-swap` 是左侧特性列表配右侧媒体交叉切换，不是前后擦除，也不是作品集横卡。`seed-slot-drop` 把词块拖进或点进固定空槽，填满后有一记脉冲，不是 `physics-dropzone` 的自由落区。`oscillation-arc-dial` 沿弧轨拖拇指，松手弹簧振荡后吸附刻度，不是 `barrel-value-wheel` 或 `ruler-tick-scrub`。`puzzle-slide-fit` 让拼图块跟着底滑块走，对齐缺口才成功，不是 `before-after-wipe`。`scatter-photo-drag` 是散落倾斜的占位照片，可以自由拖动并带一点惯性，不是 `peek-fan-stack`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：编号条瞬时切换，媒体不再交叉淡入并关掉自动播放，词块改为点选，弧拨不再振荡，拼图改成一键对齐，照片拖动不再惯性。离开视口时自动播放、弹簧和惯性帧都会停下。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -771,7 +753,7 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 
 ### 放大镜、年份轨与墨线
 
-登记在 `Batch 68`。马赛克与乱码已占用 `Batch 67`。这是第 62 批调研里的六个交互，全部原创。运动参考 Mobbin 上的有机放大遮罩、年份吸附轨、刻度里程碑、窥视扇叠、滚筒选值和路径描边，没有复制代码或素材，也没有移植头。`blob-zoom-lens` 用锯齿 blob 遮罩放大同一张色块，不是 `scrub-fog-clear` 的擦雾，也不是 `spotlight-focus-blur` 的圆形聚光。`year-snap-rail` 让竖直年份吸附到中线并切换旁侧文案，不是 `scroll-timeline-reveal`。`ruler-tick-scrub` 是主次刻度的水平里程碑尺，不是 `color-step-rail` 的色采样，也不是 `scan-rail-progress`。`peek-fan-stack` 在单张卡里扇开左右背卡，不是 `apple-cards-carousel` 或 `card-toss-stack`。`barrel-value-wheel` 用透视滚筒选值，不是 `particle-dial-reveal`。`ink-stroke-draw` 用 SVG 描边写出标记，不是 `kinetic-scramble-text`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：放大镜改成静止圆，年份立刻切换，刻度只留按钮，扇叠不再张开，滚筒改成选择框，描边直接显示终稿。离开视口时形变、惯性和描边帧都会停下。
+登记在 `Batch 68`。马赛克与乱码已占用 `Batch 67`。这是第 62 批调研里的六个交互，全部原创。运动参考 Mobbin 上的有机放大遮罩、年份吸附轨、刻度里程碑、窥视扇叠、滚筒选值和路径描边，没有复制代码或素材，也没有移植头。`blob-zoom-lens` 用锯齿 blob 遮罩放大同一张色块，不是 `scrub-fog-clear` 的擦雾，也不是 `spotlight-focus-blur` 的圆形聚光。`year-snap-rail` 让竖直年份吸附到中线并切换旁侧文案，不是 `scroll-timeline-reveal`。`ruler-tick-scrub` 是主次刻度的水平里程碑尺，不是色采样。`peek-fan-stack` 在单张卡里扇开左右背卡，不是 `apple-cards-carousel` 或 `card-toss-stack`。`barrel-value-wheel` 用透视滚筒选值。`ink-stroke-draw` 用 SVG 描边写出标记，不是 `kinetic-scramble-text`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：放大镜改成静止圆，年份立刻切换，刻度只留按钮，扇叠不再张开，滚筒改成选择框，描边直接显示终稿。离开视口时形变、惯性和描边帧都会停下。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -784,7 +766,7 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 
 ### 马赛克、作品集与按住提交
 
-登记在 `Batch 67`。叠卡与翻页已占用 `Batch 66`。这是第 61 批调研里的六个交互，全部原创。运动参考 Mobbin 上的不等分功能格、作品集轮播、按住填环、拖锁出圈、前后对照擦拭和乱码落定，没有复制代码或素材，也没有移植头。`bento-asymmetric-grid` 用跨列格子做马赛克，聚焦时放大并压暗邻居，不是 `sticky-grid-scroll` 的错位网格，也不是 `glass-feature-trio`。`case-study-carousel` 是平面作品集，主卡居中、两侧窥视，不是 `apple-cards-carousel` 的三维封面流。`hold-fill-commit` 要按住圆环或底条涨满才提交，松手回落，不是 `scan-rail-progress` 的扫描轨。`drag-lock-escape` 把锁拖出安全圆才解锁。`before-after-wipe` 在同一画幅里拖竖向手柄擦出前后两层。`kinetic-scramble-text` 让一句文案逐字乱码再落定，不是 `letter-glitch-wall`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：网格不再缩放，轮播瞬时切卡，按住改成点一次提交，锁改成 Unlock，对照改成两个按钮，乱码直接显示终稿。离开视口时填环、回弹和乱码帧都会停下。
+登记在 `Batch 67`。叠卡、热区与轨道已占用 `Batch 66`。这是第 61 批调研里的六个交互，全部原创。运动参考 Mobbin 上的不等分功能格、作品集轮播、按住填环、拖锁出圈、前后对照擦拭和乱码落定，没有复制代码或素材，也没有移植头。`bento-asymmetric-grid` 用跨列格子做马赛克，聚焦时放大并压暗邻居，不是 `sticky-grid-scroll` 的错位网格，也不是 `glass-feature-trio`。`case-study-carousel` 是平面作品集，主卡居中、两侧窥视，不是 `apple-cards-carousel` 的三维封面流。`hold-fill-commit` 要按住圆环或底条涨满才提交，松手回落。`drag-lock-escape` 把锁拖出安全圆才解锁。`before-after-wipe` 在同一画幅里拖竖向手柄擦出前后两层。`kinetic-scramble-text` 让一句文案逐字乱码再落定，不是 `letter-glitch-wall`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：网格不再缩放，轮播瞬时切卡，按住改成点一次提交，锁改成 Unlock，对照改成两个按钮，乱码直接显示终稿。离开视口时填环、回弹和乱码帧都会停下。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -795,9 +777,9 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 | before-after-wipe | 原创，灵感来自 Mobbin |
 | kinetic-scramble-text | 原创，灵感来自 Mobbin |
 
-### 叠卡、热区与翻页
+### 叠卡、热区与轨道
 
-登记在 `Batch 66`。色阶与虹彩边已占用 `Batch 65`。这是第 60 批调研里的六个交互，全部原创。运动参考 Mobbin 上的钉住叠卡、玻璃三列、地图热区、轨道动作、扫描进度和翻页卷曲，没有复制代码或素材，也没有移植头。`sticky-stack-cards` 在滚动时把当前卡片钉住并缩小旋转，下一张从下方顶上来，不是 `sticky-grid-scroll` 的网格错位。`glass-feature-trio` 是固定三列磨砂卡，各自带色块，键盘可以 Tab 过去，不是单张 `glass-card`。`hex-zone-hotspots` 在抽象平面上放六边形热区，点选后弹出详情，Esc 收起，没有地图 SDK。`orbital-action-ring` 从锚点弹出虚线圆轨道上的动作，方向键沿环移动。`scan-rail-progress` 在遮罩里来回扫描，可以自动走完，也可以按住才涨。`page-curl-turn` 从右下角卷曲翻到下一页，不是撕贴纸，也不是三维翻转。没有新增依赖，没有使用 GSAP、tldraw、WebGL 或地图 SDK。减弱动效停在终态：叠卡改成静止竖列，玻璃不再抬起，热区不再脉冲，轨道改成竖向列表，扫描改成一次完成，翻页不再卷曲。离开视口时滚动监听、脉冲和扫描帧都会停下。
+登记在 `Batch 66`。刮开、擦雾与虹彩边已占用 `Batch 65`。这是第 60 批调研里的四个交互，全部原创。运动参考 Mobbin 上的钉住叠卡、玻璃三列、地图热区和轨道动作，没有复制代码或素材，也没有移植头。`sticky-stack-cards` 在滚动时把当前卡片钉住并缩小旋转，下一张从下方顶上来，不是 `sticky-grid-scroll` 的网格错位。`glass-feature-trio` 是固定三列磨砂卡，各自带色块，键盘可以 Tab 过去，不是单张 `glass-card`。`hex-zone-hotspots` 在抽象平面上放六边形热区，点选后弹出详情，Esc 收起，没有地图 SDK。`orbital-action-ring` 从锚点弹出虚线圆轨道上的动作，方向键沿环移动。没有新增依赖，没有使用 GSAP、tldraw、WebGL 或地图 SDK。减弱动效停在终态：叠卡改成静止竖列，玻璃不再抬起，热区不再脉冲，轨道改成竖向列表。离开视口时滚动监听和脉冲都会停下。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -805,25 +787,20 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 | glass-feature-trio | 原创，灵感来自 Mobbin |
 | hex-zone-hotspots | 原创，灵感来自 Mobbin |
 | orbital-action-ring | 原创，灵感来自 Mobbin |
-| scan-rail-progress | 原创，灵感来自 Mobbin |
-| page-curl-turn | 原创，灵感来自 Mobbin |
 
-### 色阶、刮开与虹彩边
+### 刮开、擦雾与虹彩边
 
-登记在 `Batch 65`。跳跃与评分已占用 `Batch 64`。这是第 59 批调研里的六个交互，全部原创。运动参考 Mobbin 上的色阶轨、刮开奖励、横滑动作、粒子拨盘、擦雾开场和虹彩描边，没有复制代码或素材，也没有移植头。`color-step-rail` 是横向色阶，拖动或方向键步进，活动色块弹起后可以复制 hex 或 OKLCH。`scratch-line-field` 用指针路径擦掉不透明箔，过了阈值才揭开。`swipe-action-row` 把一行横向拖出稍后、归档和删除，Alt 加方向键也能打开，不是 `drag-rate-tiles` 的整卡评分，也不是只有一个动作。`particle-dial-reveal` 拖动半圆拨盘，数字由粒子聚合成形，不是滚轮，也不是弧形仪表。`scrub-fog-clear` 擦掉盖在内容上的模糊，不是刮奖箔，也不是 `spotlight-focus-blur` 的聚光。`iridescent-edge-card` 只让描边跟着指针角度走，卡面不动，不是整卡全息，也不是单色跑光。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：色块不再弹起，箔层改成一次揭开，行内直接露出动作，拨盘只留静止数字，雾层关掉，描边不再跟随。离开视口时粒子帧停止。
+登记在 `Batch 65`。跳跃、裂开与聚光已占用 `Batch 64`。这是第 59 批调研里的三个交互，全部原创。运动参考 Mobbin 上的刮开奖励、擦雾开场和虹彩描边，没有复制代码或素材，也没有移植头。`scratch-line-field` 用指针路径擦掉不透明箔，过了阈值才揭开。`scrub-fog-clear` 擦掉盖在内容上的模糊，不是刮奖箔，也不是 `spotlight-focus-blur` 的聚光。`iridescent-edge-card` 只让描边跟着指针角度走，卡面不动，不是整卡全息，也不是单色跑光。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：箔层改成一次揭开，雾层关掉，描边不再跟随。
 
 | 组件 | 来源 |
 | --- | --- |
-| color-step-rail | 原创，灵感来自 Mobbin |
 | scratch-line-field | 原创，灵感来自 Mobbin |
-| swipe-action-row | 原创，灵感来自 Mobbin |
-| particle-dial-reveal | 原创，灵感来自 Mobbin |
 | scrub-fog-clear | 原创，灵感来自 Mobbin |
 | iridescent-edge-card | 原创，灵感来自 Mobbin |
 
-### 跳跃、裂开与评分
+### 跳跃、裂开与聚光
 
-登记在 `Batch 64`。柔光首页已占用 `Batch 63`。这是第 58 批调研里的六个交互，全部原创。运动参考 Mobbin 上的空格跳跃、滚动裂开、竖条错位、放射标签、聚光读字和拖动评分，没有复制代码或素材，也没有移植头。`space-jump-hero` 在聚焦后用空格或按钮让角色跳起，重力改变回落，不是滚动入场。`scroll-split-reveal` 把封面沿横缝分成上下两半再露出正文，不是 `scroll-parallax-layers` 的多层视差。`slice-shift-text` 把一句标题切成竖条再对齐，不是 `hero-text-stagger` 的按词出现。`radial-hotspot-labels` 用放射线连接可展开的标签，方向键能移动焦点。`spotlight-focus-blur` 让聚光区里的文字变清晰，不是 `mesh-glow-bg` 的背景色块。`drag-rate-tiles` 把卡片拖进左右落区并弹出，左右方向键也能评分，不是 `rubber-band-drag`。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：跳跃不再位移，封面直接打开，标题不再错开，标签展开没有过渡，句子保持清晰，评分立刻生效。离开视口时连续动画和滚动监听暂停。
+登记在 `Batch 64`。柔光首页已占用 `Batch 63`。这是第 58 批调研里的五个交互，全部原创。运动参考 Mobbin 上的空格跳跃、滚动裂开、竖条错位、放射标签和聚光读字，没有复制代码或素材，也没有移植头。`space-jump-hero` 在聚焦后用空格或按钮让角色跳起，重力改变回落，不是滚动入场。`scroll-split-reveal` 把封面沿横缝分成上下两半再露出正文，不是 `scroll-parallax-layers` 的多层视差。`slice-shift-text` 把一句标题切成竖条再对齐，不是 `hero-text-stagger` 的按词出现。`radial-hotspot-labels` 用放射线连接可展开的标签，方向键能移动焦点。`spotlight-focus-blur` 让聚光区里的文字变清晰，不是 `mesh-glow-bg` 的背景色块。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：跳跃不再位移，封面直接打开，标题不再错开，标签展开没有过渡，句子保持清晰。离开视口时连续动画和滚动监听暂停。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -832,11 +809,10 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 | slice-shift-text | 原创，灵感来自 Mobbin |
 | radial-hotspot-labels | 原创，灵感来自 Mobbin |
 | spotlight-focus-blur | 原创，灵感来自 Mobbin |
-| drag-rate-tiles | 原创，灵感来自 Mobbin |
 
 ### 滚动分层与入场预设
 
-登记在 `Batch 63`。扭转入场与指针眩光已占用 `Batch 62`。这是第 57 批调研里的三个首页效果，全部原创。运动参考 Mobbin 营销首页的滚动分层、标志循环和入场预设，没有复制代码或素材，也没有移植头。`scroll-parallax-layers` 让背景、中景和前景按不同速率跟着滚动位移，粗指针会把幅度减半。`logo-marquee` 是横向无缝循环，悬停或聚焦可以暂停，标志文字不靠悬停才出现，和 `logos-carousel` 的分组轮换不同。`entrance-presets` 是包住任意子元素的命名入场，不是 `twist-in-card` 那种固定卡片壳。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：视差不再位移，标志排成静止的一行，入场直接出现。离开视口时连续动画暂停。
+登记在 `Batch 63`。抬起光环与指针眩光已占用 `Batch 62`。这是第 57 批调研里的三个首页效果，全部原创。运动参考 Mobbin 营销首页的滚动分层、标志循环和入场预设，没有复制代码或素材，也没有移植头。`scroll-parallax-layers` 让背景、中景和前景按不同速率跟着滚动位移，粗指针会把幅度减半。`logo-marquee` 是横向无缝循环，悬停或聚焦可以暂停，标志文字不靠悬停才出现，和 `logos-carousel` 的分组轮换不同。`entrance-presets` 是包住任意子元素的命名入场，不是固定卡片壳。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态：视差不再位移，标志排成静止的一行，入场直接出现。离开视口时连续动画暂停。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -844,13 +820,12 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 | logo-marquee | 原创，灵感来自 Mobbin |
 | entrance-presets | 原创，灵感来自 Mobbin |
 
-### 扭转入场与指针眩光
+### 抬起光环与指针眩光
 
-登记在 `Batch 62`。图标动作与波载已占用 `Batch 61`。五项全部原创，运动参考 Mobbin 上的产品卡片，没有复制代码或素材，也没有移植头。`twist-in-card` 是单卡的缩放、绕 Z 轴旋转和下移一起到位。`hover-lift-glow` 在可调抬起之外有主题色光环，粗指针改为按下缩放，和 `hover-lift`、`glow-hover` 不是同一个组件。`flip-reveal-card` 用点击和键盘翻转，不是 `flip-card` 的悬停翻转。`hover-overlay-reveal` 在媒体上压暗并浮出行动按钮，触屏第一次点开遮罩，第二次跟随链接或收起。`pointer-tilt-glare` 在倾斜上加跟随指针的眩光，粗指针和减弱动效关掉倾斜和眩光，和 `tilt`、`glare-hover` 不是同一个组件。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态。入场只在进入视口后播放，离开视口时暂停。
+登记在 `Batch 62`。图标动作与波载已占用 `Batch 61`。四项全部原创，运动参考 Mobbin 上的产品卡片，没有复制代码或素材，也没有移植头。`hover-lift-glow` 在可调抬起之外有主题色光环，粗指针改为按下缩放，和 `hover-lift`、`glow-hover` 不是同一个组件。`flip-reveal-card` 用点击和键盘翻转，不是 `flip-card` 的悬停翻转。`hover-overlay-reveal` 在媒体上压暗并浮出行动按钮，触屏第一次点开遮罩，第二次跟随链接或收起。`pointer-tilt-glare` 在倾斜上加跟随指针的眩光，粗指针和减弱动效关掉倾斜和眩光，和 `tilt`、`glare-hover` 不是同一个组件。没有新增依赖，没有使用 GSAP、tldraw 或 WebGL。减弱动效停在终态。入场只在进入视口后播放，离开视口时暂停。
 
 | 组件 | 来源 |
 | --- | --- |
-| twist-in-card | 原创，灵感来自 Mobbin |
 | hover-lift-glow | 原创，灵感来自 Mobbin |
 | flip-reveal-card | 原创，灵感来自 Mobbin |
 | hover-overlay-reveal | 原创，灵感来自 Mobbin |
@@ -925,7 +900,7 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 
 ### 键入爆炸、色带与持键
 
-登记在 `Batch 55`。摇杆已占用 `Batch 54`。`exploding-input`、`flow-button`、`logos-carousel`、`bars-spinner`、`band-wave-text`、`fallback-avatar` 移植自 Spell UI（MIT，Copyright (c) 2025 Spell UI）。`glow-divider`、`verify-badge` 移植自 Sera UI（MIT，Copyright (c) 2025 Sera UI）。`invalid-shake`、`held-keys` 移植自 HextaUI（MIT，Copyright (c) 2026 Preet Suthar）。`framer-motion` 改成 `motion/react` 的写法没有引入运行时。`@tabler/icons-react` 没有使用。`clsx` 与 `twMerge` 改成 `cn`。HextaUI 的动效判断改成共享的 `usePrefersReducedMotion`。`fallback-avatar` 不用 WebGL，按名字画 CSS 渐变。键入爆炸是输入框光标处的粒子，和消息气泡 `text-explode` 不同。标志轮换按组纵向交错，和 `section-logo-cloud` 不同。色带从文字底部扫过，和 `gradient-text`、`text-shimmer-wave` 不同。发光分隔线是一条线，和 `glowing-edge`、`glow-effect` 不同。颜色控件使用主题变量。没有新增依赖，没有使用 GSAP、tldraw、three 或 WebGL。减弱动效停在终态。离开视口时连续动画暂停，回到视口再继续。
+登记在 `Batch 55`。摇杆已占用 `Batch 54`。`exploding-input`、`flow-button`、`logos-carousel`、`bars-spinner`、`band-wave-text`、`fallback-avatar` 移植自 Spell UI（MIT，Copyright (c) 2025 Spell UI）。`glow-divider`、`verify-badge` 移植自 Sera UI（MIT，Copyright (c) 2025 Sera UI）。`invalid-shake`、`held-keys` 移植自 HextaUI（MIT，Copyright (c) 2026 Preet Suthar）。`framer-motion` 改成 `motion/react` 的写法没有引入运行时。`@tabler/icons-react` 没有使用。`clsx` 与 `twMerge` 改成 `cn`。HextaUI 的动效判断改成共享的 `usePrefersReducedMotion`。`fallback-avatar` 不用 WebGL，按名字画 CSS 渐变。键入爆炸是输入框光标处的粒子，和消息气泡 `text-explode` 不同。标志轮换按组纵向交错。色带从文字底部扫过，和 `gradient-text`、`text-shimmer-wave` 不同。发光分隔线是一条线，和 `glowing-edge`、`glow-effect` 不同。颜色控件使用主题变量。没有新增依赖，没有使用 GSAP、tldraw、three 或 WebGL。减弱动效停在终态。离开视口时连续动画暂停，回到视口再继续。
 
 | 组件 | 来源 |
 | --- | --- |
@@ -1243,14 +1218,12 @@ Mobbin references: [Canva transitions](https://mobbin.com/flows/2b0fafb0-91e4-4b
 | --- | --- |
 | folder-stack | 原创 |
 
-### 上传与回应
+### 回应
 
-登记在 `Batch 50`。上一批文件夹扇形已占用 `Batch 49`。`upload-orbit`、`empty-state-scene`、`reaction-tray` 是原创实现，不是移植。没有新增依赖。减弱动效时文件停在完成的一行、插画保持静止、表情计数立刻更新，不再绕圈、漂浮或弹出。
+登记在 `Batch 50`。上一批文件夹扇形已占用 `Batch 49`。`reaction-tray` 是原创实现，不是移植。没有新增依赖。减弱动效时表情计数立刻更新，不再弹出。
 
 | 组件 | 来源 |
 | --- | --- |
-| upload-orbit | 原创 |
-| empty-state-scene | 原创 |
 | reaction-tray | 原创 |
 
 ### 色相波浪、杠杆开关与验证码

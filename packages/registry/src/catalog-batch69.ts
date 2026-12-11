@@ -94,7 +94,7 @@ export const batch69MicroComponents: ComponentMeta[] = [
     batch: 69,
     title: "Oscillation Arc Dial",
     description:
-      "原创。半圆刻度上拖拇指改强度，松手后弹簧振荡一两下，再吸到最近的刻度。左右方向键按步进增减。这不是 particle-dial-reveal 的粒子环，也不是 barrel-value-wheel 的纵滚筒，更不是 ruler-tick-scrub 的水平尺。减弱动效松手就吸住，不再振荡，并多出加减按钮。离开视口后振荡帧停止。",
+      "原创。半圆刻度上拖拇指改强度，松手后弹簧振荡一两下，再吸到最近的刻度。左右方向键按步进增减。这不是 barrel-value-wheel 的纵滚筒，也不是 ruler-tick-scrub 的水平尺。减弱动效松手就吸住，不再振荡，并多出加减按钮。离开视口后振荡帧停止。",
     layer: "effect",
     effectCategory: "micro",
     source: "original",

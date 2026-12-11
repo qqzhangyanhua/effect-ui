@@ -2,7 +2,6 @@
 
 import { LatticeLoader } from "../ui/lattice-loader"
 import { PulseHeart } from "../ui/pulse-heart"
-import { WarmTooltip } from "../ui/warm-tooltip"
 
 export function PulseHeartDemo({
   size = 28,
@@ -42,28 +41,6 @@ export function LatticeLoaderDemo({
   return (
     <div className="flex items-center justify-center p-10">
       <LatticeLoader rows={rows} cols={cols} speed={speed} color={color} size={size} gap={gap} />
-    </div>
-  )
-}
-
-export function WarmTooltipDemo({
-  delay = 200,
-  side = "top",
-  glow = true,
-  intensity,
-}: {
-  delay?: number
-  side?: "top" | "right" | "bottom" | "left"
-  glow?: boolean
-  intensity?: number
-} = {}) {
-  return (
-    <div className="flex items-center justify-center p-16">
-      <WarmTooltip content="软光提示" delay={delay} side={side} glow={glow} intensity={intensity}>
-        <button type="button" className="rounded-md border px-3 py-1.5 text-sm">
-          悬停查看
-        </button>
-      </WarmTooltip>
     </div>
   )
 }

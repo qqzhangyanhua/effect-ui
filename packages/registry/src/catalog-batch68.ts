@@ -67,7 +67,7 @@ export const batch68ShowcaseComponents: ComponentMeta[] = [
     batch: 68,
     title: "Ruler Tick Scrub",
     description:
-      "原创。水平刻度尺有主刻度和次刻度，拖动后吸附到最近的里程碑，下面的日期和说明跟着换。左右方向键和两侧按钮也能步进。这不是 color-step-rail 的色采样，也不是 scan-rail-progress 的遮罩扫描。减弱动效只留按钮和方向键切换，拖动不再带动尺子。",
+      "原创。水平刻度尺有主刻度和次刻度，拖动后吸附到最近的里程碑，下面的日期和说明跟着换。左右方向键和两侧按钮也能步进。这不是色采样。减弱动效只留按钮和方向键切换，拖动不再带动尺子。",
     layer: "effect",
     effectCategory: "showcase",
     source: "original",
@@ -125,7 +125,7 @@ export const batch68MicroComponents: ComponentMeta[] = [
     batch: 68,
     title: "Barrel Value Wheel",
     description:
-      "原创。竖直滚筒选一个数值，正中间最大，上下按圆柱透视变淡变小，松手吸附。方向键和滚轮步进，快拖会带一点惯性。这不是 particle-dial-reveal 的粒子拨盘，也不是轨道动作环或翻牌字。减弱动效改成选择框和上下按钮，不再透视。离开视口后惯性帧停止。",
+      "原创。竖直滚筒选一个数值，正中间最大，上下按圆柱透视变淡变小，松手吸附。方向键和滚轮步进，快拖会带一点惯性。这不是轨道动作环或翻牌字。减弱动效改成选择框和上下按钮，不再透视。离开视口后惯性帧停止。",
     layer: "effect",
     effectCategory: "micro",
     source: "original",

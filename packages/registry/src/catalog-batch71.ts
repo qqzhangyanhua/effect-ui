@@ -1,6 +1,6 @@
 import type { ComponentMeta, PropDoc } from "./catalog"
 
-/** 第 65 批调研，catalog batch 71。六个原创交互，灵感来自 Mobbin，没有移植头。 */
+/** 第 65 批调研，catalog batch 71。五个原创交互，灵感来自 Mobbin，没有移植头。 */
 const className: PropDoc = {
   name: "className",
   type: "string",
@@ -39,7 +39,7 @@ export const batch71MicroComponents: ComponentMeta[] = [
     batch: 71,
     title: "Live Stage Capsule",
     description:
-      "原创。深色胶囊里放状态文案和离散阶段节点，可以收成窄条再展开。Next stage、节点和方向键都会推进，到最后一阶段停住。这是胶囊里的阶段，不是 scan-rail-progress 的框边扫描，也不是撤销倒计时或长按填环。减弱动效瞬时切换和展开。离开视口后自动推进停止。",
+      "原创。深色胶囊里放状态文案和离散阶段节点，可以收成窄条再展开。Next stage、节点和方向键都会推进，到最后一阶段停住。这是胶囊里的阶段，不是撤销倒计时或长按填环。减弱动效瞬时切换和展开。离开视口后自动推进停止。",
     layer: "effect",
     effectCategory: "micro",
     source: "original",
@@ -65,7 +65,7 @@ export const batch71MicroComponents: ComponentMeta[] = [
     batch: 71,
     title: "Strength Segment Fill",
     description:
-      "原创。Passphrase 样本文字变长或变复杂时，分段条按分数填色，下面的清单从图叉变成对勾。Weak、Medium、Strong 是预设，也可以直接打字。这是派生出来的强度反馈，不是 color-step-rail 的色阶选择，也不是金额字号。减弱动效瞬时填段和打勾。没有循环帧。",
+      "原创。Passphrase 样本文字变长或变复杂时，分段条按分数填色，下面的清单从图叉变成对勾。Weak、Medium、Strong 是预设，也可以直接打字。这是派生出来的强度反馈，不是色阶选择，也不是金额字号。减弱动效瞬时填段和打勾。没有循环帧。",
     layer: "effect",
     effectCategory: "micro",
     source: "original",
@@ -83,35 +83,6 @@ export const batch71MicroComponents: ComponentMeta[] = [
       { name: "segments", type: "number", defaultValue: "4", description: "分段数量，3 或 4。", control: { kind: "range", value: 4, min: 3, max: 4, step: 1 } },
       { name: "rules", type: "number", defaultValue: "4", description: "清单条目数量，2 到 4。", control: { kind: "range", value: 4, min: 2, max: 4, step: 1 } },
       { name: "onScoreChange", type: "(score: number) => void", description: "命中的规则数变化时调用。" },
-      className,
-    ],
-  },
-]
-
-export const batch71CardsComponents: ComponentMeta[] = [
-  {
-    name: "swipe-style-cycle",
-    batch: 71,
-    title: "Swipe Style Cycle",
-    description:
-      "原创。同一张卡的标题和正文不动，横滑或 Next style 在几套皮肤之间循环：默认、强调、深底，多一套时还有软底。没过阈值就弹回。这只换这张卡的皮肤，不是 swipe-action-row 的底层动作钮，也不是翻页或左表右媒。减弱动效用按钮瞬时切换，不再跟手。离开视口后回弹帧停止。",
-    layer: "effect",
-    effectCategory: "cards",
-    source: "original",
-    type: "registry:ui",
-    file: "effects/swipe-style-cycle.tsx",
-    target: "components/ui/swipe-style-cycle.tsx",
-    presets: [
-      { name: "soft", label: "松", values: { pace: 0.6, intensity: 0.3, count: 3, threshold: 0.5 } },
-      { name: "default", label: "默认", values: { pace: 1, intensity: 0.7, count: 3, threshold: 0.28 } },
-      { name: "sharp", label: "紧", values: { pace: 1.6, intensity: 1, count: 4, threshold: 0.2 } },
-    ],
-    props: [
-      { name: "pace", type: "number", defaultValue: "1", description: "回弹速度倍数。", control: { kind: "range", value: 1, min: 0.4, max: 2, step: 0.1, group: "动画" } },
-      { name: "intensity", type: "number", defaultValue: "0.7", description: "跟手阻尼。越大越跟手。", control: { kind: "range", value: 0.7, min: 0, max: 1, step: 0.05 } },
-      { name: "count", type: "number", defaultValue: "3", description: "皮肤数量，3 或 4。", control: { kind: "range", value: 3, min: 3, max: 4, step: 1 } },
-      { name: "threshold", type: "number", defaultValue: "0.28", description: "切换所需的横向比例。", control: { kind: "range", value: 0.28, min: 0.2, max: 0.6, step: 0.01, group: "交互" } },
-      { name: "onThemeChange", type: "(index: number) => void", description: "皮肤序号变化时调用，从 0 开始。" },
       className,
     ],
   },

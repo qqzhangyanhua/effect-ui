@@ -33,7 +33,7 @@ export const batch88ShowcaseComponents: ComponentMeta[] = [
     batch: 88,
     title: "Caret Welcome Ring",
     description:
-      "原创。文本字段获得焦点时，插入符做一次短促欢迎，檐口同时亮起四角环或一条下划线，然后停住。字段始终可编辑，系统插入符不会被换掉。装饰层不接收指针。这不是 border-focus-strip 的边条扫过，也不是 echo-focus-twin、true-focus、spotlight-focus-blur 或 buzz-rim-flash。没有整页闪，也没有声音。减弱动效时环停在静帧，不再向外扩张。离开视口时卸掉环和欢迎插入符，已输入的文字保留。",
+      "原创。文本字段获得焦点时，插入符做一次短促欢迎，檐口同时亮起四角环或一条下划线，然后停住。字段始终可编辑，系统插入符不会被换掉。装饰层不接收指针。这不是 echo-focus-twin、true-focus、spotlight-focus-blur 或 buzz-rim-flash。没有整页闪，也没有声音。减弱动效时环停在静帧，不再向外扩张。离开视口时卸掉环和欢迎插入符，已输入的文字保留。",
     layer: "effect",
     effectCategory: "showcase",
     source: "original",
@@ -71,7 +71,7 @@ export const batch88ShowcaseComponents: ComponentMeta[] = [
     batch: 88,
     title: "Float Label Settle",
     description:
-      "原创。标签从字段内的占位位置上浮，或从左侧滑入，然后落在檐口上方或字段旁侧。有焦点或有文字时保持浮起，清空并失焦后回到占位。标签是真正的 label，不挡住输入。这不是 placeholder-vanish-input 的占位消失，也不是 scratch-line-field 或 border-focus-strip。标签不会飞出组件。减弱动效时瞬时切到浮起或回落。离开视口时停住当前落点。",
+      "原创。标签从字段内的占位位置上浮，或从左侧滑入，然后落在檐口上方或字段旁侧。有焦点或有文字时保持浮起，清空并失焦后回到占位。标签是真正的 label，不挡住输入。这不是 placeholder-vanish-input 的占位消失，也不是 scratch-line-field。标签不会飞出组件。减弱动效时瞬时切到浮起或回落。离开视口时停住当前落点。",
     layer: "effect",
     effectCategory: "showcase",
     source: "original",
@@ -185,7 +185,7 @@ export const batch88ShowcaseComponents: ComponentMeta[] = [
     batch: 88,
     title: "Meter Rule Ticks",
     description:
-      "原创。输入口令时，一条短计量更新，旁边的规则用勾或虚线空框标出是否满足，并写出 Empty、Weak、Fair 或 Strong。强度不靠颜色单独表达。可以显示或隐藏口令。这不是 strength-segment-fill 的分段条，也不是 stress-band-meter、gauge-sentiment-sweep 或 hold-fill-commit。规则是本地假检查，没有新的强度库。减弱动效时计量直接跳到当前档。离开视口时停住插值，当前档位和勾保留。",
+      "原创。输入口令时，一条短计量更新，旁边的规则用勾或虚线空框标出是否满足，并写出 Empty、Weak、Fair 或 Strong。强度不靠颜色单独表达。可以显示或隐藏口令。这不是 strength-segment-fill 的分段条，也不是 gauge-sentiment-sweep 或 hold-fill-commit。规则是本地假检查，没有新的强度库。减弱动效时计量直接跳到当前档。离开视口时停住插值，当前档位和勾保留。",
     layer: "effect",
     effectCategory: "showcase",
     source: "original",

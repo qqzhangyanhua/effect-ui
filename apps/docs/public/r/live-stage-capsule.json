@@ -3,7 +3,7 @@
   "name": "live-stage-capsule",
   "type": "registry:ui",
   "title": "Live Stage Capsule",
-  "description": "原创。深色胶囊里放状态文案和离散阶段节点，可以收成窄条再展开。Next stage、节点和方向键都会推进，到最后一阶段停住。这是胶囊里的阶段，不是 scan-rail-progress 的框边扫描，也不是撤销倒计时或长按填环。减弱动效瞬时切换和展开。离开视口后自动推进停止。",
+  "description": "原创。深色胶囊里放状态文案和离散阶段节点，可以收成窄条再展开。Next stage、节点和方向键都会推进，到最后一阶段停住。这是胶囊里的阶段，不是撤销倒计时或长按填环。减弱动效瞬时切换和展开。离开视口后自动推进停止。",
   "dependencies": [],
   "registryDependencies": [
     "cn",

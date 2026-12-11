@@ -5,10 +5,6 @@ import { batch67CardsComponents } from "./catalog-batch67"
 import { batch68CardsComponents } from "./catalog-batch68"
 import { batch69CardsComponents } from "./catalog-batch69"
 import { batch70CardsComponents } from "./catalog-batch70"
-import { batch71CardsComponents } from "./catalog-batch71"
-import { batch72CardsComponents } from "./catalog-batch72"
-import { batch73CardsComponents } from "./catalog-batch73"
-import { batch74CardsComponents } from "./catalog-batch74"
 import { batch75CardsComponents } from "./catalog-batch75"
 import { batch91CardsComponents } from "./catalog-batch91"
 import { reactBitsCredit as credit } from "./catalog-sources"
@@ -32,7 +28,6 @@ const ui22: PropDoc[] = [
   { name: "className", type: "string", description: "额外 Tailwind 类名，与主题变量兼容。" },
 ]
 const ui39: PropDoc[] = [{ name: "className", type: "string", description: "额外 Tailwind 类名，与主题变量兼容。" }]
-const pause62 = "减弱动效停在终态。入场只在进入视口后播放，离开视口时暂停。"
 
 export const effectCardsComponents: ComponentMeta[] = [
   {
@@ -651,24 +646,6 @@ export const effectCardsComponents: ComponentMeta[] = [
       ],
     },
   {
-      name: "twist-in-card",
-      batch: 62,
-      title: "Twist In Card",
-      description: `原创。单张卡片进入视口时，缩放、绕 Z 轴的旋转和下移一起回到正体，只播放一次。不是列表错落。运动参考产品卡片的入场，没有移植第三方源码。${pause62}`,
-      layer: "effect",
-      effectCategory: "cards",
-      source: "original",
-      type: "registry:ui",
-      file: "effects/twist-in-card.tsx",
-      target: "components/ui/twist-in-card.tsx",
-      props: [
-        { name: "pace", type: "number", defaultValue: "1", description: "入场速度倍数。", control: { kind: "range", value: 1, min: 0.4, max: 2, step: 0.1 } },
-        { name: "intensity", type: "number", defaultValue: "1", description: "旋转角和下移距离的倍数。", control: { kind: "range", value: 1, min: 0.2, max: 2, step: 0.1 } },
-        { name: "delay", type: "number", defaultValue: "0", description: "开始前的等待，单位秒。", control: { kind: "range", value: 0, min: 0, max: 1.2, step: 0.05 } },
-        ...ui39,
-      ],
-    },
-  {
       name: "hover-lift-glow",
       batch: 62,
       title: "Hover Lift Glow",
@@ -751,10 +728,6 @@ export const effectCardsComponents: ComponentMeta[] = [
   ...batch68CardsComponents,
   ...batch69CardsComponents,
   ...batch70CardsComponents,
-  ...batch71CardsComponents,
-  ...batch72CardsComponents,
-  ...batch73CardsComponents,
-  ...batch74CardsComponents,
   ...batch75CardsComponents,
   ...batch91CardsComponents,
 ]

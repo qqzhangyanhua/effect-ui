@@ -1,6 +1,6 @@
 import type { ComponentMeta, PropDoc } from "./catalog"
 
-/** 第 68 批调研，catalog batch 74。六个原创交互，灵感来自 Mobbin，没有移植头。 */
+/** 第 68 批调研，catalog batch 74。五个原创交互，灵感来自 Mobbin，没有移植头。 */
 const className: PropDoc = {
   name: "className",
   type: "string",
@@ -131,7 +131,7 @@ export const batch74MicroComponents: ComponentMeta[] = [
     batch: 74,
     title: "Eyedrop Loupe Pick",
     description:
-      "原创。在几何色块上拖动圆形放大镜，外环涂上采样到的主题色，下方 chip 显示色名。Confirm 锁定。方向键微调位置。这是自由拖动取色，不是 color-step-rail 的色阶，也不是 blob-zoom-lens 的液态放大。减弱动效不放大，移动时瞬时改环色。没有循环帧。",
+      "原创。在几何色块上拖动圆形放大镜，外环涂上采样到的主题色，下方 chip 显示色名。Confirm 锁定。方向键微调位置。这是自由拖动取色，不是离散色阶，也不是 blob-zoom-lens 的液态放大。减弱动效不放大，移动时瞬时改环色。没有循环帧。",
     layer: "effect",
     effectCategory: "micro",
     source: "original",
@@ -149,41 +149,6 @@ export const batch74MicroComponents: ComponentMeta[] = [
       { name: "grid", type: "number", defaultValue: "3", description: "取样网格的边长，2 到 5。", control: { kind: "range", value: 3, min: 2, max: 5, step: 1 } },
       { name: "snap", type: "boolean", defaultValue: "true", description: "松手时吸到色块中心。", control: { kind: "boolean", value: true, group: "交互" } },
       { name: "onColorChange", type: "(tone: string) => void", description: "采样色名变化时调用。" },
-      className,
-    ],
-  },
-]
-
-export const batch74CardsComponents: ComponentMeta[] = [
-  {
-    name: "perforate-ticket-tear",
-    batch: 74,
-    title: "Perforate Ticket Tear",
-    description:
-      "原创。票面写着 Admit One，齿孔和侧凹槽分开票根 Stub A。把票根拖过阈值就撕离并盖上 Redeemed，没过阈值就弹回。方向键累积进度，Enter 确认。这是齿孔票根撕开，不是 sticker-peel 的揭贴纸，也不是 page-curl-turn 的卷页。减弱动效瞬时在完整和撕开之间切换。离开视口后回弹帧停止。",
-    layer: "effect",
-    effectCategory: "cards",
-    source: "original",
-    type: "registry:ui",
-    file: "effects/perforate-ticket-tear.tsx",
-    target: "components/ui/perforate-ticket-tear.tsx",
-    presets: [
-      { name: "loose", label: "松", values: { pace: 0.6, intensity: 0.3, threshold: 0.7, axis: "vertical" } },
-      { name: "default", label: "默认", values: { pace: 1, intensity: 0.65, threshold: 0.45, axis: "vertical" } },
-      { name: "side", label: "横向", values: { pace: 1.6, intensity: 1, threshold: 0.3, axis: "horizontal" } },
-    ],
-    props: [
-      { name: "pace", type: "number", defaultValue: "1", description: "回弹和撕离的速度倍数。", control: { kind: "range", value: 1, min: 0.4, max: 2, step: 0.1, group: "动画" } },
-      { name: "intensity", type: "number", defaultValue: "0.65", description: "齿孔半径和撕开后的旋转角。", control: { kind: "range", value: 0.65, min: 0, max: 1, step: 0.05 } },
-      { name: "threshold", type: "number", defaultValue: "0.45", description: "触发撕开的位移比。", control: { kind: "range", value: 0.45, min: 0.2, max: 0.8, step: 0.05, group: "交互" } },
-      {
-        name: "axis",
-        type: '"vertical" | "horizontal"',
-        defaultValue: '"vertical"',
-        description: "撕开方向。",
-        control: { kind: "select", value: "vertical", options: ["vertical", "horizontal"], group: "交互" },
-      },
-      { name: "onTear", type: "() => void", description: "撕开完成时调用一次。" },
       className,
     ],
   },

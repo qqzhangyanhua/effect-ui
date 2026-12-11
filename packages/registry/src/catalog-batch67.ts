@@ -104,7 +104,7 @@ export const batch67MicroComponents: ComponentMeta[] = [
     batch: 67,
     title: "Hold Fill Commit",
     description:
-      "原创。按住中心按钮，圆环或底条才会涨；松手没到阈值就回落。涨满时 onCommit 只调用一次，然后可以 Reset。空格和 Enter 按住同样有效。这不是 scan-rail-progress 的遮罩扫描轨，也不是侧滑动作或开屏预载。减弱动效改成点一次就提交。离开视口后累计和动画帧都会停。",
+      "原创。按住中心按钮，圆环或底条才会涨；松手没到阈值就回落。涨满时 onCommit 只调用一次，然后可以 Reset。空格和 Enter 按住同样有效。这不是侧滑动作或开屏预载。减弱动效改成点一次就提交。离开视口后累计和动画帧都会停。",
     layer: "effect",
     effectCategory: "micro",
     source: "original",

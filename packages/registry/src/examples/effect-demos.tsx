@@ -2,7 +2,6 @@
 
 import { AuroraBackground } from "../effects/aurora-background"
 import { GlassCard } from "../effects/glass-card"
-import { Spinner } from "../effects/spinner"
 
 export function AuroraBackgroundDemo({
   children = "极光铺在内容后面",
@@ -39,8 +38,4 @@ export function GlassCardDemo({ intensity, size }: { intensity?: number; size?: 
       </GlassCard>
     </div>
   )
-}
-
-export function SpinnerDemo({ size, duration, color }: { size?: number; duration?: number; color?: string } = {}) {
-  return <Spinner size={size} duration={duration} color={color} />
 }

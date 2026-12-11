@@ -3,7 +3,7 @@
   "name": "eyedrop-loupe-pick",
   "type": "registry:ui",
   "title": "Eyedrop Loupe Pick",
-  "description": "原创。在几何色块上拖动圆形放大镜，外环涂上采样到的主题色，下方 chip 显示色名。Confirm 锁定。方向键微调位置。这是自由拖动取色，不是 color-step-rail 的色阶，也不是 blob-zoom-lens 的液态放大。减弱动效不放大，移动时瞬时改环色。没有循环帧。",
+  "description": "原创。在几何色块上拖动圆形放大镜，外环涂上采样到的主题色，下方 chip 显示色名。Confirm 锁定。方向键微调位置。这是自由拖动取色，不是离散色阶，也不是 blob-zoom-lens 的液态放大。减弱动效不放大，移动时瞬时改环色。没有循环帧。",
   "dependencies": [
     "motion"
   ],

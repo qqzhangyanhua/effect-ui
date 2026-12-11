@@ -3,7 +3,7 @@
   "name": "stanza-rise-enter",
   "type": "registry:ui",
   "title": "Stanza Rise Enter",
-  "description": "原创。阅读栏里的一节 stanza 进入视口后短升入位（轻微 translateY 与不透明度），落稳后静置。方向键和 Page 键步进滚动，Enter 对焦点节重播一次入场。这不是 entrance-presets 的通用入场，也不是 scroll-timeline-reveal、sticky-stack-cards 或 twist-in-card。正文保持可读，没有整屏抢焦。减弱动效时直接停在入位静帧。离开视口时进行中的升起落到已入位。",
+  "description": "原创。阅读栏里的一节 stanza 进入视口后短升入位（轻微 translateY 与不透明度），落稳后静置。方向键和 Page 键步进滚动，Enter 对焦点节重播一次入场。这不是 entrance-presets 的通用入场，也不是 scroll-timeline-reveal 或 sticky-stack-cards。正文保持可读，没有整屏抢焦。减弱动效时直接停在入位静帧。离开视口时进行中的升起落到已入位。",
   "dependencies": [
     "motion"
   ],

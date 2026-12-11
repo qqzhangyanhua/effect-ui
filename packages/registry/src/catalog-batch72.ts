@@ -1,6 +1,6 @@
 import type { ComponentMeta, PropDoc } from "./catalog"
 
-/** 第 66 批调研，catalog batch 72。六个原创交互，灵感来自 Mobbin，没有移植头。 */
+/** 第 66 批调研，catalog batch 72。五个原创交互，灵感来自 Mobbin，没有移植头。 */
 const className: PropDoc = {
   name: "className",
   type: "string",
@@ -63,35 +63,6 @@ export const batch72ShowcaseComponents: ComponentMeta[] = [
   },
 ]
 
-export const batch72CardsComponents: ComponentMeta[] = [
-  {
-    name: "paint-lift-rail",
-    batch: 72,
-    title: "Paint Lift Rail",
-    description:
-      "原创。竖向圆角轨上拖圆形手柄，卡片表面的彩绘自下而上用 clip 揭开，拖动时顶缘可以带一点笔触。松手可以停住，也可以吸到空、一半或满。上下方向键微调。这是竖向油漆填充，不是 slide-rail-confirm 的横向确认滑轨，也不是点色卡换图。减弱动效改为瞬时改填充，没有笔触抖动。离开视口后弹簧帧停止。",
-    layer: "effect",
-    effectCategory: "cards",
-    source: "original",
-    type: "registry:ui",
-    file: "effects/paint-lift-rail.tsx",
-    target: "components/ui/paint-lift-rail.tsx",
-    presets: [
-      { name: "soft", label: "淡", values: { pace: 0.6, intensity: 0.3, snap: false, hue: 28 } },
-      { name: "default", label: "默认", values: { pace: 1, intensity: 0.6, snap: false, hue: 28 } },
-      { name: "snap", label: "吸附", values: { pace: 1.6, intensity: 1, snap: true, hue: 200 } },
-    ],
-    props: [
-      { name: "pace", type: "number", defaultValue: "1", description: "松手弹簧的速度倍数。", control: { kind: "range", value: 1, min: 0.4, max: 2, step: 0.1, group: "动画" } },
-      { name: "intensity", type: "number", defaultValue: "0.6", description: "笔触抖动幅度和纹理对比。", control: { kind: "range", value: 0.6, min: 0, max: 1, step: 0.05 } },
-      { name: "snap", type: "boolean", defaultValue: "false", description: "松手时吸到 0、0.5 或 1。", control: { kind: "boolean", value: false, group: "交互" } },
-      { name: "hue", type: "number", defaultValue: "28", description: "油漆色相，和主题色混合。", control: { kind: "range", value: 28, min: 0, max: 360, step: 1 } },
-      { name: "onValueChange", type: "(t: number) => void", description: "填充 t 变化时调用，t 在 0 到 1 之间。" },
-      className,
-    ],
-  },
-]
-
 export const batch72MicroComponents: ComponentMeta[] = [
   {
     name: "drag-token-gate",
@@ -127,7 +98,7 @@ export const batch72TextComponents: ComponentMeta[] = [
     batch: 72,
     title: "Frost Dot Reveal",
     description:
-      "原创。大号 Value 由霜点点阵构成。拖滑条或方向键改数值时，点阵凝聚变清晰；松手可以保持，也可以淡回霜态。这是数字点阵凝聚，不是 scrub-fog-clear 的擦雾看图，也不是 particle-dial-reveal 的粒子环选盘。减弱动效改为实心数字，滑条瞬时改值。离开视口后点抖动停止。",
+      "原创。大号 Value 由霜点点阵构成。拖滑条或方向键改数值时，点阵凝聚变清晰；松手可以保持，也可以淡回霜态。这是数字点阵凝聚，不是 scrub-fog-clear 的擦雾看图。减弱动效改为实心数字，滑条瞬时改值。离开视口后点抖动停止。",
     layer: "effect",
     effectCategory: "text",
     source: "original",

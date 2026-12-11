@@ -121,23 +121,6 @@
       ]
     },
     {
-      "name": "spinner",
-      "type": "registry:ui",
-      "title": "Spinner",
-      "description": "旋转加载指示。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/spinner.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/spinner.tsx"
-        }
-      ]
-    },
-    {
       "name": "text-rotate",
       "type": "registry:ui",
       "title": "Text Rotate",
@@ -589,40 +572,6 @@
       ]
     },
     {
-      "name": "section-logo-cloud",
-      "type": "registry:ui",
-      "title": "Section Logo Cloud",
-      "description": "Logo 跑马灯，两侧渐变模糊，悬停从灰度到彩色，底下跟一条时间线。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn"
-      ],
-      "files": [
-        {
-          "path": "registry/sections/section-logo-cloud.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/section-logo-cloud.tsx"
-        }
-      ]
-    },
-    {
-      "name": "section-animated-bento",
-      "type": "registry:ui",
-      "title": "Section Animated Bento",
-      "description": "Bento 网格，每个格子组合不同的现有迷你动画。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn"
-      ],
-      "files": [
-        {
-          "path": "registry/sections/section-animated-bento.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/section-animated-bento.tsx"
-        }
-      ]
-    },
-    {
       "name": "apple-cards-carousel",
       "type": "registry:ui",
       "title": "Apple Cards Carousel",
@@ -666,26 +615,6 @@
           "path": "registry/templates/agency/theme.ts",
           "type": "registry:file",
           "target": "app/agency/theme.ts"
-        }
-      ]
-    },
-    {
-      "name": "hero-wave-mask-gallery",
-      "type": "registry:ui",
-      "title": "Hero Wave Mask Gallery",
-      "description": "灵感来自 Kajabi（via Mobbin），原创实现。超粗标题，画面条被波浪遮罩裁切，随滚动视差。",
-      "dependencies": [
-        "motion"
-      ],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/sections/hero-wave-mask-gallery.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/hero-wave-mask-gallery.tsx"
         }
       ]
     },
@@ -762,42 +691,6 @@
       ]
     },
     {
-      "name": "footer-social-marquee",
-      "type": "registry:ui",
-      "title": "Footer Social Marquee",
-      "description": "灵感来自 BAGGU（via Mobbin），原创实现。图片和 FOLLOW 交替滚动，通讯输入，底部巨型字标。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/sections/footer-social-marquee.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/footer-social-marquee.tsx"
-        }
-      ]
-    },
-    {
-      "name": "section-stats-cornered",
-      "type": "registry:ui",
-      "title": "Section Stats Cornered",
-      "description": "灵感来自 Spade（via Mobbin），原创实现。取景框四角、等宽标签和递增数字。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/sections/section-stats-cornered.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/section-stats-cornered.tsx"
-        }
-      ]
-    },
-    {
       "name": "section-stats-blob",
       "type": "registry:ui",
       "title": "Section Stats Blob",
@@ -814,24 +707,6 @@
           "path": "registry/sections/section-stats-blob.tsx",
           "type": "registry:ui",
           "target": "components/ui/section-stats-blob.tsx"
-        }
-      ]
-    },
-    {
-      "name": "section-dotted-feature-tabs",
-      "type": "registry:ui",
-      "title": "Section Dotted Feature Tabs",
-      "description": "灵感来自 Maze（via Mobbin），原创实现。半调点背景，页签切换漂浮的迷你界面。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/sections/section-dotted-feature-tabs.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/section-dotted-feature-tabs.tsx"
         }
       ]
     },
@@ -1061,24 +936,6 @@
           "path": "registry/ui/lattice-loader.tsx",
           "type": "registry:ui",
           "target": "components/ui/lattice-loader.tsx"
-        }
-      ]
-    },
-    {
-      "name": "warm-tooltip",
-      "type": "registry:ui",
-      "title": "Warm Tooltip",
-      "description": "包住 tooltip，从触发器淡入，并可带一圈柔光。灵感来自 React Bits，原创实现，未打开源码。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/ui/warm-tooltip.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/warm-tooltip.tsx"
         }
       ]
     },
@@ -1837,25 +1694,6 @@
       ]
     },
     {
-      "name": "particle-hourglass",
-      "type": "registry:ui",
-      "title": "Particle Hourglass",
-      "description": "灵感来自 Codrops Sands of Time，原创实现。沙粒从上室流到下室并堆积，可用作加载或倒计时。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn",
-        "use-animation-active",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/particle-hourglass.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/particle-hourglass.tsx"
-        }
-      ]
-    },
-    {
       "name": "plan-compare-table",
       "type": "registry:ui",
       "title": "Plan Compare Table",
@@ -2141,24 +1979,6 @@
       ]
     },
     {
-      "name": "help-center-index",
-      "type": "registry:ui",
-      "title": "Help Center Index",
-      "description": "灵感来自 Notion 帮助中心，原创实现。编号章节卡片、可折叠树形导航，搜索词高亮。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/sections/help-center-index.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/help-center-index.tsx"
-        }
-      ]
-    },
-    {
       "name": "use-click-outside",
       "type": "registry:hook",
       "title": "Use Click Outside",
@@ -2356,42 +2176,6 @@
       ]
     },
     {
-      "name": "upload-orbit",
-      "type": "registry:ui",
-      "title": "Upload Orbit",
-      "description": "原创实现。上传时文件沿圆环公转，完成后收成一行。回车、空格或指针可以开始并完成。减弱动效时文件直接待在完成的一行，不再绕圈。没有新增依赖，也不使用 matter-js。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/upload-orbit.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/upload-orbit.tsx"
-        }
-      ]
-    },
-    {
-      "name": "empty-state-scene",
-      "type": "registry:ui",
-      "title": "Empty State Scene",
-      "description": "原创实现。空状态插画里的零件自己上下漂，指针或方向键可以把它们拨开，松手后慢慢漂回去。减弱动效时插画静止，拨动只改位置。没有新增依赖，也不使用 matter-js。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/empty-state-scene.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/empty-state-scene.tsx"
-        }
-      ]
-    },
-    {
       "name": "reaction-tray",
       "type": "registry:ui",
       "title": "Reaction Tray",
@@ -2406,25 +2190,6 @@
           "path": "registry/effects/reaction-tray.tsx",
           "type": "registry:ui",
           "target": "components/ui/reaction-tray.tsx"
-        }
-      ]
-    },
-    {
-      "name": "twist-in-card",
-      "type": "registry:ui",
-      "title": "Twist In Card",
-      "description": "原创。单张卡片进入视口时，缩放、绕 Z 轴的旋转和下移一起回到正体，只播放一次。不是列表错落。运动参考产品卡片的入场，没有移植第三方源码。减弱动效停在终态。入场只在进入视口后播放，离开视口时暂停。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn",
-        "use-animation-active",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/twist-in-card.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/twist-in-card.tsx"
         }
       ]
     },
@@ -2543,7 +2308,7 @@
       "name": "entrance-presets",
       "type": "registry:ui",
       "title": "Entrance Presets",
-      "description": "原创。包住任意子元素，进入视口后按 grow、slide、fade、spin 或 soft 播放一次。slide 的方向用 from。这是命名预设的外壳，不是 twist-in-card 那种固定卡片。减弱动效直接显示。",
+      "description": "原创。包住任意子元素，进入视口后按 grow、slide、fade、spin 或 soft 播放一次。slide 的方向用 from。这是命名预设的外壳，不是固定卡片。减弱动效直接显示。",
       "dependencies": [
         "motion"
       ],
@@ -2659,44 +2424,6 @@
       ]
     },
     {
-      "name": "drag-rate-tiles",
-      "type": "registry:ui",
-      "title": "Drag Rate Tiles",
-      "description": "原创。把卡片拖过左右的「不爱 / 爱」落区后弹出并记分。没过阈值时按 snap 弹回，snap 为 0 则停在松手的地方。左方向键不爱，右方向键喜欢。这不是 rubber-band-drag 的橡皮筋，也不是 sortable-list 的重排。减弱动效时立刻记分，卡片不再飞出。",
-      "dependencies": [
-        "motion"
-      ],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/drag-rate-tiles.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/drag-rate-tiles.tsx"
-        }
-      ]
-    },
-    {
-      "name": "color-step-rail",
-      "type": "registry:ui",
-      "title": "Color Step Rail",
-      "description": "原创。横向色阶轨，拖动或点选步进，左右方向键也能移动。活动色块会弹起，并显示当前 hex 或 OKLCH。复制按钮把这一格写入剪贴板。这不是兴趣芯片。传入 colors 时用那一组颜色，否则按 hue 生成明度阶。减弱动效时没有弹起，复制仍然可用。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/color-step-rail.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/color-step-rail.tsx"
-        }
-      ]
-    },
-    {
       "name": "scratch-line-field",
       "type": "registry:ui",
       "title": "Scratch Line Field",
@@ -2711,43 +2438,6 @@
           "path": "registry/effects/scratch-line-field.tsx",
           "type": "registry:ui",
           "target": "components/ui/scratch-line-field.tsx"
-        }
-      ]
-    },
-    {
-      "name": "swipe-action-row",
-      "type": "registry:ui",
-      "title": "Swipe Action Row",
-      "description": "原创。列表行可以横向拖。超过 threshold 就吸附打开左侧或右侧的动作，没超过则按 snap 回弹，snap 为 0 时停在松手的地方。Alt+左方向键打开左侧，Alt+右方向键打开右侧，Esc 收起。动作有稍后、归档和删除三种颜色。这不是整卡拖去评分，也不是只有一个动作。粗指针和减弱动效把按钮直接放在行内，不靠悬停。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/swipe-action-row.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/swipe-action-row.tsx"
-        }
-      ]
-    },
-    {
-      "name": "particle-dial-reveal",
-      "type": "registry:ui",
-      "title": "Particle Dial Reveal",
-      "description": "原创。半圆拨盘拖动手柄或沿弧拖动，改变中间的数值。数字由粒子从散开再聚到字形上。方向键、Home 和 End 都能改值。这不是滚轮帧，也不是把弧涂满的仪表。减弱动效时只显示静止数字，不创建粒子画布。离开视口后粒子帧停止。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn",
-        "use-animation-active",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/particle-dial-reveal.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/particle-dial-reveal.tsx"
         }
       ]
     },
@@ -2862,43 +2552,6 @@
       ]
     },
     {
-      "name": "scan-rail-progress",
-      "type": "registry:ui",
-      "title": "Scan Rail Progress",
-      "description": "原创。圆角遮罩里有一条横轨上下来回扫。auto 按 pace 把进度走到 1，hold 要按住空格或按住画面才会涨，松手就停。到 1 时 onComplete 只调用一次，然后可以 Reset。这不是转圈，也不是开屏或聚光清字。减弱动效关掉扫描，用 Complete 一次完成。离开视口后动画帧暂停。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn",
-        "use-animation-active",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/scan-rail-progress.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/scan-rail-progress.tsx"
-        }
-      ]
-    },
-    {
-      "name": "page-curl-turn",
-      "type": "registry:ui",
-      "title": "Page Curl Turn",
-      "description": "原创。卡片右下角可以拖出卷曲，超过 threshold 就翻到下一页。Turn page 按钮、Enter 和右方向键也会翻，左方向键翻回去。这不是撕开贴纸，也不是绕 Y 轴的三维翻转，更不是横缝裂开。减弱动效时没有卷曲，按钮会立刻换页。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/page-curl-turn.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/page-curl-turn.tsx"
-        }
-      ]
-    },
-    {
       "name": "bento-asymmetric-grid",
       "type": "registry:ui",
       "title": "Bento Asymmetric Grid",
@@ -2940,7 +2593,7 @@
       "name": "hold-fill-commit",
       "type": "registry:ui",
       "title": "Hold Fill Commit",
-      "description": "原创。按住中心按钮，圆环或底条才会涨；松手没到阈值就回落。涨满时 onCommit 只调用一次，然后可以 Reset。空格和 Enter 按住同样有效。这不是 scan-rail-progress 的遮罩扫描轨，也不是侧滑动作或开屏预载。减弱动效改成点一次就提交。离开视口后累计和动画帧都会停。",
+      "description": "原创。按住中心按钮，圆环或底条才会涨；松手没到阈值就回落。涨满时 onCommit 只调用一次，然后可以 Reset。空格和 Enter 按住同样有效。这不是侧滑动作或开屏预载。减弱动效改成点一次就提交。离开视口后累计和动画帧都会停。",
       "dependencies": [],
       "registryDependencies": [
         "cn",
@@ -3053,7 +2706,7 @@
       "name": "ruler-tick-scrub",
       "type": "registry:ui",
       "title": "Ruler Tick Scrub",
-      "description": "原创。水平刻度尺有主刻度和次刻度，拖动后吸附到最近的里程碑，下面的日期和说明跟着换。左右方向键和两侧按钮也能步进。这不是 color-step-rail 的色采样，也不是 scan-rail-progress 的遮罩扫描。减弱动效只留按钮和方向键切换，拖动不再带动尺子。",
+      "description": "原创。水平刻度尺有主刻度和次刻度，拖动后吸附到最近的里程碑，下面的日期和说明跟着换。左右方向键和两侧按钮也能步进。这不是色采样。减弱动效只留按钮和方向键切换，拖动不再带动尺子。",
       "dependencies": [],
       "registryDependencies": [
         "cn",
@@ -3091,7 +2744,7 @@
       "name": "barrel-value-wheel",
       "type": "registry:ui",
       "title": "Barrel Value Wheel",
-      "description": "原创。竖直滚筒选一个数值，正中间最大，上下按圆柱透视变淡变小，松手吸附。方向键和滚轮步进，快拖会带一点惯性。这不是 particle-dial-reveal 的粒子拨盘，也不是轨道动作环或翻牌字。减弱动效改成选择框和上下按钮，不再透视。离开视口后惯性帧停止。",
+      "description": "原创。竖直滚筒选一个数值，正中间最大，上下按圆柱透视变淡变小，松手吸附。方向键和滚轮步进，快拖会带一点惯性。这不是轨道动作环或翻牌字。减弱动效改成选择框和上下按钮，不再透视。离开视口后惯性帧停止。",
       "dependencies": [],
       "registryDependencies": [
         "cn",
@@ -3190,7 +2843,7 @@
       "name": "oscillation-arc-dial",
       "type": "registry:ui",
       "title": "Oscillation Arc Dial",
-      "description": "原创。半圆刻度上拖拇指改强度，松手后弹簧振荡一两下，再吸到最近的刻度。左右方向键按步进增减。这不是 particle-dial-reveal 的粒子环，也不是 barrel-value-wheel 的纵滚筒，更不是 ruler-tick-scrub 的水平尺。减弱动效松手就吸住，不再振荡，并多出加减按钮。离开视口后振荡帧停止。",
+      "description": "原创。半圆刻度上拖拇指改强度，松手后弹簧振荡一两下，再吸到最近的刻度。左右方向键按步进增减。这不是 barrel-value-wheel 的纵滚筒，也不是 ruler-tick-scrub 的水平尺。减弱动效松手就吸住，不再振荡，并多出加减按钮。离开视口后振荡帧停止。",
       "dependencies": [],
       "registryDependencies": [
         "cn",
@@ -3285,7 +2938,7 @@
       "name": "slide-rail-confirm",
       "type": "registry:ui",
       "title": "Slide Rail Confirm",
-      "description": "原创。胶囊轨上的拇指要滑到阈值才确认，没到就弹簧弹回；成功后轨道填满并停在对勾，直到 Reset。方向键只改进度，Enter 到了阈值才提交。这不是 slide-to-confirm 松手归零的滑块，也不是 swipe-action-row 的列表侧滑，更不是 hold-fill-commit 的长按。减弱动效改成一键 Confirm。离开视口后回弹帧停止。",
+      "description": "原创。胶囊轨上的拇指要滑到阈值才确认，没到就弹簧弹回；成功后轨道填满并停在对勾，直到 Reset。方向键只改进度，Enter 到了阈值才提交。这不是 slide-to-confirm 松手归零的滑块，也不是 hold-fill-commit 的长按。减弱动效改成一键 Confirm。离开视口后回弹帧停止。",
       "dependencies": [],
       "registryDependencies": [
         "cn",
@@ -3382,7 +3035,7 @@
       "name": "live-stage-capsule",
       "type": "registry:ui",
       "title": "Live Stage Capsule",
-      "description": "原创。深色胶囊里放状态文案和离散阶段节点，可以收成窄条再展开。Next stage、节点和方向键都会推进，到最后一阶段停住。这是胶囊里的阶段，不是 scan-rail-progress 的框边扫描，也不是撤销倒计时或长按填环。减弱动效瞬时切换和展开。离开视口后自动推进停止。",
+      "description": "原创。深色胶囊里放状态文案和离散阶段节点，可以收成窄条再展开。Next stage、节点和方向键都会推进，到最后一阶段停住。这是胶囊里的阶段，不是撤销倒计时或长按填环。减弱动效瞬时切换和展开。离开视口后自动推进停止。",
       "dependencies": [],
       "registryDependencies": [
         "cn",
@@ -3401,7 +3054,7 @@
       "name": "strength-segment-fill",
       "type": "registry:ui",
       "title": "Strength Segment Fill",
-      "description": "原创。Passphrase 样本文字变长或变复杂时，分段条按分数填色，下面的清单从图叉变成对勾。Weak、Medium、Strong 是预设，也可以直接打字。这是派生出来的强度反馈，不是 color-step-rail 的色阶选择，也不是金额字号。减弱动效瞬时填段和打勾。没有循环帧。",
+      "description": "原创。Passphrase 样本文字变长或变复杂时，分段条按分数填色，下面的清单从图叉变成对勾。Weak、Medium、Strong 是预设，也可以直接打字。这是派生出来的强度反馈，不是色阶选择，也不是金额字号。减弱动效瞬时填段和打勾。没有循环帧。",
       "dependencies": [],
       "registryDependencies": [
         "cn",
@@ -3413,25 +3066,6 @@
           "path": "registry/effects/strength-segment-fill.tsx",
           "type": "registry:ui",
           "target": "components/ui/strength-segment-fill.tsx"
-        }
-      ]
-    },
-    {
-      "name": "swipe-style-cycle",
-      "type": "registry:ui",
-      "title": "Swipe Style Cycle",
-      "description": "原创。同一张卡的标题和正文不动，横滑或 Next style 在几套皮肤之间循环：默认、强调、深底，多一套时还有软底。没过阈值就弹回。这只换这张卡的皮肤，不是 swipe-action-row 的底层动作钮，也不是翻页或左表右媒。减弱动效用按钮瞬时切换，不再跟手。离开视口后回弹帧停止。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn",
-        "use-animation-active",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/swipe-style-cycle.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/swipe-style-cycle.tsx"
         }
       ]
     },
@@ -3511,25 +3145,6 @@
       ]
     },
     {
-      "name": "paint-lift-rail",
-      "type": "registry:ui",
-      "title": "Paint Lift Rail",
-      "description": "原创。竖向圆角轨上拖圆形手柄，卡片表面的彩绘自下而上用 clip 揭开，拖动时顶缘可以带一点笔触。松手可以停住，也可以吸到空、一半或满。上下方向键微调。这是竖向油漆填充，不是 slide-rail-confirm 的横向确认滑轨，也不是点色卡换图。减弱动效改为瞬时改填充，没有笔触抖动。离开视口后弹簧帧停止。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn",
-        "use-animation-active",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/paint-lift-rail.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/paint-lift-rail.tsx"
-        }
-      ]
-    },
-    {
       "name": "drag-token-gate",
       "type": "registry:ui",
       "title": "Drag Token Gate",
@@ -3552,7 +3167,7 @@
       "name": "frost-dot-reveal",
       "type": "registry:ui",
       "title": "Frost Dot Reveal",
-      "description": "原创。大号 Value 由霜点点阵构成。拖滑条或方向键改数值时，点阵凝聚变清晰；松手可以保持，也可以淡回霜态。这是数字点阵凝聚，不是 scrub-fog-clear 的擦雾看图，也不是 particle-dial-reveal 的粒子环选盘。减弱动效改为实心数字，滑条瞬时改值。离开视口后点抖动停止。",
+      "description": "原创。大号 Value 由霜点点阵构成。拖滑条或方向键改数值时，点阵凝聚变清晰；松手可以保持，也可以淡回霜态。这是数字点阵凝聚，不是 scrub-fog-clear 的擦雾看图。减弱动效改为实心数字，滑条瞬时改值。离开视口后点抖动停止。",
       "dependencies": [],
       "registryDependencies": [
         "cn",
@@ -3692,27 +3307,6 @@
       ]
     },
     {
-      "name": "border-focus-strip",
-      "type": "registry:ui",
-      "title": "Border Focus Strip",
-      "description": "原创。横向海报条，焦点卡用主题色粗描边并轻微放大，邻卡降低透明度。拖动、滚轮、点选或左右方向键改焦点。这是海报条加描边焦点，不是 logo-focus-dim 的标志云，也不是 apple-cards-carousel 的堆叠透视，也不是 sticky-stack-cards。减弱动效瞬时切边和透明度，不再放大。离开视口后惯性帧停止。",
-      "dependencies": [
-        "motion"
-      ],
-      "registryDependencies": [
-        "cn",
-        "use-animation-active",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/border-focus-strip.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/border-focus-strip.tsx"
-        }
-      ]
-    },
-    {
       "name": "horizon-sun-scrub",
       "type": "registry:ui",
       "title": "Horizon Sun Scrub",
@@ -3779,7 +3373,7 @@
       "name": "eyedrop-loupe-pick",
       "type": "registry:ui",
       "title": "Eyedrop Loupe Pick",
-      "description": "原创。在几何色块上拖动圆形放大镜，外环涂上采样到的主题色，下方 chip 显示色名。Confirm 锁定。方向键微调位置。这是自由拖动取色，不是 color-step-rail 的色阶，也不是 blob-zoom-lens 的液态放大。减弱动效不放大，移动时瞬时改环色。没有循环帧。",
+      "description": "原创。在几何色块上拖动圆形放大镜，外环涂上采样到的主题色，下方 chip 显示色名。Confirm 锁定。方向键微调位置。这是自由拖动取色，不是离散色阶，也不是 blob-zoom-lens 的液态放大。减弱动效不放大，移动时瞬时改环色。没有循环帧。",
       "dependencies": [
         "motion"
       ],
@@ -3792,27 +3386,6 @@
           "path": "registry/effects/eyedrop-loupe-pick.tsx",
           "type": "registry:ui",
           "target": "components/ui/eyedrop-loupe-pick.tsx"
-        }
-      ]
-    },
-    {
-      "name": "perforate-ticket-tear",
-      "type": "registry:ui",
-      "title": "Perforate Ticket Tear",
-      "description": "原创。票面写着 Admit One，齿孔和侧凹槽分开票根 Stub A。把票根拖过阈值就撕离并盖上 Redeemed，没过阈值就弹回。方向键累积进度，Enter 确认。这是齿孔票根撕开，不是 sticker-peel 的揭贴纸，也不是 page-curl-turn 的卷页。减弱动效瞬时在完整和撕开之间切换。离开视口后回弹帧停止。",
-      "dependencies": [
-        "motion"
-      ],
-      "registryDependencies": [
-        "cn",
-        "use-animation-active",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/perforate-ticket-tear.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/perforate-ticket-tear.tsx"
         }
       ]
     },
@@ -3862,7 +3435,7 @@
       "name": "hex-trail-claim",
       "type": "registry:ui",
       "title": "Hex Trail Claim",
-      "description": "原创。浅色底上一条弯曲的六边形探路，滑杆或方向键让格子依次点亮，底部显示 explored 百分比。Home 和 End 跳到两端。这是单列蜂窝认领，不是 hex-zone-hotspots 的热区，也不是 scan-rail-progress 的扫描条。减弱动效瞬时点亮，没有逐格弹簧。离开视口后自动认领停止。",
+      "description": "原创。浅色底上一条弯曲的六边形探路，滑杆或方向键让格子依次点亮，底部显示 explored 百分比。Home 和 End 跳到两端。这是单列蜂窝认领，不是 hex-zone-hotspots 的热区。减弱动效瞬时点亮，没有逐格弹簧。离开视口后自动认领停止。",
       "dependencies": [
         "motion"
       ],
@@ -3904,7 +3477,7 @@
       "name": "gauge-sentiment-sweep",
       "type": "registry:ui",
       "title": "Gauge Sentiment Sweep",
-      "description": "原创。半圆从低到高的色弧，拖指针或点区段，落到 Strong down、Down、Neutral、Up、Strong up。松手可以吸到区段中心。这是情绪色阶和标签，不是 oscillation-arc-dial 的弧角选值，也不是 particle-dial-reveal 的粒子环。减弱动效瞬时跳针。离开视口后吸附帧停止。",
+      "description": "原创。半圆从低到高的色弧，拖指针或点区段，落到 Strong down、Down、Neutral、Up、Strong up。松手可以吸到区段中心。这是情绪色阶和标签，不是 oscillation-arc-dial 的弧角选值。减弱动效瞬时跳针。离开视口后吸附帧停止。",
       "dependencies": [
         "motion"
       ],
@@ -3918,48 +3491,6 @@
           "path": "registry/effects/gauge-sentiment-sweep.tsx",
           "type": "registry:ui",
           "target": "components/ui/gauge-sentiment-sweep.tsx"
-        }
-      ]
-    },
-    {
-      "name": "ridge-profile-scrub",
-      "type": "registry:ui",
-      "title": "Ridge Profile Scrub",
-      "description": "原创。合成海拔脊线，拖竖线或距离轨时读出米数，迷你路径上的点一起走。可以按斜率着色，也可以标出起终点。这是可拖的海拔剖面，不是 scroll-svg-graph 的滚动描边，也不是 kpi-sparkline-card 的火花线。减弱动效瞬时改竖线和读数。没有循环帧。",
-      "dependencies": [
-        "motion"
-      ],
-      "registryDependencies": [
-        "cn",
-        "use-animation-active",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/ridge-profile-scrub.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/ridge-profile-scrub.tsx"
-        }
-      ]
-    },
-    {
-      "name": "stress-band-meter",
-      "type": "registry:ui",
-      "title": "Stress Band Meter",
-      "description": "原创。竖轴旁边三条有机色带，滑杆或点色带改应力值，大号数字和 LOW、MEDIUM、HIGH 一起变。当前色带更亮。这是应力色带读数，不是 breath-expand-ring 的呼吸环，也不是半圆情绪针。减弱动效瞬时切换，色带不再起伏。离开视口后微动停止。",
-      "dependencies": [
-        "motion"
-      ],
-      "registryDependencies": [
-        "cn",
-        "use-animation-active",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/stress-band-meter.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/stress-band-meter.tsx"
         }
       ]
     },
@@ -4009,7 +3540,7 @@
       "name": "stage-lane-flow",
       "type": "registry:ui",
       "title": "Stage Lane Flow",
-      "description": "原创。Awake、REM、Light、Deep 四条色道排成合成阶段图，拖竖线读出当前阶段和占比。图例可以滤掉其它道。方向键微调时刻。这是可 scrub 的阶段色道，不是 wind-streak-scrub 的风纹，也不是 ridge-profile-scrub 的海拔。减弱动效瞬时切竖线，不再微流。离开视口后微流停止。",
+      "description": "原创。Awake、REM、Light、Deep 四条色道排成合成阶段图，拖竖线读出当前阶段和占比。图例可以滤掉其它道。方向键微调时刻。这是可 scrub 的阶段色道，不是 wind-streak-scrub 的风纹。减弱动效瞬时切竖线，不再微流。离开视口后微流停止。",
       "dependencies": [
         "motion"
       ],
@@ -4072,7 +3603,7 @@
       "name": "tide-curve-scrub",
       "type": "registry:ui",
       "title": "Tide Curve Scrub",
-      "description": "原创。合成潮位面积曲线，拖竖线或按 Play 读出米数和涨落。峰谷点可以吸附。方向键微调，空格启停。站名只用 Station A。这是可 scrub 的潮位周期，不是 ridge-profile-scrub 的海拔剖面，也不是 sea-waves-background 的装饰海浪。减弱动效瞬时切读数，不再自动播放。离开视口后播放停止。",
+      "description": "原创。合成潮位面积曲线，拖竖线或按 Play 读出米数和涨落。峰谷点可以吸附。方向键微调，空格启停。站名只用 Station A。这是可 scrub 的潮位周期，不是 sea-waves-background 的装饰海浪。减弱动效瞬时切读数，不再自动播放。离开视口后播放停止。",
       "dependencies": [
         "motion"
       ],
@@ -4093,7 +3624,7 @@
       "name": "route-path-scrub",
       "type": "registry:ui",
       "title": "Route Path Scrub",
-      "description": "原创。抽象地图上一条折线路途，拖 playhead 或底部进度轨时高亮已走段，并读出距离、配速和心率。左右方向键微调，Home 和 End 跳到起点与终点。这是路途折线 playhead，不是 ridge-profile-scrub 的海拔剖面，也不是 tide-curve-scrub 的潮位正弦。减弱动效瞬时切标记和读数。离开视口后自动推进停止。",
+      "description": "原创。抽象地图上一条折线路途，拖 playhead 或底部进度轨时高亮已走段，并读出距离、配速和心率。左右方向键微调，Home 和 End 跳到起点与终点。这是路途折线 playhead，不是 tide-curve-scrub 的潮位正弦。减弱动效瞬时切标记和读数。离开视口后自动推进停止。",
       "dependencies": [
         "motion"
       ],
@@ -4574,7 +4105,7 @@
       "name": "chapter-dash-seek",
       "type": "registry:ui",
       "title": "Chapter Dash Seek",
-      "description": "原创。播放进度条拆成若干不等长章节虚线段，当前段实心填色，点段或拖拇指跳章并显示章节标题。方向键细步进，方括号上或下章，空格启停。这是不等长章节段可跳，不是 scan-rail-progress 的线性扫描轨，也不是 stage-lane-flow 的泳道阶段，更不是 stress-band-meter 的应力色带。减弱动效瞬时切进度与章，无自动播放。离开视口后播放停止。demo 用 Chapter 中性标题，不用播客品牌与真实封面。",
+      "description": "原创。播放进度条拆成若干不等长章节虚线段，当前段实心填色，点段或拖拇指跳章并显示章节标题。方向键细步进，方括号上或下章，空格启停。这是不等长章节段可跳，不是 stage-lane-flow 的泳道阶段。减弱动效瞬时切进度与章，无自动播放。离开视口后播放停止。demo 用 Chapter 中性标题，不用播客品牌与真实封面。",
       "dependencies": [
         "motion"
       ],
@@ -4651,7 +4182,7 @@
       "name": "funnel-drop-stage",
       "type": "registry:ui",
       "title": "Funnel Drop Stage",
-      "description": "原创。竖直漏斗宽条逐级收窄，点选某级高亮并显示掉量百分比。方向键切级，Enter 锁定。这是漏斗掉量图，不是 stage-lane-flow 多泳道，也不是 strip-step-expand 条带展开，更不是 color-step-rail 色阶轨。减弱动效瞬时切高亮无宽度 morph。demo 用中性 Visits 到 Buy 文案，不用建站商标。",
+      "description": "原创。竖直漏斗宽条逐级收窄，点选某级高亮并显示掉量百分比。方向键切级，Enter 锁定。这是漏斗掉量图，不是 stage-lane-flow 多泳道，也不是 strip-step-expand 条带展开。减弱动效瞬时切高亮无宽度 morph。demo 用中性 Visits 到 Buy 文案，不用建站商标。",
       "dependencies": [],
       "registryDependencies": [
         "cn",
@@ -4669,7 +4200,7 @@
       "name": "status-rail-hop",
       "type": "registry:ui",
       "title": "Status Rail Hop",
-      "description": "原创。水平状态轨上胶囊跳到下一合法态，非法转移轻拒。方向键在邻态间跳，Enter 确认。这是带合法边的状态机跳跃，不是 spine-node-march 竖脊行进，也不是 live-stage-capsule 直播胶囊，更不是 swipe-style-cycle 样式循环。减弱动效瞬时切态无跳跃弧。离开视口后跳跃过渡停止。demo 用 Saved 到 Archived 中性态名，不照搬第三方品牌色。",
+      "description": "原创。水平状态轨上胶囊跳到下一合法态，非法转移轻拒。方向键在邻态间跳，Enter 确认。这是带合法边的状态机跳跃，不是 spine-node-march 竖脊行进，也不是 live-stage-capsule 直播胶囊。减弱动效瞬时切态无跳跃弧。离开视口后跳跃过渡停止。demo 用 Saved 到 Archived 中性态名，不照搬第三方品牌色。",
       "dependencies": [],
       "registryDependencies": [
         "cn",
@@ -4783,7 +4314,7 @@
       "name": "signoff-bead-path",
       "type": "registry:ui",
       "title": "Signoff Bead Path",
-      "description": "原创。水平珠串表示审阅人从 pending 到 signed 的进度。点珠查看短状态，Advance 把当前珠标为已签并激活下一颗。方向键切换珠。这不是 spine-node-march 的竖脊，也不是 funnel-drop-stage 或 scan-rail-progress。连线用低透明度主题色，没有彩带和礼花。减弱动效瞬时切换珠态和连线。离开视口后当前珠微脉冲停止。",
+      "description": "原创。水平珠串表示审阅人从 pending 到 signed 的进度。点珠查看短状态，Advance 把当前珠标为已签并激活下一颗。方向键切换珠。这不是 spine-node-march 的竖脊，也不是 funnel-drop-stage。连线用低透明度主题色，没有彩带和礼花。减弱动效瞬时切换珠态和连线。离开视口后当前珠微脉冲停止。",
       "dependencies": [],
       "registryDependencies": [
         "cn",
@@ -4842,7 +4373,7 @@
       "name": "tether-yank-return",
       "type": "registry:ui",
       "title": "Tether Yank Return",
-      "description": "原创。锚点连着一条可见弹性牵绳和拖柄。拖离时牵绳拉长，阻力随距离增加，松手后至多过冲一次再贴回锚点。方向键步进拉离，Home 或 Esc 回锚，Enter 拉满再回弹。这不是 rubber-band-drag 的列表回弹，也不是 spring-drawer 或 swipe-action-row。说明文案留在牵绳外面。减弱动效时直接贴回锚点。离开视口后回弹停在锚点。",
+      "description": "原创。锚点连着一条可见弹性牵绳和拖柄。拖离时牵绳拉长，阻力随距离增加，松手后至多过冲一次再贴回锚点。方向键步进拉离，Home 或 Esc 回锚，Enter 拉满再回弹。这不是 rubber-band-drag 的列表回弹，也不是 spring-drawer。说明文案留在牵绳外面。减弱动效时直接贴回锚点。离开视口后回弹停在锚点。",
       "dependencies": [
         "motion"
       ],
@@ -4884,7 +4415,7 @@
       "name": "shard-veil-clear",
       "type": "registry:ui",
       "title": "Shard Veil Clear",
-      "description": "原创。短文案卡上覆一层磨砂遮罩。触发后遮罩散成少量碎片，沿边缘快速离框，终态摘掉遮罩和碎片，句子完全可读。Enter 或 Space 揭开，R、Esc 或 Reset 回到遮罩。这不是 fireworks-show，也不是 frost-dot-reveal、petal-dissolve-text 或 perforate-ticket-tear。碎片不超过 12 片，且不盖住正文。减弱动效时直接揭开，没有碎片飞行。离开视口时跳到揭开静帧。",
+      "description": "原创。短文案卡上覆一层磨砂遮罩。触发后遮罩散成少量碎片，沿边缘快速离框，终态摘掉遮罩和碎片，句子完全可读。Enter 或 Space 揭开，R、Esc 或 Reset 回到遮罩。这不是 fireworks-show，也不是 frost-dot-reveal 或 petal-dissolve-text。碎片不超过 12 片，且不盖住正文。减弱动效时直接揭开，没有碎片飞行。离开视口时跳到揭开静帧。",
       "dependencies": [
         "motion"
       ],
@@ -4947,7 +4478,7 @@
       "name": "stanza-rise-enter",
       "type": "registry:ui",
       "title": "Stanza Rise Enter",
-      "description": "原创。阅读栏里的一节 stanza 进入视口后短升入位（轻微 translateY 与不透明度），落稳后静置。方向键和 Page 键步进滚动，Enter 对焦点节重播一次入场。这不是 entrance-presets 的通用入场，也不是 scroll-timeline-reveal、sticky-stack-cards 或 twist-in-card。正文保持可读，没有整屏抢焦。减弱动效时直接停在入位静帧。离开视口时进行中的升起落到已入位。",
+      "description": "原创。阅读栏里的一节 stanza 进入视口后短升入位（轻微 translateY 与不透明度），落稳后静置。方向键和 Page 键步进滚动，Enter 对焦点节重播一次入场。这不是 entrance-presets 的通用入场，也不是 scroll-timeline-reveal 或 sticky-stack-cards。正文保持可读，没有整屏抢焦。减弱动效时直接停在入位静帧。离开视口时进行中的升起落到已入位。",
       "dependencies": [
         "motion"
       ],
@@ -4989,7 +4520,7 @@
       "name": "margin-ink-progress",
       "type": "registry:ui",
       "title": "Margin Ink Progress",
-      "description": "原创。阅读栏一侧的竖向墨迹轨随阅读进度填充，轨上的章节刻度可以点击或用键盘跳转。填充是实线墨迹。方向键微调，方括号或数字跳节，Home 与 End 到两端。这不是 scan-rail-progress 的扫描遮罩，也不是 curved-scrollbar、chapter-dash-seek 或 spine-node-march。进度不自动循环。减弱动效时墨迹直接跳到目标。离开视口后停止插值，进度保持当前值。",
+      "description": "原创。阅读栏一侧的竖向墨迹轨随阅读进度填充，轨上的章节刻度可以点击或用键盘跳转。填充是实线墨迹。方向键微调，方括号或数字跳节，Home 与 End 到两端。这不是 curved-scrollbar、chapter-dash-seek 或 spine-node-march。进度不自动循环。减弱动效时墨迹直接跳到目标。离开视口后停止插值，进度保持当前值。",
       "dependencies": [
         "motion"
       ],
@@ -5010,7 +4541,7 @@
       "name": "verse-cascade-reveal",
       "type": "registry:ui",
       "title": "Verse Cascade Reveal",
-      "description": "原创。多段短 verse 越过各自的滚动阈值后逐段显现，带一点上升，显现后保持可读静置。开始时只有首段全显。方向键和 Page 键步进，Enter 让全部瞬时显现，R 或 Reset 收回。这不是 scroll-split-reveal 的左右劈开，也不是 reveal、frost-dot-reveal、scroll-timeline-reveal 或 particle-dial-reveal。减弱动效时按当前进度瞬时切态，没有 cascade 插值。离开视口时已过阈值的段落保持全显。",
+      "description": "原创。多段短 verse 越过各自的滚动阈值后逐段显现，带一点上升，显现后保持可读静置。开始时只有首段全显。方向键和 Page 键步进，Enter 让全部瞬时显现，R 或 Reset 收回。这不是 scroll-split-reveal 的左右劈开，也不是 reveal、frost-dot-reveal 或 scroll-timeline-reveal。减弱动效时按当前进度瞬时切态，没有 cascade 插值。离开视口时已过阈值的段落保持全显。",
       "dependencies": [
         "motion"
       ],
@@ -5262,7 +4793,7 @@
       "name": "echo-focus-twin",
       "type": "registry:ui",
       "title": "Echo Focus Twin",
-      "description": "原创。键盘把焦点移到控件时，在控件外叠一层很淡的孪生角点或描边，不替换系统光标，也不拿走 focus-visible。孪生层不接收指针，也没有额外的 Tab 位。这不是 target-cursor，也不是 border-focus-strip、presence-name-cursors 或 true-focus。默认只响应键盘焦点，并用角点避开双环。减弱动效时只留一帧静态描边，没有脉冲。离开视口时停掉进入动画。",
+      "description": "原创。键盘把焦点移到控件时，在控件外叠一层很淡的孪生角点或描边，不替换系统光标，也不拿走 focus-visible。孪生层不接收指针，也没有额外的 Tab 位。这不是 target-cursor，也不是 presence-name-cursors 或 true-focus。默认只响应键盘焦点，并用角点避开双环。减弱动效时只留一帧静态描边，没有脉冲。离开视口时停掉进入动画。",
       "dependencies": [
         "motion"
       ],
@@ -5481,7 +5012,7 @@
       "name": "caret-welcome-ring",
       "type": "registry:ui",
       "title": "Caret Welcome Ring",
-      "description": "原创。文本字段获得焦点时，插入符做一次短促欢迎，檐口同时亮起四角环或一条下划线，然后停住。字段始终可编辑，系统插入符不会被换掉。装饰层不接收指针。这不是 border-focus-strip 的边条扫过，也不是 echo-focus-twin、true-focus、spotlight-focus-blur 或 buzz-rim-flash。没有整页闪，也没有声音。减弱动效时环停在静帧，不再向外扩张。离开视口时卸掉环和欢迎插入符，已输入的文字保留。",
+      "description": "原创。文本字段获得焦点时，插入符做一次短促欢迎，檐口同时亮起四角环或一条下划线，然后停住。字段始终可编辑，系统插入符不会被换掉。装饰层不接收指针。这不是 echo-focus-twin、true-focus、spotlight-focus-blur 或 buzz-rim-flash。没有整页闪，也没有声音。减弱动效时环停在静帧，不再向外扩张。离开视口时卸掉环和欢迎插入符，已输入的文字保留。",
       "dependencies": [
         "motion"
       ],
@@ -5502,7 +5033,7 @@
       "name": "float-label-settle",
       "type": "registry:ui",
       "title": "Float Label Settle",
-      "description": "原创。标签从字段内的占位位置上浮，或从左侧滑入，然后落在檐口上方或字段旁侧。有焦点或有文字时保持浮起，清空并失焦后回到占位。标签是真正的 label，不挡住输入。这不是 placeholder-vanish-input 的占位消失，也不是 scratch-line-field 或 border-focus-strip。标签不会飞出组件。减弱动效时瞬时切到浮起或回落。离开视口时停住当前落点。",
+      "description": "原创。标签从字段内的占位位置上浮，或从左侧滑入，然后落在檐口上方或字段旁侧。有焦点或有文字时保持浮起，清空并失焦后回到占位。标签是真正的 label，不挡住输入。这不是 placeholder-vanish-input 的占位消失，也不是 scratch-line-field。标签不会飞出组件。减弱动效时瞬时切到浮起或回落。离开视口时停住当前落点。",
       "dependencies": [
         "motion"
       ],
@@ -5565,7 +5096,7 @@
       "name": "meter-rule-ticks",
       "type": "registry:ui",
       "title": "Meter Rule Ticks",
-      "description": "原创。输入口令时，一条短计量更新，旁边的规则用勾或虚线空框标出是否满足，并写出 Empty、Weak、Fair 或 Strong。强度不靠颜色单独表达。可以显示或隐藏口令。这不是 strength-segment-fill 的分段条，也不是 stress-band-meter、gauge-sentiment-sweep 或 hold-fill-commit。规则是本地假检查，没有新的强度库。减弱动效时计量直接跳到当前档。离开视口时停住插值，当前档位和勾保留。",
+      "description": "原创。输入口令时，一条短计量更新，旁边的规则用勾或虚线空框标出是否满足，并写出 Empty、Weak、Fair 或 Strong。强度不靠颜色单独表达。可以显示或隐藏口令。这不是 strength-segment-fill 的分段条，也不是 gauge-sentiment-sweep 或 hold-fill-commit。规则是本地假检查，没有新的强度库。减弱动效时计量直接跳到当前档。离开视口时停住插值，当前档位和勾保留。",
       "dependencies": [
         "motion"
       ],
@@ -5607,7 +5138,7 @@
       "name": "grip-lift-rise",
       "type": "registry:ui",
       "title": "Grip Lift Rise",
-      "description": "原创。按住行首拖柄时，该行短促抬起：阴影托板或一次微缩放，确认已经抓起。抬起层不接收指针。键盘可 Tab 到拖柄，Space 或 Enter 抓起，方向键或 Move 调序，Release 落位，Esc 或 Cancel 回到抓起前的顺序。只有拖柄接管手势，页面仍可滚动。这不是 hover-lift-glow 的悬停抬起，也不是 paint-lift-rail、press-snap-beacon 或 sortable-list 的整表重排。没有声音。减弱动效时直接停在抬起静帧。离开视口时打断抬起动画，并停在当前静帧。",
+      "description": "原创。按住行首拖柄时，该行短促抬起：阴影托板或一次微缩放，确认已经抓起。抬起层不接收指针。键盘可 Tab 到拖柄，Space 或 Enter 抓起，方向键或 Move 调序，Release 落位，Esc 或 Cancel 回到抓起前的顺序。只有拖柄接管手势，页面仍可滚动。这不是 hover-lift-glow 的悬停抬起，也不是 press-snap-beacon 或 sortable-list 的整表重排。没有声音。减弱动效时直接停在抬起静帧。离开视口时打断抬起动画，并停在当前静帧。",
       "dependencies": [
         "motion"
       ],
@@ -5762,34 +5293,6 @@
           "path": "registry/effects/curtain-route-transition.tsx",
           "type": "registry:ui",
           "target": "components/ui/curtain-route-transition.tsx"
-        }
-      ]
-    },
-    {
-      "name": "fluid-ink-cursor",
-      "type": "registry:ui",
-      "title": "Fluid Ink Cursor",
-      "description": "原创。在组件自己的矩形里用多 pass 流体画墨迹。指针按下并移动，或触屏拖动，都会注入速度和颜色；松开或离开后墨迹消退。不盖住视口，也不替换系统光标。colors 不传时读取组件根上的 --primary、--chart-2、--chart-4，不读 documentElement。这不是 cursor-follow，也不是 cursor-trail 或 brim-flick-ink。没有新依赖。减弱动效不挂 canvas。没有 WebGL 时停在同一张静帧。离开视口或页面隐藏时停止绘制，卸载时释放 context。设备像素比上限 1.5。",
-      "dependencies": [],
-      "registryDependencies": [
-        "cn",
-        "use-prefers-reduced-motion"
-      ],
-      "files": [
-        {
-          "path": "registry/effects/fluid-ink-cursor.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/fluid-ink-cursor.tsx"
-        },
-        {
-          "path": "registry/effects/gl/gl-loop.tsx",
-          "type": "registry:file",
-          "target": "components/ui/gl/gl-loop.tsx"
-        },
-        {
-          "path": "registry/effects/fluid-ink-shaders.ts",
-          "type": "registry:file",
-          "target": "components/ui/fluid-ink-shaders.ts"
         }
       ]
     },
@@ -6136,26 +5639,6 @@
           "path": "registry/hooks/use-animation-active.ts",
           "type": "registry:hook",
           "target": "hooks/use-animation-active.ts"
-        }
-      ]
-    },
-    {
-      "name": "code-token-shift",
-      "type": "registry:ui",
-      "title": "Code Token Shift",
-      "description": "在代码步骤间按稳定 ID 移动相同的片段，展示链式调用换行和新增排序。减弱动效时直接显示新步骤。",
-      "dependencies": [],
-      "registryDependencies": [],
-      "files": [
-        {
-          "path": "registry/effects/code-token-shift.tsx",
-          "type": "registry:ui",
-          "target": "components/ui/code-token-shift.tsx"
-        },
-        {
-          "path": "registry/hooks/use-prefers-reduced-motion.ts",
-          "type": "registry:hook",
-          "target": "hooks/use-prefers-reduced-motion.ts"
         }
       ]
     },

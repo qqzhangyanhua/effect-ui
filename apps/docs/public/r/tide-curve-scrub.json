@@ -3,7 +3,7 @@
   "name": "tide-curve-scrub",
   "type": "registry:ui",
   "title": "Tide Curve Scrub",
-  "description": "原创。合成潮位面积曲线，拖竖线或按 Play 读出米数和涨落。峰谷点可以吸附。方向键微调，空格启停。站名只用 Station A。这是可 scrub 的潮位周期，不是 ridge-profile-scrub 的海拔剖面，也不是 sea-waves-background 的装饰海浪。减弱动效瞬时切读数，不再自动播放。离开视口后播放停止。",
+  "description": "原创。合成潮位面积曲线，拖竖线或按 Play 读出米数和涨落。峰谷点可以吸附。方向键微调，空格启停。站名只用 Station A。这是可 scrub 的潮位周期，不是 sea-waves-background 的装饰海浪。减弱动效瞬时切读数，不再自动播放。离开视口后播放停止。",
   "dependencies": [
     "motion"
   ],

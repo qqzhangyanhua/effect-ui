@@ -3,7 +3,7 @@
   "name": "hex-trail-claim",
   "type": "registry:ui",
   "title": "Hex Trail Claim",
-  "description": "原创。浅色底上一条弯曲的六边形探路，滑杆或方向键让格子依次点亮，底部显示 explored 百分比。Home 和 End 跳到两端。这是单列蜂窝认领，不是 hex-zone-hotspots 的热区，也不是 scan-rail-progress 的扫描条。减弱动效瞬时点亮，没有逐格弹簧。离开视口后自动认领停止。",
+  "description": "原创。浅色底上一条弯曲的六边形探路，滑杆或方向键让格子依次点亮，底部显示 explored 百分比。Home 和 End 跳到两端。这是单列蜂窝认领，不是 hex-zone-hotspots 的热区。减弱动效瞬时点亮，没有逐格弹簧。离开视口后自动认领停止。",
   "dependencies": [
     "motion"
   ],

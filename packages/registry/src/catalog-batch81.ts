@@ -89,7 +89,7 @@ export const batch81ShowcaseComponents: ComponentMeta[] = [
     batch: 81,
     title: "Funnel Drop Stage",
     description:
-      "原创。竖直漏斗宽条逐级收窄，点选某级高亮并显示掉量百分比。方向键切级，Enter 锁定。这是漏斗掉量图，不是 stage-lane-flow 多泳道，也不是 strip-step-expand 条带展开，更不是 color-step-rail 色阶轨。减弱动效瞬时切高亮无宽度 morph。demo 用中性 Visits 到 Buy 文案，不用建站商标。",
+      "原创。竖直漏斗宽条逐级收窄，点选某级高亮并显示掉量百分比。方向键切级，Enter 锁定。这是漏斗掉量图，不是 stage-lane-flow 多泳道，也不是 strip-step-expand 条带展开。减弱动效瞬时切高亮无宽度 morph。demo 用中性 Visits 到 Buy 文案，不用建站商标。",
     layer: "effect",
     effectCategory: "showcase",
     source: "original",
@@ -114,7 +114,7 @@ export const batch81ShowcaseComponents: ComponentMeta[] = [
     batch: 81,
     title: "Status Rail Hop",
     description:
-      "原创。水平状态轨上胶囊跳到下一合法态，非法转移轻拒。方向键在邻态间跳，Enter 确认。这是带合法边的状态机跳跃，不是 spine-node-march 竖脊行进，也不是 live-stage-capsule 直播胶囊，更不是 swipe-style-cycle 样式循环。减弱动效瞬时切态无跳跃弧。离开视口后跳跃过渡停止。demo 用 Saved 到 Archived 中性态名，不照搬第三方品牌色。",
+      "原创。水平状态轨上胶囊跳到下一合法态，非法转移轻拒。方向键在邻态间跳，Enter 确认。这是带合法边的状态机跳跃，不是 spine-node-march 竖脊行进，也不是 live-stage-capsule 直播胶囊。减弱动效瞬时切态无跳跃弧。离开视口后跳跃过渡停止。demo 用 Saved 到 Archived 中性态名，不照搬第三方品牌色。",
     layer: "effect",
     effectCategory: "showcase",
     source: "original",

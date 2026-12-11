@@ -1,13 +1,11 @@
 // @vitest-environment jsdom
 
 import { afterEach, beforeAll, expect, test } from "vitest"
-import { cleanup, fireEvent, render, screen, within } from "@testing-library/react"
-import userEvent from "@testing-library/user-event"
+import { cleanup, fireEvent, render, within } from "@testing-library/react"
 import "@testing-library/jest-dom/vitest"
 
 import { LatticeLoader } from "./lattice-loader"
 import { PulseHeart } from "./pulse-heart"
-import { WarmTooltip } from "./warm-tooltip"
 
 function installMatchMedia(reduce = false) {
   window.matchMedia = (query: string) =>
@@ -51,18 +49,6 @@ test("canonical props match the previous render", () => {
   const pairs = [
     [render(<PulseHeart />), render(<PulseHeart duration={350} scale={1} />)],
     [render(<LatticeLoader />), render(<LatticeLoader size={6} gap={6} />)],
-    [
-      render(
-        <WarmTooltip content="说明">
-          <button type="button">悬停</button>
-        </WarmTooltip>,
-      ),
-      render(
-        <WarmTooltip content="说明" intensity={1}>
-          <button type="button">悬停</button>
-        </WarmTooltip>,
-      ),
-    ],
   ] as const
   for (const [omit, start] of pairs) {
     expect(markup(start.container)).toBe(markup(omit.container))
@@ -82,47 +68,6 @@ test("new props change the painted result", () => {
 
   const heart = render(<PulseHeart duration={200} scale={1.6} />)
   fireEvent.click(within(heart.container).getByRole("button"))
-})
-
-test("warm tooltip intensity replaces the glow shadow", async () => {
-  installMatchMedia(false)
-  const user = userEvent.setup()
-  render(
-    <WarmTooltip content="说明" glow intensity={0.45}>
-      <button type="button">悬停</button>
-    </WarmTooltip>,
-  )
-  await user.tab()
-  const tip = await screen.findByRole("tooltip")
-  expect(tip.className).not.toContain("shadow-[0_0_24px")
-  expect(tip.style.boxShadow).toBe("0 0 10.8px color-mix(in oklab, var(--primary) 25%, transparent)")
-  cleanup()
-
-  const sameUser = userEvent.setup()
-  render(
-    <WarmTooltip content="说明" glow intensity={1}>
-      <button type="button">原光</button>
-    </WarmTooltip>,
-  )
-  await sameUser.tab()
-  const kept = await screen.findByRole("tooltip")
-  expect(kept.className).toContain("shadow-[0_0_24px_color-mix(in_oklab,var(--primary)_55%,transparent)]")
-  expect(kept.style.boxShadow).toBe("")
-})
-
-test("reduced motion turns warm tooltip glow off", async () => {
-  installMatchMedia(true)
-  const user = userEvent.setup()
-  render(
-    <WarmTooltip content="说明" glow intensity={0.45}>
-      <button type="button">悬停</button>
-    </WarmTooltip>,
-  )
-  await user.tab()
-  const tip = await screen.findByRole("tooltip")
-  expect(tip).toHaveAttribute("data-glow", "false")
-  expect(tip.className).toContain("animate-none")
-  expect(tip.style.boxShadow).toBe("")
 })
 
 test("reduced motion keeps the fallback", () => {

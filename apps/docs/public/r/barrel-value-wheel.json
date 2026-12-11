@@ -3,7 +3,7 @@
   "name": "barrel-value-wheel",
   "type": "registry:ui",
   "title": "Barrel Value Wheel",
-  "description": "原创。竖直滚筒选一个数值，正中间最大，上下按圆柱透视变淡变小，松手吸附。方向键和滚轮步进，快拖会带一点惯性。这不是 particle-dial-reveal 的粒子拨盘，也不是轨道动作环或翻牌字。减弱动效改成选择框和上下按钮，不再透视。离开视口后惯性帧停止。",
+  "description": "原创。竖直滚筒选一个数值，正中间最大，上下按圆柱透视变淡变小，松手吸附。方向键和滚轮步进，快拖会带一点惯性。这不是轨道动作环或翻牌字。减弱动效改成选择框和上下按钮，不再透视。离开视口后惯性帧停止。",
   "dependencies": [],
   "registryDependencies": [
     "cn",

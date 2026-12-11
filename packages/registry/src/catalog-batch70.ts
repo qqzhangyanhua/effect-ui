@@ -125,7 +125,7 @@ export const batch70MicroComponents: ComponentMeta[] = [
     batch: 70,
     title: "Slide Rail Confirm",
     description:
-      "原创。胶囊轨上的拇指要滑到阈值才确认，没到就弹簧弹回；成功后轨道填满并停在对勾，直到 Reset。方向键只改进度，Enter 到了阈值才提交。这不是 slide-to-confirm 松手归零的滑块，也不是 swipe-action-row 的列表侧滑，更不是 hold-fill-commit 的长按。减弱动效改成一键 Confirm。离开视口后回弹帧停止。",
+      "原创。胶囊轨上的拇指要滑到阈值才确认，没到就弹簧弹回；成功后轨道填满并停在对勾，直到 Reset。方向键只改进度，Enter 到了阈值才提交。这不是 slide-to-confirm 松手归零的滑块，也不是 hold-fill-commit 的长按。减弱动效改成一键 Confirm。离开视口后回弹帧停止。",
     layer: "effect",
     effectCategory: "micro",
     source: "original",

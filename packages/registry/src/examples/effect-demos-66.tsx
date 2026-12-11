@@ -1,6 +1,5 @@
 "use client"
 
-import { DragRateTiles } from "../effects/drag-rate-tiles"
 import { RadialHotspotLabels } from "../effects/radial-hotspot-labels"
 import { ScrollSplitReveal } from "../effects/scroll-split-reveal"
 import { SliceShiftText } from "../effects/slice-shift-text"
@@ -88,22 +87,6 @@ export function SpotlightFocusBlurDemo({
   return (
     <div className="w-full px-6 py-10">
       <SpotlightFocusBlur blur={blur} glow={glow} pace={pace} />
-    </div>
-  )
-}
-
-export function DragRateTilesDemo({
-  threshold = 0.34,
-  snap = 0.8,
-  pace = 1,
-}: {
-  threshold?: number
-  snap?: number
-  pace?: number
-} = {}) {
-  return (
-    <div className="w-full px-6 py-10">
-      <DragRateTiles threshold={threshold} snap={snap} pace={pace} />
     </div>
   )
 }

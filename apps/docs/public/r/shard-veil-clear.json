@@ -3,7 +3,7 @@
   "name": "shard-veil-clear",
   "type": "registry:ui",
   "title": "Shard Veil Clear",
-  "description": "原创。短文案卡上覆一层磨砂遮罩。触发后遮罩散成少量碎片，沿边缘快速离框，终态摘掉遮罩和碎片，句子完全可读。Enter 或 Space 揭开，R、Esc 或 Reset 回到遮罩。这不是 fireworks-show，也不是 frost-dot-reveal、petal-dissolve-text 或 perforate-ticket-tear。碎片不超过 12 片，且不盖住正文。减弱动效时直接揭开，没有碎片飞行。离开视口时跳到揭开静帧。",
+  "description": "原创。短文案卡上覆一层磨砂遮罩。触发后遮罩散成少量碎片，沿边缘快速离框，终态摘掉遮罩和碎片，句子完全可读。Enter 或 Space 揭开，R、Esc 或 Reset 回到遮罩。这不是 fireworks-show，也不是 frost-dot-reveal 或 petal-dissolve-text。碎片不超过 12 片，且不盖住正文。减弱动效时直接揭开，没有碎片飞行。离开视口时跳到揭开静帧。",
   "dependencies": [
     "motion"
   ],

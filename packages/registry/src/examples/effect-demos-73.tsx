@@ -5,7 +5,6 @@ import { CurveFocusRail } from "../effects/curve-focus-rail"
 import { LiveStageCapsule } from "../effects/live-stage-capsule"
 import { SolarOrbitScrub } from "../effects/solar-orbit-scrub"
 import { StrengthSegmentFill } from "../effects/strength-segment-fill"
-import { SwipeStyleCycle } from "../effects/swipe-style-cycle"
 
 export function SolarOrbitScrubDemo({
   pace = 1,
@@ -57,24 +56,6 @@ export function StrengthSegmentFillDemo({
   return (
     <div className="w-full max-w-md px-6 py-10">
       <StrengthSegmentFill pace={pace} intensity={intensity} segments={segments} rules={rules} />
-    </div>
-  )
-}
-
-export function SwipeStyleCycleDemo({
-  pace = 1,
-  intensity = 0.7,
-  count = 3,
-  threshold = 0.28,
-}: {
-  pace?: number
-  intensity?: number
-  count?: number
-  threshold?: number
-} = {}) {
-  return (
-    <div className="w-full max-w-md px-6 py-10">
-      <SwipeStyleCycle pace={pace} intensity={intensity} count={count} threshold={threshold} />
     </div>
   )
 }

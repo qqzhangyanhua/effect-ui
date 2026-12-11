@@ -1,6 +1,6 @@
 import type { ComponentMeta, PropDoc } from "./catalog"
 
-/** 第 58 批调研，catalog batch 64。六个原创交互，灵感来自 Mobbin，没有移植头。 */
+/** 第 58 批调研，catalog batch 64。五个原创交互，灵感来自 Mobbin，没有移植头。 */
 const className: PropDoc = {
   name: "className",
   type: "string",
@@ -120,35 +120,6 @@ export const batch64ShowcaseComponents: ComponentMeta[] = [
       { name: "lineOpacity", type: "number", defaultValue: "0.55", description: "未展开时连线的不透明度。", control: { kind: "range", value: 0.55, min: 0.1, max: 1, step: 0.05, group: "外观" } },
       { name: "hotspots", type: "readonly RadialHotspot[]", description: "标签。每项含 id、title、detail。省略时用五条内置说明。" },
       { name: "onOpenChange", type: "(id: string | null) => void", description: "展开或收起时调用。收起为 null。" },
-      className,
-    ],
-  },
-]
-
-export const batch64MicroComponents: ComponentMeta[] = [
-  {
-    name: "drag-rate-tiles",
-    batch: 64,
-    title: "Drag Rate Tiles",
-    description:
-      "原创。把卡片拖过左右的「不爱 / 爱」落区后弹出并记分。没过阈值时按 snap 弹回，snap 为 0 则停在松手的地方。左方向键不爱，右方向键喜欢。这不是 rubber-band-drag 的橡皮筋，也不是 sortable-list 的重排。减弱动效时立刻记分，卡片不再飞出。",
-    layer: "effect",
-    effectCategory: "micro",
-    source: "original",
-    type: "registry:ui",
-    file: "effects/drag-rate-tiles.tsx",
-    target: "components/ui/drag-rate-tiles.tsx",
-    presets: [
-      { name: "loose", label: "宽松", values: { threshold: 0.5, snap: 0.35, pace: 0.7 } },
-      { name: "default", label: "默认", values: { threshold: 0.34, snap: 0.8, pace: 1 } },
-      { name: "crisp", label: "干脆", values: { threshold: 0.2, snap: 1, pace: 1.6 } },
-    ],
-    props: [
-      { name: "threshold", type: "number", defaultValue: "0.34", description: "记分所需的拖动距离，占卡片宽度的比例。", control: { kind: "range", value: 0.34, min: 0.16, max: 0.62, step: 0.02, group: "交互" } },
-      { name: "snap", type: "number", defaultValue: "0.8", description: "没过阈值时弹回的力度。0 停在松手处。", control: { kind: "range", value: 0.8, min: 0, max: 1, step: 0.05, group: "交互" } },
-      { name: "pace", type: "number", defaultValue: "1", description: "弹出和弹回的速度倍数。", control: { kind: "range", value: 1, min: 0.4, max: 2, step: 0.1, group: "动画" } },
-      { name: "tiles", type: "readonly DragRateTile[]", description: "卡片。每项含 id、title、note。省略时用四张内置卡片。" },
-      { name: "onRate", type: "(id: string, value: DragRateValue) => void", description: "记成 love 或 skip 时调用。" },
       className,
     ],
   },

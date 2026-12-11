@@ -83,7 +83,7 @@ test("默认包住子元素，进入视口后播一次", async () => {
   expect(root).toHaveAttribute("data-from", "up")
   expect(root?.className).not.toContain("bg-card")
   await waitFor(() => expect(root).toHaveAttribute("data-state", "shown"))
-  expect(view.getByText("任意一块内容")).toBeVisible()
+  await waitFor(() => expect(view.getByText("任意一块内容")).toBeVisible())
 })
 
 test("还没进视口时保持等待，滑入方向写在属性上", () => {

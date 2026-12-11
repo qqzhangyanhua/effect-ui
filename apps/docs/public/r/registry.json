@@ -6248,6 +6248,56 @@
           "target": "components/ui/contour-level-sweep.tsx"
         }
       ]
+    },
+    {
+      "name": "dolly-zoom-stage",
+      "type": "registry:ui",
+      "title": "Dolly Zoom Stage",
+      "description": "拖动机位，中心标牌保持同一高度，远处门框随滑动变焦放大或缩小。可一键切到远、近两端。",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/effects/dolly-zoom-stage.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/dolly-zoom-stage.tsx"
+        }
+      ]
+    },
+    {
+      "name": "euclidean-rhythm-rings",
+      "type": "registry:ui",
+      "title": "Euclidean Rhythm Rings",
+      "description": "两条 16 步节奏环共用播放头。调节击打数和内圈偏移，观察重合次数。默认同为 4 击且重合 4 次。",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/effects/euclidean-rhythm-rings.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/euclidean-rhythm-rings.tsx"
+        },
+        {
+          "path": "registry/hooks/use-prefers-reduced-motion.ts",
+          "type": "registry:hook",
+          "target": "hooks/use-prefers-reduced-motion.ts"
+        }
+      ]
+    },
+    {
+      "name": "onion-skin-scrub",
+      "type": "registry:ui",
+      "title": "Onion Skin Scrub",
+      "description": "逐帧查看弹跳球。当前帧实色，前后帧以不同线型叠影。触地帧可同时读出压扁和位移。",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/effects/onion-skin-scrub.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/onion-skin-scrub.tsx"
+        }
+      ]
     }
   ]
 }

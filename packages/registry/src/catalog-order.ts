@@ -315,5 +315,8 @@ export const componentOrder = [
   "package-net-fold",
   "occlusion-light-stage",
   "contour-level-sweep",
+  "dolly-zoom-stage",
+  "euclidean-rhythm-rings",
+  "onion-skin-scrub",
 ] as const
 

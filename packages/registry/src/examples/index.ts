@@ -62,6 +62,7 @@ import * as effectDemos96 from "./effect-demos-96"
 import * as effectDemos95 from "./effect-demos-95"
 import * as effectDemos97 from "./effect-demos-97"
 import * as effectDemos98 from "./effect-demos-98"
+import * as effectDemos99 from "./effect-demos-99"
 
 import * as uiDemos6 from "./ui-demos-6"
 
@@ -373,6 +374,9 @@ const demoMap: Record<string, ComponentType> = {
   "package-net-fold": effectDemos98.PackageNetFoldDemo,
   "occlusion-light-stage": effectDemos98.OcclusionLightStageDemo,
   "contour-level-sweep": effectDemos98.ContourLevelSweepDemo,
+  "dolly-zoom-stage": effectDemos99.DollyZoomStageDemo,
+  "euclidean-rhythm-rings": effectDemos99.EuclideanRhythmRingsDemo,
+  "onion-skin-scrub": effectDemos99.OnionSkinScrubDemo,
   "ascii-halftone-filter": effectDemos93.AsciiHalftoneFilterDemo,
 }
 

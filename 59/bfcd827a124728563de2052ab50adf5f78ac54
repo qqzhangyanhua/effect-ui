@@ -1,0 +1,59 @@
+CREDITS.md
+  s_87296165b575ef::t_81a78fad6d449c 94-95
+README.md
+  s_87296165b575ef::t_298f7ee03d5b67 437-444
+apps/docs/lib/component-added-dates.ts
+  s_87296165b575ef::t_ddad93a41c8106 192,204,277
+apps/docs/public/r/progress-track-handoff.json
+  s_87296165b575ef::t_afaea7d7710fda 1-23
+apps/docs/public/r/registry.json
+  s_87296165b575ef::t_95a156b6b63fe3 5829-5893
+apps/docs/public/r/responsive-crop-preview.json
+  s_87296165b575ef::t_ed18a8719e9a2e 1-29
+apps/docs/public/r/two-ink-registration.json
+  s_87296165b575ef::t_37a64f18fef6a6 1-23
+packages/registry/src/catalog-batch99.ts
+  s_87296165b575ef::t_2cdeaf32ef4ecf 1-192
+packages/registry/src/catalog-effect-loaders.ts
+  s_87296165b575ef::t_bcd1c9f45cecb8 2,99
+packages/registry/src/catalog-effect-showcase.ts
+  s_87296165b575ef::t_4c6ee32a423acc 6,307
+packages/registry/src/catalog-order.ts
+  s_87296165b575ef::t_a2607e76e549ce 297-299
+packages/registry/src/effects/progress-track-handoff.test.tsx
+  s_87296165b575ef::t_ac2fa135368994 1-103
+packages/registry/src/effects/progress-track-handoff.tsx
+  s_87296165b575ef::t_4aa9e6a4a23b41 1-203
+packages/registry/src/effects/responsive-crop-preview-artwork.tsx
+  s_87296165b575ef::t_a22030a7259bc3 1-174
+packages/registry/src/effects/responsive-crop-preview.test.tsx
+  s_87296165b575ef::t_e349102d06f2b7 1-328
+packages/registry/src/effects/responsive-crop-preview.tsx
+  s_87296165b575ef::t_efed3a505c7f09 1-469
+packages/registry/src/effects/two-ink-registration.test.tsx
+  s_87296165b575ef::t_c2fa0d45717f50 1-100
+packages/registry/src/effects/two-ink-registration.tsx
+  s_87296165b575ef::t_35e6e91a3fa2ca 1-413
+packages/registry/src/examples/effect-demos-101.tsx
+  s_87296165b575ef::t_61508e11199551 1-155
+packages/registry/src/examples/index.ts
+  s_87296165b575ef::t_18268522fcc4fb 67,358-360
+registry.json
+  s_87296165b575ef::t_d9669c226bbfdb 5829-5893
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.6.23",
+  "base_commit_sha": "59bfcd827a124728563de2052ab50adf5f78ac54",
+  "prompts": {},
+  "sessions": {
+    "s_87296165b575ef": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2644d-30a6-7491-8d7e-be3675489295",
+        "model": "unknown"
+      },
+      "human_author": "张艳华 <939593210@qq.com>"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+docs/research/effect-opportunities-batch98.md
+  s_35e360748613ab::t_3c7687a9565269 1-41
+registry.json
+  s_35e360748613ab::t_2ad42ffe5db581 6301-6345
+packages/registry/src/catalog-batch98.ts
+  s_35e360748613ab::t_31eade6aca802f 1-46
+CREDITS.md
+  s_35e360748613ab::t_0e0956c9846f44 92-93
+apps/docs/public/r/stereo-phase-scope.json
+  s_35e360748613ab::t_2ad42ffe5db581 1-17
+apps/docs/public/r/cycloid-trace-stage.json
+  s_35e360748613ab::t_2ad42ffe5db581 1-17
+packages/registry/src/examples/effect-demos-100.tsx
+  s_35e360748613ab::t_8990498e36ea01 1-29
+apps/docs/public/r/registry.json
+  s_35e360748613ab::t_2ad42ffe5db581 6301-6345
+packages/registry/src/examples/index.ts
+  s_35e360748613ab::t_4a4284f737fd1a 66,381-383
+README.md
+  s_35e360748613ab::t_8a316ddf48cf7d 440-447
+packages/registry/src/catalog-effect-showcase.ts
+  s_35e360748613ab::t_fdf5da78c1181a 5,305
+packages/registry/src/effects/cycloid-trace-stage.tsx
+  s_35e360748613ab::t_bcae20cf86ce43 1-22,24-69
+  s_35e360748613ab::t_73d71d32332665 23
+apps/docs/public/r/projection-distortion-morph.json
+  s_35e360748613ab::t_2ad42ffe5db581 1-17
+packages/registry/src/effects/phase-projection-cycloid.test.tsx
+  s_35e360748613ab::t_1c2727ad5a1408 1-45
+packages/registry/src/effects/stereo-phase-scope.tsx
+  s_35e360748613ab::t_de524f64bbfc7b 1-76
+packages/registry/src/catalog-order.ts
+  s_35e360748613ab::t_46dc86cba4055a 321-323
+packages/registry/src/effects/projection-distortion-morph.tsx
+  s_35e360748613ab::t_ee918c39e32bed 1-150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.6.23",
+  "base_commit_sha": "13e452962e3d24247e01477d33c48cc3e73d4b01",
+  "prompts": {},
+  "sessions": {
+    "s_35e360748613ab": {
+      "agent_id": {
+        "tool": "grok",
+        "id": "01a26357-ce2a-7451-aa69-1ebba56c0e4c",
+        "model": "grok-4.6"
+      },
+      "human_author": "张艳华 <939593210@qq.com>"
+    }
+  }
+}

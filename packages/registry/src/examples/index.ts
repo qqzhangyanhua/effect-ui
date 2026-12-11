@@ -63,6 +63,7 @@ import * as effectDemos95 from "./effect-demos-95"
 import * as effectDemos97 from "./effect-demos-97"
 import * as effectDemos98 from "./effect-demos-98"
 import * as effectDemos99 from "./effect-demos-99"
+import * as effectDemos100 from "./effect-demos-100"
 
 import * as uiDemos6 from "./ui-demos-6"
 
@@ -377,6 +378,9 @@ const demoMap: Record<string, ComponentType> = {
   "dolly-zoom-stage": effectDemos99.DollyZoomStageDemo,
   "euclidean-rhythm-rings": effectDemos99.EuclideanRhythmRingsDemo,
   "onion-skin-scrub": effectDemos99.OnionSkinScrubDemo,
+  "stereo-phase-scope": effectDemos100.StereoPhaseScopeDemo,
+  "projection-distortion-morph": effectDemos100.ProjectionDistortionMorphDemo,
+  "cycloid-trace-stage": effectDemos100.CycloidTraceStageDemo,
   "ascii-halftone-filter": effectDemos93.AsciiHalftoneFilterDemo,
 }
 

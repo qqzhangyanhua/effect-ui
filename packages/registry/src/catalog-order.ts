@@ -318,5 +318,8 @@ export const componentOrder = [
   "dolly-zoom-stage",
   "euclidean-rhythm-rings",
   "onion-skin-scrub",
+  "stereo-phase-scope",
+  "projection-distortion-morph",
+  "cycloid-trace-stage",
 ] as const
 

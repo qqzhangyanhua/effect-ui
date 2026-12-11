@@ -89,3 +89,5 @@ Batch 95 的代码片段、轨道与网版均为原创。词元位置切换参�
 Batch 96 的纸盒刀模与印花、纸剧场平面和双峰地形数据均由本项目原创绘制与实现。折叠、可见区和水位交互的观察来源见[第 96 批调研](docs/research/effect-opportunities-batch96.md)。
 
 Batch 97 的走廊几何、节拍分布和弹跳姿态均为本项目原创。滑动变焦、欧几里得节奏和逐帧叠影的观察来源见[第 97 批调研](docs/research/effect-opportunities-batch97.md)。
+
+Batch 98 的正弦采样、经纬网、地表小圆和滚动圆均为本项目原创。利萨如相位、地图投影和摆线的观察来源见[第 98 批调研](docs/research/effect-opportunities-batch98.md)。

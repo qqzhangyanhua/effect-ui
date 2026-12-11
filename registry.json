@@ -6298,6 +6298,51 @@
           "target": "components/ui/onion-skin-scrub.tsx"
         }
       ]
+    },
+    {
+      "name": "stereo-phase-scope",
+      "type": "registry:ui",
+      "title": "Stereo Phase Scope",
+      "description": "调节两条同频正弦的相位差。XY 图从正斜线变成圆再变成负斜线，单声道混合在 180° 拉平。",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/effects/stereo-phase-scope.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/stereo-phase-scope.tsx"
+        }
+      ]
+    },
+    {
+      "name": "projection-distortion-morph",
+      "type": "registry:ui",
+      "title": "Projection Distortion Morph",
+      "description": "在球面墨卡托和正弦等面积投影之间切换。比较赤道与 60° 两个同半径小圆的面积。",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/effects/projection-distortion-morph.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/projection-distortion-morph.tsx"
+        }
+      ]
+    },
+    {
+      "name": "cycloid-trace-stage",
+      "type": "registry:ui",
+      "title": "Cycloid Trace Stage",
+      "description": "圆沿直线滚动，轮缘一点画出摆线。顶点高度是直径，终点水平位移等于一周弧长。",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "registry/effects/cycloid-trace-stage.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/cycloid-trace-stage.tsx"
+        }
+      ]
     }
   ]
 }

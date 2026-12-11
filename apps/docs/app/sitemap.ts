@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: baseUrl },
     { url: `${baseUrl}/docs` },
+    { url: `${baseUrl}/docs/changelog` },
     ...visibleComponents.map((item) => ({
       url: `${baseUrl}/docs/${item.name}`,
     })),

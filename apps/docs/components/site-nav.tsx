@@ -57,6 +57,20 @@ function SiteNav({ onSelectCurrent }: { onSelectCurrent?: () => void }) {
       >
         开始
       </Link>
+      <Link
+        href="/docs/changelog"
+        onClick={() => {
+          if (pathname === "/docs/changelog") onSelectCurrent?.()
+        }}
+        aria-current={pathname === "/docs/changelog" ? "page" : undefined}
+        className={
+          pathname === "/docs/changelog"
+            ? "mb-6 block rounded-md bg-sidebar-accent px-2 py-1.5 text-sm text-sidebar-accent-foreground"
+            : "mb-6 block rounded-md px-2 py-1.5 text-sm text-sidebar-foreground/80 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground"
+        }
+      >
+        新增记录
+      </Link>
       {groups.map((group) => {
         if (group.key === "topics") {
           return (

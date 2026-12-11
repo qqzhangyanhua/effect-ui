@@ -19,6 +19,11 @@ function DocsIndexPage() {
           这是一个 shadcn 风格的组件注册表：组件源码复制进你的仓库，由你持有、改主题、改实现。
           文档站展示每个组件的预览、源码和 props。
         </p>
+        <p>
+          <Link href="/docs/changelog" className="text-sm underline-offset-4 hover:underline">
+            按日期查看新增组件
+          </Link>
+        </p>
       </div>
       <section className="space-y-3">
         <h2 className="text-xl font-medium">安装</h2>

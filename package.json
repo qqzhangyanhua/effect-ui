@@ -11,7 +11,8 @@
     "lint": "eslint apps/docs packages/registry/src scripts",
     "typecheck": "pnpm --filter @effect-ui/docs typecheck",
     "test": "vitest run",
-    "registry:build": "tsx scripts/build-registry.ts"
+    "registry:build": "tsx scripts/build-registry.ts",
+    "component-added": "tsx scripts/component-added-dates.ts"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.7",

@@ -12,6 +12,7 @@ import { cn } from "@/lib/utils"
 function SiteHeader() {
   const pathname = usePathname()
   const isHome = pathname === "/"
+  const isChangelog = pathname === "/docs/changelog"
 
   return (
     <header className="sticky top-0 z-40 w-full border-b border-border/60 bg-background/80 backdrop-blur-xl">
@@ -48,7 +49,7 @@ function SiteHeader() {
               href="/docs"
               className={cn(
                 "relative py-4 text-sm transition-colors hover:text-foreground",
-                pathname.startsWith("/docs/")
+                pathname.startsWith("/docs/") && !isChangelog
                   ? "font-medium text-foreground"
                   : "text-muted-foreground"
               )}
@@ -65,6 +66,17 @@ function SiteHeader() {
               )}
             >
               文档
+            </Link>
+            <Link
+              href="/docs/changelog"
+              className={cn(
+                "relative py-4 text-sm transition-colors hover:text-foreground",
+                isChangelog
+                  ? "font-medium text-foreground"
+                  : "text-muted-foreground"
+              )}
+            >
+              新增
             </Link>
             <Link
               href="/#showcase"

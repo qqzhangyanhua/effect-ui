@@ -93,3 +93,5 @@ Batch 97 的走廊几何、节拍分布和弹跳姿态均为本项目原创。�
 Batch 98 的正弦采样、经纬网、地表小圆和滚动圆均为本项目原创。利萨如相位、地图投影和摆线的观察来源见[第 98 批调研](docs/research/effect-opportunities-batch98.md)。
 
 Batch 99 的街边花店插图、同轨进度接力示例和双色植物版画海报均为本项目原创绘制与实现。响应式选图、原生进度条语义与分色套准标记参考 HTML Standard、CSS Images、Apple HIG 与 Adobe 印刷标记公开文档。
+
+Batch 101 的三款原生按钮特效（`magnetic-button`、`ripple-button`、`shimmer-button`）均为本项目原创实现，使用仓库已有依赖、主题 token 与共享 `usePrefersReducedMotion`，未复制 Aceternity UI 或 React Bits 代码。交互调研与公开参考见[按钮特效调研](docs/research/button-effect-availability.md)。

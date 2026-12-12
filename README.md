@@ -442,6 +442,14 @@ text-style
 | progress-track-handoff | 同一轨道承接准备中、已知进度（区分已知零值）和外部驱动的完成状态 | 原创报告导出进度与原生 `<progress>` 语义 |
 | two-ink-registration | 拆分轮廓与色块双版植物海报，支持单版显隐、横纵偏移与归零对准套准标记 | 原创植物双色版画与套准标记 |
 
+### 按钮特效（Batch 101）
+
+| 组件 | 用途与交互 | 来源 |
+| --- | --- | --- |
+| magnetic-button | 细指针靠近时按钮表面小幅磁吸跟随，离开后弹回，命中区与原生按钮语义保持稳定 | 原创实现（交互行为参考 Codrops MagneticButtons 公开演示） |
+| ripple-button | 点击从局部按压点扩散并裁切于按钮内，键盘/辅助技术/程序化点击从中心扩散，保留原生 click 与表单能力 | 原创实现（交互行为参考 Material Ink Ripple 公开规范） |
+| shimmer-button | 按钮表面斜光扫过，悬停或键盘聚焦触发短扫光，减弱动效时不扫动 | 原创实现（结合本库面扫思路重写为原生按钮组件） |
+
 ### 圆形揭示的主题切换
 
 登记在 `Batch 93`。这是第 87 批调研里的页面和导航效果，原创实现。`theme-reveal-toggle` 在自己的表面上从按钮位置做圆形揭示来切换明暗。`dark` 写在这块表面的根上，亮色 token 也写在这个节点上，宿主页面是暗色时摘掉 class 仍然是亮的。揭示使用名为 `theme-reveal` 的 view transition，不使用文档根上的那个 transition。没有 View Transitions，或用户偏好减弱动效时，主题立刻切换。这不是 `pixel-transition`，也不是 `view-transition-gallery`。`curtain-route-transition` 用 SVG 曲线幕布盖住一块英文内容，按钮或键盘播放，播完露出另一块；不导航，减弱动效时瞬时切换，这不是 `aisle-crossfade-route`。`morph-mega-menu` 在导航项之间切换时把同一块面板从旧位置移到新位置，点击展开而不靠悬停，方向键移动，Escape 和外部点击关闭，减弱动效时瞬时切换。不依赖文档站的主题包，也不改现有的主题开关。没有 WebGL，没有新依赖，也没有改首页。

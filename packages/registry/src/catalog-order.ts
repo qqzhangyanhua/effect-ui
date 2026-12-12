@@ -297,5 +297,8 @@ export const componentOrder = [
   "responsive-crop-preview",
   "progress-track-handoff",
   "two-ink-registration",
+  "magnetic-button",
+  "ripple-button",
+  "shimmer-button",
 ] as const
 

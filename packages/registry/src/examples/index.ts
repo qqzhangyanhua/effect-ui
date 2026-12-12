@@ -65,6 +65,7 @@ import * as effectDemos98 from "./effect-demos-98"
 import * as effectDemos99 from "./effect-demos-99"
 import * as effectDemos100 from "./effect-demos-100"
 import * as effectDemos101 from "./effect-demos-101"
+import * as effectDemos103 from "./effect-demos-103"
 
 import * as uiDemos6 from "./ui-demos-6"
 
@@ -358,6 +359,9 @@ const demoMap: Record<string, ComponentType> = {
   "responsive-crop-preview": effectDemos101.ResponsiveCropPreviewDemo,
   "progress-track-handoff": effectDemos101.ProgressTrackHandoffDemo,
   "two-ink-registration": effectDemos101.TwoInkRegistrationDemo,
+  "magnetic-button": effectDemos103.MagneticButtonDemo,
+  "ripple-button": effectDemos103.RippleButtonDemo,
+  "shimmer-button": effectDemos103.ShimmerButtonDemo,
   "ascii-halftone-filter": effectDemos93.AsciiHalftoneFilterDemo,
 }
 

@@ -1,3 +1,185 @@
-import type { ComponentMeta } from "./catalog"
+import type { ComponentMeta, PropDoc } from "./catalog"
 
-export const effectButtonsComponents: ComponentMeta[] = []
+const childrenProp: PropDoc = {
+  name: "children",
+  type: "ReactNode",
+  description: "按钮内容。",
+}
+
+const classNameProp: PropDoc = {
+  name: "className",
+  type: "string",
+  description: "额外 Tailwind 类名，与主题变量兼容。",
+}
+
+export const effectButtonsComponents: ComponentMeta[] = [
+  {
+    name: "magnetic-button",
+    batch: 101,
+    title: "Magnetic Button",
+    description: "细指针靠近时按钮表面沿指针方向小幅吸附，离开后弹性回位，命中区始终稳定。",
+    layer: "effect",
+    effectCategory: "buttons",
+    source: "original",
+    type: "registry:ui",
+    file: "effects/magnetic-button.tsx",
+    target: "components/ui/magnetic-button.tsx",
+    props: [
+      {
+        name: "intensity",
+        type: "number",
+        defaultValue: "0.6",
+        description: "磁吸位移强度（0 到 1）。",
+        control: { kind: "range", value: 0.6, min: 0, max: 1, step: 0.05 },
+      },
+      {
+        name: "reach",
+        type: "number",
+        defaultValue: "48",
+        description: "细指针靠近时开始产生吸附的外部感应距离（像素）。",
+        control: { kind: "range", value: 48, min: 0, max: 96, step: 4, group: "交互" },
+      },
+      {
+        name: "speed",
+        type: "number",
+        defaultValue: "1",
+        description: "吸附跟随与离开回弹的速度倍率。",
+        control: { kind: "range", value: 1, min: 0.25, max: 2.5, step: 0.1 },
+      },
+      {
+        name: "color",
+        type: "string",
+        description: "按钮表面颜色。不传时跟随主题 primary token。",
+        control: { kind: "color" },
+      },
+      {
+        name: "disabled",
+        type: "boolean",
+        defaultValue: "false",
+        description: "禁用原生按钮并关闭磁吸交互。",
+      },
+      childrenProp,
+      classNameProp,
+    ],
+    presets: [
+      { name: "magnetic-gentle", label: "轻柔", values: { intensity: 0.35, reach: 32, speed: 0.8 } },
+      { name: "magnetic-default", label: "默认", values: { intensity: 0.6, reach: 48, speed: 1 } },
+      { name: "magnetic-snappy", label: "紧吸", values: { intensity: 0.9, reach: 72, speed: 1.6 } },
+    ],
+  },
+  {
+    name: "ripple-button",
+    batch: 101,
+    title: "Ripple Button",
+    description: "点击时从局部按压点扩散并裁切于按钮内的水波纹；键盘、辅助技术或程序化点击从中心扩散。",
+    layer: "effect",
+    effectCategory: "buttons",
+    source: "original",
+    type: "registry:ui",
+    file: "effects/ripple-button.tsx",
+    target: "components/ui/ripple-button.tsx",
+    props: [
+      {
+        name: "duration",
+        type: "number",
+        defaultValue: "560",
+        description: "波纹扩散时长（毫秒）。",
+        control: { kind: "range", value: 560, min: 200, max: 1200, step: 20 },
+      },
+      {
+        name: "intensity",
+        type: "number",
+        defaultValue: "0.35",
+        description: "波纹起始不透明度（0 到 1）。",
+        control: { kind: "range", value: 0.35, min: 0, max: 1, step: 0.05 },
+      },
+      {
+        name: "scale",
+        type: "number",
+        defaultValue: "1",
+        description: "波纹扩散直径倍率。",
+        control: { kind: "range", value: 1, min: 0.5, max: 2, step: 0.1 },
+      },
+      {
+        name: "color",
+        type: "string",
+        description: "波纹颜色。不传时跟随按钮当前文字色。",
+        control: { kind: "color" },
+      },
+      {
+        name: "disabled",
+        type: "boolean",
+        defaultValue: "false",
+        description: "禁用原生按钮并阻止生成波纹。",
+      },
+      childrenProp,
+      classNameProp,
+    ],
+    presets: [
+      { name: "ripple-crisp", label: "利落", values: { duration: 360, intensity: 0.4, scale: 0.9 } },
+      { name: "ripple-default", label: "默认", values: { duration: 560, intensity: 0.35, scale: 1 } },
+      { name: "ripple-soft", label: "舒缓", values: { duration: 920, intensity: 0.25, scale: 1.3 } },
+    ],
+  },
+  {
+    name: "shimmer-button",
+    batch: 101,
+    title: "Shimmer Button",
+    description: "按钮表面斜光扫过，悬停或键盘聚焦时触发短扫光，减弱动效时保持静止。",
+    layer: "effect",
+    effectCategory: "buttons",
+    source: "original",
+    type: "registry:ui",
+    file: "effects/shimmer-button.tsx",
+    target: "components/ui/shimmer-button.tsx",
+    props: [
+      {
+        name: "duration",
+        type: "number",
+        defaultValue: "2200",
+        description: "扫光周期时长（毫秒）。",
+        control: { kind: "range", value: 2200, min: 800, max: 4000, step: 100 },
+      },
+      {
+        name: "intensity",
+        type: "number",
+        defaultValue: "0.45",
+        description: "斜光不透明度强度（0 到 1）。",
+        control: { kind: "range", value: 0.45, min: 0, max: 1, step: 0.05 },
+      },
+      {
+        name: "angle",
+        type: "number",
+        defaultValue: "20",
+        description: "光带倾斜角度（度）。",
+        control: { kind: "range", value: 20, min: 0, max: 45, step: 1 },
+      },
+      {
+        name: "loop",
+        type: "boolean",
+        defaultValue: "true",
+        description: "静止时是否周期性扫光。",
+        control: { kind: "boolean", value: true },
+      },
+      {
+        name: "color",
+        type: "string",
+        description: "斜光颜色。不传时跟随主题前景 token。",
+        control: { kind: "color" },
+      },
+      {
+        name: "disabled",
+        type: "boolean",
+        defaultValue: "false",
+        description: "禁用原生按钮并停止斜光扫动。",
+      },
+      childrenProp,
+      classNameProp,
+    ],
+    presets: [
+      { name: "shimmer-subtle", label: "轻柔", values: { duration: 3000, intensity: 0.3, angle: 18, loop: true } },
+      { name: "shimmer-default", label: "默认", values: { duration: 2200, intensity: 0.45, angle: 20, loop: true } },
+      { name: "shimmer-hover-only", label: "仅悬停", values: { duration: 1600, intensity: 0.6, angle: 24, loop: false } },
+    ],
+  },
+]

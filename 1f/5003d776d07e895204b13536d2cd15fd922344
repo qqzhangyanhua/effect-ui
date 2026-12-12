@@ -1,0 +1,19 @@
+docs/research/button-effect-availability.md
+  s_d5a9bffbd2fd0c::t_0b850c99d78977 1-31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "development:1.6.23",
+  "base_commit_sha": "1f5003d776d07e895204b13536d2cd15fd922344",
+  "prompts": {},
+  "sessions": {
+    "s_d5a9bffbd2fd0c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2684d-8747-73b0-8d65-e5f8cbcf6c19",
+        "model": "unknown"
+      },
+      "human_author": "张艳华 <939593210@qq.com>"
+    }
+  }
+}
